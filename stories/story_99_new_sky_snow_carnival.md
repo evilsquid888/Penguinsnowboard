@@ -1,208 +1,136 @@
 # Story 99: The New Sky Snow Carnival
-### *Inspired by A New Heaven and New Earth — Revelation 21*
-**Characters:** Nova Narwhal, Aurora Frostholm  
-**Setting:** Frostpeak Valley, Carnival Ridge  
+
+**Main Character:** Nova Narwhal, the valley's carnival course designer
+**Guest Characters:** Aurora Frostholm; Wida Wren, a tiny shy wren; Finnegan Flipsworth; Bjorn Bigpaws
+**Bible Inspiration:** A New Heaven and a New Earth (Revelation 21)
+**Setting:** Carnival Ridge, a snowy ridge that runs down to the ice holes of the Glacier Lake, on bright winter days after a big storm
 **Theme:** Future hope
+**Snow Spotlight:** **diamond dust** — sparkly tiny ice crystals floating in the air
+**Cameo:** Mew (Pokémon) — floats in on a pink bubble and blows bubble rides for everyone, right in the middle of the building work
 
 ---
 
-## Opening Wink
+POP! A silvery narwhal burst up through an ice hole at the bottom of Carnival Ridge.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+A blob of snow landed on her tusk like a tiny hat. Nova Narwhal blinked.
 
-## The Story
+The big storm had changed everything. The start gate was buried. The three old jumps were flattened.
 
-**Nova Narwhal** had been coming to Carnival Ridge since she was a calf, and she had never seen it like this.
+"My course," gasped Nova. "Twelve winters of carnival runs, and it's gone."
 
-The midwinter storm three weeks ago had been significant — the kind that reshaped terrain, filled gullies, collapsed the old warming hut at the ridge entrance, and rearranged the snowpack in ways that changed everything familiar. The course that had run Carnival Ridge for twelve years was gone. Not damaged — gone. The starting gate had been buried. The three feature jumps had been flattened and drifted over. The lane markers were somewhere under four meters of compacted snow.
-
-The valley was divided about what to do.
-
-Half the creatures wanted to excavate — find the old course, restore it as close to the original layout as possible, get back to what they knew.
-
-The other half thought that was impossible and said so, repeatedly, at the community meetings.
-
-Nova had attended all three meetings and said almost nothing, which was unusual for her. She was the valley's most experienced carnival course designer — the one who had laid out the original Carnival Ridge circuit twelve years ago — and everyone was waiting for her to weigh in.
-
-She was waiting to be ready.
+"Carnival Day is in four weeks," said Nova, tusk drooping. "I want it all back. Exactly."
 
 ---
 
-**Aurora Frostholm** found her at the ridge on a Tuesday morning, standing at the top of the buried course, looking at the transformed landscape.
+Bjorn Bigpaws was already digging, snow flying from his huge paws like a snowblower.
 
-Aurora was a long-limbed caribou with pale golden antlers and the specific gift of seeing what things could become. She had been the one to suggest the Valley East Rink when it was just a flat frozen field. She had looked at Rattle Valley before Zeke Finch restored it and said *this could be something*.
+He dug a hole as deep as a house, and found one old mitten and a surprised lemming.
 
-She stood beside Nova and looked at the new terrain.
+The lemming blinked. Bjorn blinked. "I meant to find that," said Bjorn, with great dignity.
 
-"It's different," said Aurora.
-
-"Everything's changed," said Nova. "The old course is gone."
-
-"What's there instead?"
-
-Nova looked at her. Then she looked at the ridge.
-
-It was — she had to admit — extraordinary. The storm had done something strange and accidental and rather beautiful: filled in the old course and created a completely different topography. The natural fall line had shifted east. There were two new natural half-pipes where none had existed. A section of the upper ridge had been sculpted by the wind into a gentle wave pattern that no course designer would have thought to attempt.
-
-"Something else," said Nova slowly.
-
-"Something new," said Aurora. "Not instead of the old thing. Something new."
-
-Nova was quiet for a long time.
-
-"The community wants the old course back," she said.
-
-"Some of them do," said Aurora. "Some of them are afraid of new things. That's different from actually wanting the specific old thing."
-
-Nova looked at the wave-sculpted upper section. She had designed the original course and it had been good — twelve good winters, countless good runs, and she was proud of it. She was also, looking at what the storm had accidentally created, realizing something that felt strange to admit.
-
-This was better.
+Half the valley wanted to dig. The other half wanted cocoa. Everyone argued in big frosty puffs.
 
 ---
 
-She brought the valley up to the ridge on Thursday. Not for a decision — for a look. She asked everyone to come with open eyes before they'd already decided what they thought.
+Aurora Frostholm skied up on her shimmering skis and slid to a stop beside the ice hole.
 
-They came. They stood at the top of transformed Carnival Ridge and looked at what the storm had made.
+"The old course is gone," said Nova sadly.
 
-Finnegan was the first to say anything, because Finnegan was always the first to say anything.
+"Then what's there instead?" asked Aurora, looking up the ridge.
 
-"*IT'S COMPLETELY DIFFERENT*," he announced, which was true but not particularly helpful.
+Nova looked. Really looked. The wind had carved the upper slope into long, rolling waves.
 
-"It is," said Nova. "Look at the upper section."
+Two brand-new halfpipes curved down the east side. The narrow lane had grown wide and open.
 
-"The waves," said Bjorn. He was already moving toward them, the way he moved toward anything interesting — thoughtfully, without hurrying. "That's wind-carved."
-
-"It was flat before," said Nova. "The storm made that."
-
-"It made the half-pipes too," said Willa Wobble, pointing east. "Both of them. Do you see? Natural formations."
-
-Wida Wren, who was small and often near the back of the crowd, made her way forward. She had learned to skate on the old Carnival Ridge course eleven winters ago, when she was still figuring out whether winter sport was for creatures like her. She looked at the new terrain for a long time.
-
-"Is the old course still under there?" she asked.
-
-"Some of it," said Nova. "Not in any way we could use."
-
-"Then this is what we have."
-
-"Yes," said Nova.
-
-Wida looked at the wave section, and then at the new natural half-pipe formation to the east, and then back at Nova.
-
-"It's bigger than the old one," she said.
-
-"Yes."
-
-"More room for more creatures."
-
-Nova hadn't thought of it quite that way. The eastern expansion had opened up space that had previously been tree-lined and narrow. More lanes. More width.
-
-"More room for more creatures," she confirmed.
-
-"Then let's build it," said Wida Wren, who was small and said the decisive thing simply. "Let's build what's here, not what was there."
+"Not instead of the old thing," said Aurora, eyes sparkling. "Something new."
 
 ---
 
-It took four weeks.
+Nova called the whole valley to the lake. Everyone gathered on the ice in their scarves.
 
-Nova designed the new course around the storm's unexpected gifts rather than against them — the wave section as the centerpiece, both natural half-pipes incorporated into the circuit, the wider eastern lane made into a beginner-friendly route running parallel to the main course. Things she'd always wanted to include in the original design but couldn't, because the terrain hadn't supported it. The storm had, accidentally, created the conditions for everything she'd wished the ridge could be.
+"IT'S COMPLETELY DIFFERENT!" shouted Finnegan, which was true, and not very helpful.
 
-Aurora Frostholm ran supply logistics and kept everyone's spirits up during the weeks when the work felt endless and the wind was unhelpful. One afternoon, Finnegan dropped a marking pole into a drift and they had to find it, which turned into a twenty-minute operation involving Beryl the narwhal (who was not supposed to be on that part of the ridge, and was also stuck between two survey stakes, and had to be narrated out through a series of very specific directions by Bjorn, who maintained his composure throughout with remarkable dignity). This became the best story of the construction period, retold slightly differently every time.
+Wida Wren hopped forward, so small she was mostly fluff. "Is the old course under there?" asked Wida.
 
-The opening day was a Saturday in late winter.
+"Some of it," said Nova. "Too deep to use."
 
-Every creature in the valley came, including several who had been loudest about excavating the old course. They stood at the top and looked at what had been built on what the storm had made, and most of them were quiet for a moment in the way that people are quiet when something exceeds their expectations.
+"Then this is what we have," said Wida. "And it's bigger. More room for more creatures."
 
-Wida Wren skated the beginner-friendly eastern route and immediately went around again.
-
-Bjorn descended the wave section and came to the bottom looking like someone who had just understood something new about snow.
-
-Finnegan attempted the wave section at speed, left the surface briefly at the third wave, landed through what appeared to be luck and was also probably some skill, and shouted "*THAT IS THE BEST THING THAT HAS EVER HAPPENED*" loud enough to echo off the eastern trees.
-
-Nova stood at the bottom and watched the ridge run — new course, new terrain, old valley — and felt something she hadn't expected: gratitude for the storm.
-
-Not for the destruction. For what the destruction had made possible.
-
-"Did you know it would be this?" she asked Aurora.
-
-"No," said Aurora. "I just knew there was something to see."
-
-"Future hope," said Nova. "That's what you were doing when you came to find me."
-
-"I suppose so," said Aurora. "The old course was good. What's here is also good. The valley is large enough to hold what's gone *and* what's new."
-
-The aurora was beginning at the northern edge of the sky — the real one, the shimmering one, the rose and green light that came on good nights and seemed to know when it was needed. It spread over Carnival Ridge and over the valley and over sixty creatures sitting at the bottom of the new course, finishing cocoa and talking about what they'd seen.
-
-A ready heart isn't one that refuses the new thing. It's one that can look at transformed terrain and ask: *what might be built here?*
-
-Future hope isn't the old thing restored. It's the new thing, made with the same love — and better than before.
+"Let's build what's here," said Wida, "not what was there."
 
 ---
 
-## Cozy Landing
+So they built. Finnegan carried marking poles, three at a time, and dropped all three in a drift.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Then a soft pink bubble floated down out of the bright sky, giggling.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Inside it curled Mew, a small pink cat-like creature with big blue eyes and a long thin tail.
 
-- **Inspiration:** A New Heaven and New Earth — Revelation 21
-- **Theme Check:** Future hope
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"Mew!" giggled Mew, and blew bubbles everywhere. Pop, pop, pop, each one big enough to ride.
 
-## Snowy Giggle Check-In
+Up floated Finnegan, flapping. Up floated the poles. Up floated Bjorn, upside down, still dignified.
 
-- What made you giggle most in **Story 99: The New Sky Snow Carnival**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+The bubbles burst, one by one, and everybody plopped down into the powder. Poof. Poof. POOF.
 
-## Fun Theme Checklist (Revision Pass 1)
+High above, Mew curled up in its pink bubble and hovered there, a happy dot in the sky.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
+
+For four weeks they worked, digging lanes, shaping the waves, smoothing both halfpipes.
+
+Bjorn found the dropped marking poles at last. They were sticking out of his own ear-fluff.
+
+---
+
+On Carnival Day the air shimmered with **diamond dust** — sparkly tiny ice crystals floating in the air.
+
+Wida skated the wide new beginner lane, then turned around and went again. And again.
+
+Bjorn glided down the waves, looking like he had learned something new about snow.
+
+Finnegan hit the third wave so fast he flew. "BEST THING THAT EVER HAPPENED!" whooped Finnegan.
+
+Nova popped up at the finish ice hole and clapped her flippers, splashing everyone nearby.
+
+---
+
+That night, green and rose northern lights rippled over Carnival Ridge.
+
+Sixty creatures sat at the bottom of the new course, sipping cocoa and telling it all again.
+
+"Did you know it would be this good?" asked Nova softly.
+
+"No," said Aurora. "I just knew there was something new to see."
+
+The diamond dust glittered, and Nova dozed in her ice hole, tusk pointing at the sky.
+
+---
 
 ## Goodnight Blessing
+When old things melt away, may you look up and see something new being made. Tomorrow holds good surprises for you, little one. Rest, and dream of bright new snow. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter day: a small pink cat-like creature with big blue eyes and a long thin tail floating in a soft pink bubble above a snowy ridge, blowing big shimmering bubbles that carry a scrappy rockhopper penguin, marking poles and a huge polar bear upside down into the air, a silvery narwhal laughing from an ice hole in a frozen lake below, wind-carved snow waves and two natural halfpipes, palette of pink, snow white and glacier blue.
+2. Character portrait — Nova Narwhal: a silvery-grey narwhal with soft white speckles and a long spiral tusk, popping up through a round ice hole with a little blob of snow on the tip of her tusk, big hopeful eyes, sparkling diamond dust in the air, soft storybook lighting.
+3. Closing scene — the bottom of a new snowy carnival course at night under rippling green and rose northern lights, a sparkle of diamond dust in the air, a crowd of cozy animals sipping cocoa, an athletic young polar bear with shimmering brow fur, a narwhal dozing in a round ice hole with her tusk pointing up at the sky, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**
-> Nova Narwhal and Aurora Frostholm (pale-antlered caribou) standing at the top of Carnival Ridge, looking over storm-transformed terrain with natural wave formations and half-pipes; wonder on their faces, soft aurora beginning at the horizon, cozy storybook style.
-
-**Scene 1 — The Community Gathers:**
-> Valley creatures assembled at the top of transformed Carnival Ridge, looking at storm-sculpted new terrain — wave section, twin half-pipes, wider eastern lanes; divided expressions shifting toward curiosity, wide cinematic shot.
-
-**Scene 2 — Building the New Course:**
-> Construction period: Nova measuring the wave section, Bjorn and Willa working on the eastern lane, Finnegan dramatically retrieving a lost pole, Beryl the narwhal stuck between survey stakes while Bjorn calmly reads directions; humor and teamwork, medium shot.
-
-**Scene 3 — Opening Day Aurora:**
-> Sixty creatures skating the completed new Carnival Ridge course under rising aurora; Wida Wren on the beginner eastern route, Bjorn carved into the wave section, Finnegan mid-air above wave three; warm lanterns, celebratory energy, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**
-> Aerial over storm-transformed Carnival Ridge showing erased old course and new natural terrain; slow push-in as Nova Narwhal stands alone at the top, then Aurora Frostholm appears beside her; quiet, wondering tone before the community gathering begins.
-
-**Challenge + Heart Turn:**
-> Community meeting tension — half wanting the old course excavated, half saying impossible; Nova and Aurora on the ridge alone; the camera circles the wave section while Nova's face shifts from grief for the lost course to awe at what the storm created; Wida Wren's small decisive voice: "Let's build what's here."
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `NOVA` — Nova Narwhal: a silvery-grey narwhal with soft white speckles and a long spiral tusk, popping up through ice holes; voice: thoughtful, warm, wistful.
+  - `AURORA` — Aurora Frostholm: an athletic young polar bear with a swirl of shimmering fur on her brow, on iridescent skis that shift green, pink and violet like the northern lights; voice: sparky, fast, laughing.
+  - `WIDA` — Wida Wren: a tiny round brown wren, mostly fluff, with a stubby upturned tail and a pink knitted bow; voice: tiny, shy, amazed.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `LEMMING` — a tiny round brown lemming with a white tummy, very surprised; no lines.
+  - `MEW` — Mew: a small pink cat-like Pokémon with big blue eyes and a long thin tail, floating inside a soft pink bubble; voice: a giggling "Mew!".
+- **Scenes:**
+  1. The bottom of Carnival Ridge on a bright morning after a storm: round ice holes in the frozen Glacier Lake, the ridge above heaped with fresh drifts, a buried start gate, flattened jumps.
+  2. The slope of Carnival Ridge: a deep dug hole, flying snow, an old mitten, frosty breath puffs.
+  3. The ice hole at the foot of the ridge: the upper slope carved into long rolling snow waves, two natural halfpipes on the east side, a wide open lane.
+  4. The frozen Glacier Lake below the ridge: everyone gathered on the ice in scarves, the new ridge shapes behind.
+  5. Carnival Ridge on a bright building day: marking poles, a drift, big shimmering bubbles floating, soft powder.
+  6. Carnival Ridge on a later building day: smoothed halfpipes, shaped snow waves, a polar bear's ear-fluff full of poles.
+  7. Carnival Day on the new course, bright and still: diamond dust sparkling in the air, the wave section, both halfpipes, the wide beginner lane, the finish ice hole.
+  8. The bottom of the new course at night: green and rose northern lights, diamond dust glittering, cocoa mugs, a narwhal in an ice hole.
+- **Cameo shot:** beats 23–28, scene 5; speaks: yes
+- **Budget:** 617 narrated words · 40 beats · 8 scenes · est. 4:34

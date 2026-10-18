@@ -1,162 +1,142 @@
 # Story 71: The Widow's Two Snowflakes
-### *Inspired by Widow's Offering — Mark 12*
-**Characters:** Wida Wren, Willa Wobble  
-**Setting:** Frostpeak Valley, Giving Gazebo  
+
+**Main Character:** Willa Wobble
+**Guest Characters:** Wida Wren, a tiny brown-and-cream wren in a grey knitted shawl; Bjorn Bigpaws; Barnaby Beaksworth
+**Bible Inspiration:** Widow's Offering (Mark 12)
+**Setting:** The Giving Gazebo at the top of the main slope, on a bright snowy afternoon, then the Cocoa Warming Hut
 **Theme:** Small gifts matter
+**Snow Spotlight:** **snowflake** — a single six-sided crystal of snow
+**Cameo:** Pompompurin (Sanrio) — waddles up towing a giant caramel pudding for the gift barrel, trips, and plops face-first into it
 
 ---
 
-## Opening Wink
+At the top of the main slope stood the Giving Gazebo, with a fat wooden barrel inside.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+Every winter the valley filled it with gifts, so every tummy on the mountain stayed warm.
 
-## The Story
+Willa Wobble carved up, hit a bump, and shot headfirst into the barrel. Plunk.
 
-The Giving Gazebo stood at the top of the main slope, open on all sides with a good roof, and every winter it hosted the Frostpeak Valley Community Fund collection — three weeks in which creatures could leave whatever they could spare for the valley's winter relief fund, which helped with emergency equipment, heating costs for creatures in need, and Barnaby's free-soup program at the Warming Hut.
+Her scarf tail waved out of the top like a flag. "I'm fine!" she called. "Roomy!"
 
-Big creatures often made big contributions. Sverre the snow leopard had deposited an impressive stack of coins last season. Bela Bear had donated a season pass. Roderick the Ram had left something theatrical in a sealed envelope that turned out to be both generous and accompanied by a very long letter about his philosophy of giving.
+"This year," announced Willa, popping out, "I'm giving the BIGGEST gift on the mountain!"
 
-**Willa Wobble** was watching the Giving Gazebo from the path one afternoon when she saw **Wida Wren** approach.
-
-Wida was a small wren — very small even by wren standards — with brown-and-cream feathers and the careful, considered quality of someone who had learned to live thoughtfully on limited means. She had lost her partner two winters ago and had been managing on her own since, which she did quietly and without complaint. She brought seedcake to the Warming Hut on Thursdays. She checked on the youngest riders when they were struggling. She sent notes when creatures were ill.
-
-She approached the Giving Gazebo with both wings cupped in front of her. She set something in the collection box. Willa couldn't see what.
-
-Then she nodded to the box — a small, private nod — and flew away.
-
-Willa went to look.
-
-Two tiny silver coins. So small they were nearly lost against the wooden bottom of the collection box.
+Her gift was one shiny blue pebble, smooth as a jellybean. Hmm. Small.
 
 ---
 
-Later, at the Warming Hut, Willa sat with the others and thought about what she'd seen.
+Bjorn Bigpaws glided up, towing a sled of firewood as tall as a house.
 
-"She gave two coins," she said. "Wida Wren."
+He tipped it in. THUD. The gazebo bounced, and Willa bounced with it.
 
-"How many?" said Bjorn.
+Barnaby Beaksworth slid in, hugging a soup pot so big he could sit in it.
 
-"Two. Small ones."
+"For the soup fund," said Barnaby grandly. "And one tiny taste for the chef."
 
-Bjorn nodded. Cleo looked up from her sketchbook. Nora was quiet, listening.
+Willa hid her pebble behind her back. "I need BIGGER," she whispered.
 
-"Sverre gave forty," said Willa. "Bela gave a season pass. Roderick's envelope was—"
+One **snowflake** — a single six-sided crystal of snow — landed on her beak. Willa went cross-eyed.
 
-"Substantial," said Nora.
-
-"Substantial," Willa agreed. "And two small coins is — I mean, in terms of the fund's total—"
-
-"Almost nothing," said Bjorn.
-
-"Almost nothing," said Willa.
-
-A pause.
-
-"But," said Willa.
-
-"But," said Cleo, who had been waiting for the but.
-
-"She has almost nothing. I know her situation. Two coins might be — her whole coin reserve. Everything she kept back for emergency gaps."
-
-The Warming Hut was quiet.
-
-"She gave her everything," said Nora. "Not her surplus. Her everything."
-
-Willa turned her cocoa mug in her flippers. She thought about the nod Wida had given the collection box — the small, private, sincere gesture of someone who had given something real and was at peace with it.
-
-"The large gifts are large," said Cleo. "But they cost the givers something relatively small. Two coins from Wida costs her — actually, proportionally, it's—"
-
-"More than any of us gave," said Bjorn.
-
-"More than any of us gave," Cleo agreed.
-
-The fire in the hut crackled. Someone added another log.
-
-"I want to do something for her," said Willa. "But not obviously. Not in a way that embarrasses her. She gave quietly. She wouldn't want—"
-
-"Thursday," said Barnaby, appearing with a fresh pot. "She brings seedcake every Thursday."
-
-"Yes."
-
-"The seedcake she brings is very good." He poured without being asked. "Perhaps someone ought to find out what her favorite soup is."
-
-He went back to the kitchen without saying more. He had a way of suggesting things with exceptional efficiency.
-
-On Thursday, when Wida Wren brought her seedcake to the Warming Hut, there was a pot of mushroom-barley soup waiting — the kind with the wild herbs, Wida's favorite, which Barnaby had gotten the recipe for from Sylvester's brother three seasons ago. There was a note on the pot that said nothing except *with thanks, from the valley*, and no names.
-
-Wida sat down, ate her soup, and left her seedcake in exchange, which was a perfectly balanced transaction and also, in some way, proof that the two small coins had come all the way around.
-
-Small gifts matter. Not because of what they add to the total — but because of what they reveal about the one who gives them.
+"Snow!" gasped Willa. "Lots of tiny snow makes one ENORMOUS snowball!"
 
 ---
 
+She packed and patted and pushed. Cabbage-sized. Pumpkin-sized. Hut-sized!
+
+"Behold!" cried Willa. The giant snowball wobbled at the lip of the slope. Uh-oh.
+
+It tipped. It rolled. Willa hopped on her board and chased it, scarf streaming.
+
+Bjorn snowplowed to block it. His skis crossed in an X. Poof, into the powder.
+
+Barnaby held his pot out like a net. BONG. The snowball kept going.
+
+At the bottom it smacked a pine and burst into a million glittering bits.
+
+"Well," said Willa, sitting in the sparkle, "it WAS big. For a minute."
+
 ---
 
-## Cozy Landing
+Up the path waddled a plump golden puppy shaped like a pudding, in a brown beret.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+He towed a sled with a caramel pudding as tall as the gazebo, jiggling.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Purin," said Pompompurin proudly, which clearly meant, "For the soup fund."
 
-- **Inspiration:** Widow's Offering — Mark 12
-- **Theme Check:** Small gifts matter
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+He tripped on his own sled rope and plopped face-first into the pudding. SPLORP.
 
-## Snowy Giggle Check-In
+Caramel splattered the roof. Willa's scarf dripped. Bjorn's bent ear wore a pudding hat.
 
-- What made you giggle most in **Story 71: The Widow's Two Snowflakes**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Pompompurin sat up in the pudding, licked his nose, and settled in for a happy doze.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Into the sticky quiet fluttered Wida Wren, a tiny brown wren in a grey knitted shawl.
+
+Her wings cupped something precious. She set it in the barrel with one small nod.
+
+Then she hopped onto the railing and smoothed her shawl, quiet as snowfall.
+
+Willa peeked in. Two tiny silver coins, each shaped like a snowflake, nearly lost at the bottom.
+
+"Two coins?" whispered Willa. "That's even smaller than my pebble."
+
+---
+
+Bjorn leaned down, bent ear drooping. "Those coins are all she has," he said softly.
+
+"We gave from our big piles," said Bjorn. "She gave everything. That's the biggest gift today."
+
+Willa looked at her pebble, then at the coins. She hopped up onto the barrel rim.
+
+Plink. The blue pebble landed beside the two silver snowflakes, like it belonged there.
+
+"A pebble and two snowflakes," chirped Wida, fluffing up round. "So pretty."
+
+---
+
+At the Cocoa Warming Hut, Barnaby clanged his pot onto the stove. It still smelled of caramel.
+
+"Favorite soup, Wida?" asked Barnaby, waving his ladle like a magic wand.
+
+"Mushroom barley," peeped Wida. So the very first bowl went to the very smallest guest.
+
+Wida slid a warm seedcake from under her shawl. "Fair trade," she chirped.
+
+---
+
+Outside, evening came soft and blue, and the snow fell one small snowflake at a time.
+
+Willa leaned on Bjorn's warm side, sipping soup, eyes going slow and heavy.
+
+"Tiny snow makes a whole white mountain," she yawned. "Tiny gifts too."
+
+Barnaby was still licking caramel from his pot. "For the soup fund," he mumbled.
+
+---
 
 ## Goodnight Blessing
+May you know that small gifts given with your whole heart are the biggest gifts of all. Every tiny snowflake counts. Snuggle down warm, little one, and let your kindness keep falling softly. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a red-roofed wooden gazebo at the top of a snowy slope on a bright afternoon: a tiny slate-blue penguin with a long lavender scarf peeks into a fat wooden barrel at two tiny silver snowflake-shaped coins, a huge polar bear with one bent ear and a red thermos leans down beside her, a tiny brown-and-cream wren in a grey knitted shawl perched on the railing, soft snowflakes drifting, palette of red, lavender, cream and snowy blue.
+2. Character portrait — Wida Wren: a tiny round brown-and-cream wren with a short upturned tail, bright black eyes and a little grey knitted shawl, wings cupped around two tiny silver snowflake-shaped coins, a shy proud smile, soft storybook lighting on a pale winter background.
+3. Closing scene — inside a round log warming hut in the soft blue evening: a tiny blue penguin in a lavender scarf leaning sleepily against a big polar bear, a little brown wren with a bowl of steaming mushroom soup and a seedcake on the table, a round chinstrap penguin licking caramel from an enormous soup pot, snow falling past a round window, golden lamplight, cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Widow's Two Snowflakes at Giving Gazebo, featuring Wida Wren in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**
-> The Giving Gazebo at the top of the main slope during the Community Fund collection; Willa Wobble watching from the path as tiny Wida Wren approaches with both wings cupped carefully in front of her, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**
-> Close view inside the collection box showing Wida Wren's two tiny silver coins nearly lost against the wooden bottom, alongside the larger contributions from others; Willa looking thoughtful at the Warming Hut as the full weight of Wida's gift becomes clear, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to the Giving Gazebo at the top of the main slope during Community Fund collection; Willa Wobble watching from the path as Wida Wren — tiny, careful, wings cupped — approaches and sets something in the collection box; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**
-> Willa looks into the collection box and sees two tiny silver coins nearly lost against the wooden bottom; at the Warming Hut the group quietly reckons with what that gift truly cost; Barnaby appears with his soup pot and the wordless plan takes shape — on Thursday, Wida's favorite mushroom-barley soup waits with a note that says only "with thanks, from the valley"; small gifts that give everything matter most.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `WIDA` — Wida Wren: a tiny round brown-and-cream wren with a short upturned tail, bright black eyes and a little grey knitted shawl; voice: soft, chirpy, warm.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `POMPOMPURIN` — Pompompurin: a plump golden retriever puppy shaped like a pudding with a brown beret and a caramel patch; voice: a slow happy "purin".
+- **Scenes:**
+  1. The Giving Gazebo at the top of the main slope on a bright snowy afternoon: a round red-roofed wooden gazebo, a fat wooden barrel inside, light snow drifting.
+  2. The gazebo as big gifts arrive: a sled piled with firewood as tall as a house, a giant soup pot, bright afternoon light.
+  3. The main slope below the gazebo: a hut-sized snowball tipping over the lip and rolling down, a pine tree at the bottom, glittering snow bursting.
+  4. The gazebo on a bright afternoon with a giant jiggling caramel pudding on a sled, caramel splattered on the red roof.
+  5. The gazebo railing and the barrel: a tiny wren perched on the rail, two tiny silver snowflake-shaped coins at the bottom of the barrel.
+  6. The barrel rim in bright afternoon light: a shiny blue pebble beside two silver snowflake coins, the wren fluffed up on the railing.
+  7. Inside the Cocoa Warming Hut in late afternoon: Herschel's round log hut, a steaming kettle and a big soup pot on the stove, a small table with a bowl of mushroom soup and a seedcake.
+  8. The Warming Hut in the soft blue evening: a round window with snow falling outside, warm lamplight, friends leaning together.
+- **Cameo shot:** beats 21–26, scene 4; speaks: yes
+- **Budget:** 651 narrated words · 44 beats · 8 scenes · est. 4:51

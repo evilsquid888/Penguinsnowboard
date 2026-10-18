@@ -1,188 +1,135 @@
 # Story 37: Deborah's Drumline Downhill
-### *Inspired by Deborah Leads Israel — Judges 4*
-**Characters:** Deborah Dove, Nora Snowmane  
-**Setting:** Frostpeak Valley, Victory Ridge  
+
+**Main Character:** Della Dove
+**Guest Characters:** Nora Snowmane; Tam, a nervous, excellent snowshoe hare drummer
+**Bible Inspiration:** Deborah Leads Israel (Judges 4)
+**Setting:** Victory Ridge, a long snowy ridge lined with drum stations and slalom flags, with one tall pine at the top, on a bright clear day
 **Theme:** Wise leadership
+**Snow Spotlight:** **slalom** — weaving between flags
+**Cameo:** Donkey Kong — thumps down onto the ridge, pounds his chest in time with the drums, and makes the whole slope wobble like jelly
 
 ---
 
-## Opening Wink
+In the tall pine atop Victory Ridge, Della Dove was playing her little wooden flute. Very quietly.
 
-*Revision Pass 3 Spark:* When Deborah said "follow me," twelve drumlines started playing simultaneously and nobody had planned that but it was perfect anyway.
+Nora Snowmane glided up on her snow-white skis and knocked on the trunk. Tock, tock.
 
-The drumline downhill had never had a leader like Deborah Dove. It had never had a leader like Deborah Dove because Deborah Dove had never led anything before, and the mountain was about to find out what happened when the right creature stepped forward at exactly the right moment.
+A whole branch of snow slid off and plopped right into Nora's cocoa mug. Sploosh.
 
-## The Story
+"No," said Della, peeking down with her soft grey head.
 
-Victory Ridge's Annual Drumline Downhill had a tradition.
+"I haven't asked yet," said Nora, fishing snow out of her cocoa.
 
-Every year, a line of skiers and boarders descended the ridge in formation to music — twelve drummers stationed along the slope, each playing a beat that built on the last, so the descent was also a piece of music, the riders moving in time to a rhythm that grew richer as they went. It was spectacular and complicated and required both athletic skill and musical timing, which meant it required one person who could hold both things in mind at once.
+"You have the face of someone about to ask me to lead the Drumline Downhill," said Della.
 
-That person was supposed to be **Captain Bram Bearington**, who had led the Drumline Downhill for seven years.
-
-Captain Bram had a bad knee and had told **Nora Snowmane** on Monday that he could not lead this year.
-
-Nora had listened, nodded, thanked him, and immediately gone in search of **Deborah Dove**.
-
-**Deborah Dove** was a grey dove who had lived in Frostpeak Valley for two seasons, quiet and precise, who played three instruments and coached the young riders on rhythm-skating and had opinions about tempo that Cleo described as "very strong and usually right." She had never led anything large. She had never wanted to lead anything large. When Nora knocked on her door, Deborah was practicing scales on a small wooden flute and the expression on her face made very clear that she was enjoying the privacy.
-
-"No," she said.
-
-"I haven't asked yet," said Nora.
-
-"You have the face of someone who is about to ask me to lead the Drumline Downhill."
-
-"I do have that face," Nora admitted.
-
-"No," said Deborah again. "Captain Bram has led it seven times. He knows the mountain, he knows the drummers, he knows the formations—"
-
-"Bram can't. His knee."
-
-A silence.
-
-"What about—" Deborah started.
-
-"The others are less qualified and more confident," Nora said. "Which is the dangerous combination. You're the most qualified, and you know it."
-
-Deborah looked at her flute. She looked at the window. Outside, the first preparations for the Drumline Downhill were already visible — the stage crew setting up drummer stations along the ridge, the flags going up, the early skiers doing warm-up runs on the lower sections.
-
-"What if I get it wrong?" she said. "What if my tempo is off and the whole formation falls apart in front of — everyone will be watching—"
-
-"Deborah," said Nora. "What's the biggest thing that could go wrong?"
-
-Deborah thought. "The second drummer station's beat is always slightly early. If the leader doesn't account for it, the whole middle section drifts out of time."
-
-"Do you know how to account for it?"
-
-A pause. "Yes. Anticipate it by half a beat and direct from the middle of the line rather than the front."
-
-"Does Bram know that?"
-
-"No. He's been compensating for it incorrectly for years. That's why the middle section always sounds slightly muddy."
-
-Nora smiled. "I'll let you think about it."
-
-She left. She did not push. She did not argue. She left Deborah with the window view of the ridge and the sound of preparations and the weight of knowing the thing nobody else knew.
+"I do have that face," admitted Nora. "The old drum captain hurt his knee."
 
 ---
 
-Deborah showed up at the ridge at dawn.
+Della fluffed into a worried grey ball. "I want to stay in my quiet tree," said Della.
 
-She didn't announce it. She just appeared with her flute in her satchel and her skis on her back, and she walked to where the twelve drummers were doing their warm-up practice and she listened to them for twenty minutes without speaking.
+Along the ridge, twelve drummers were warming up. Boom. Ba-boom. Bonk. Somebody dropped a mallet.
 
-Then she walked to the second drummer station — a young snowshoe hare named Tam who was nervous and excellent — and said quietly: "Your instinct to come in early is right. But shift it to a half-beat anticipation instead of a full beat, and telegraph it to the stations on either side. They'll follow your lead."
+"Hear that?" said Della. "The second drum comes in too early. The middle always sounds muddy."
 
-Tam blinked at her. "Are you — are you leading today?"
+"Do you know how to fix it?" asked Nora gently.
 
-"Maybe," said Deborah.
+Della paused. "Half a beat early, not a whole one. And lead from the middle, not the front."
 
-"Captain Bram—"
-
-"Is resting his knee. Will you trust the half-beat?"
-
-Tam thought about it. Played it mentally. Nodded.
-
-Deborah walked the whole ridge. She stopped at each drummer station and said one specific, useful thing — not many things, not a speech, just the one thing each drummer needed to hear. The eighth station's mallets were too heavy; she swapped them. The eleventh station's position was slightly uphill from where it should be; she moved it six feet. The fourth station's drummer had been told the wrong tempo; she corrected it and watched him play through twice.
-
-When the riders began assembling at the top, Nora was there.
-
-"You came," Nora said.
-
-"Someone had to," said Deborah.
-
-She took position at the center of the line — not the front, the center, where she could hear and see in both directions. She raised her flute. The drummers looked at her. The riders looked at her.
-
-She counted in, four steady beats.
-
-And then the Drumline Downhill began.
-
-It was different from the previous seven years. Everyone felt it within the first thirty seconds. The second station's half-beat anticipation unlocked the whole middle section — the rhythm swelled instead of muddying, the formation moved in genuine unison, skis and boards and drumbeats all arriving together. The descent felt like a river finding its banks.
-
-Riders who had done the event for years glanced at each other on the slope, eyes bright above their goggles: *what is happening and why does this feel so right?*
-
-The crowd at the bottom went quiet as the formation descended, then louder, then very loud, until by the time the last riders came through and the final drummer struck the closing beat, the applause was the loudest Victory Ridge had heard in years.
-
-Deborah came to a stop at the bottom, slightly breathless, skis parallel.
-
-Nora skied up beside her. "Seven years of being slightly muddy, solved."
-
-"It was just the second station," Deborah said.
-
-"It was you knowing about the second station," Nora said. "And choosing to use what you knew."
-
-Deborah was quiet for a moment. "It was terrifying."
-
-"And?"
-
-She looked back up the ridge, where the drums were still echoing faintly. "And excellent," she said quietly. "It was also excellent."
+Nora smiled, sipped her snowy cocoa, and glided away. Della looked at the ridge for a long time.
 
 ---
 
-## Cozy Landing
+That afternoon, Della fluttered down from her pine and landed by the second drum.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Behind it stood Tam, a snowshoe hare with enormous ears, trembling so hard his drum rattled.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Your instinct is right," said Della quietly. "Just come in half a beat early. Not a whole one."
 
-- **Inspiration:** Deborah Leads Israel — Judges 4
-- **Theme Check:** Wise leadership
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Tam twitched his nose, tried it, and the drum went boom, ba-BOOM, perfectly. "Oh!" squeaked Tam.
 
-## Snowy Giggle Check-In
+Della hopped along the ridge and gave each drummer one small, useful tip. Just one.
 
-- What made you giggle most in **Story 37: Deborah's Drumline Downhill**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+---
 
-## Fun Theme Checklist (Revision Pass 1)
+At the top of the ridge, the riders lined up, boards and skis gleaming, ready to go.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+They would weave a **slalom** — weaving between flags — down the whole ridge, in time to the drums.
+
+Della perched right in the middle of the line, wings out, flute ready.
+
+She tapped four steady beats. Tap, tap, tap, tap. And the Drumline Downhill began.
+
+Boom, ba-boom! The riders swooped left, swooped right, flags flicking past like a happy song.
+
+---
+
+THUD. Onto the ridge landed Donkey Kong, a big friendly brown gorilla in a red necktie.
+
+He heard the drums and grinned. Then he pounded his chest. BOOM-BOOM-BOOM-BOOM!
+
+The whole slope wobbled like jelly. Flags boinged. Riders bounced like popcorn, all out of time.
+
+Nora's skis went wobble, wobble, splay, and she sat down in the snow with a soft floof.
+
+"Ooh-ooh!" grunted Donkey Kong happily, and he plopped down on a snowbank, still drumming his belly.
+
+---
+
+Della took one breath. Then she fluttered to the very middle of the wobbling line.
+
+She played one long, clear, steady note on her flute. It floated over all the bouncing.
+
+She nodded at Tam. Tam came in half a beat early. Boom, ba-BOOM.
+
+One drum followed. Then four. Then all twelve, locked together like a heartbeat.
+
+The riders found the rhythm and flowed down the slalom like a river finding its banks.
+
+---
+
+At the bottom, everyone cheered so loudly it shook the snow off the pines.
+
+Nora skied up, still snowy from her tumble. "Years of muddy middles, fixed," said Nora.
+
+"It was terrifying," said Della. Then she smiled a small smile. "And excellent."
+
+"Leading is mostly listening," said Della. "Then saying the one small thing that helps."
+
+Tam hugged his drum and did a happy hop so high his ears flipped inside out.
+
+---
+
+That night, Della was back in her tall pine, playing her flute very, very quietly again.
+
+Below, Nora sipped fresh cocoa without a single snowflake in it. Tam dozed against his drum.
+
+The stars came out over Victory Ridge, one by one, as if keeping perfect time.
+
+---
 
 ## Goodnight Blessing
+May you listen first and speak kindly, and may your one small word help someone find their way. Rest now in your quiet tree, little one, and hum yourself to sleep. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a long snowy ridge on a bright clear day lined with drum stations and slalom flags: a big friendly brown gorilla in a red necktie pounding his chest in the middle of the slope, the snow wobbling like jelly, riders on boards and skis bouncing like popcorn, a calm polar bear in a knitted blue shawl sitting in the snow, a small grey dove with a wooden flute fluttering above the line, a snowshoe hare with enormous ears at a drum, palette of snowy white, sky blue, warm red and brown.
+2. Character portrait — Della Dove: a small soft grey dove with a pale pink-grey breast, bright calm dark eyes and a little wooden flute held under one wing, perched on a snowy pine branch, soft storybook lighting, clear winter sky.
+3. Closing scene — a tall snowy pine at the top of a ridge at night, a small grey dove playing a wooden flute softly on a branch, a calm polar bear sipping cocoa below, a snowshoe hare dozing against a drum, stars coming out over the long ridge of flags and drums, deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Deborah's Drumline Downhill at Victory Ridge, featuring Deborah Dove in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for drumline ski march in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Deborah Leads Israel — Judges 4; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Victory Ridge as characters gather for drumline ski march; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Deborah Leads Israel — Judges 4, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `DELLA` — Della Dove: a small soft grey dove with a pale pink-grey breast, bright calm dark eyes and a little wooden flute; voice: quiet, precise, warm.
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+  - `TAM` — Tam: a slim snowshoe hare with white winter fur, enormous ears and big nervous eyes, playing a round snow-drum with two mallets; voice: squeaky, nervous, quick.
+  - `DONKEYKONG` — Donkey Kong: a big friendly brown gorilla in a red necktie, pounding his chest; voice: a happy grunt.
+- **Scenes:**
+  1. The top of Victory Ridge on a bright morning: one tall snowy pine with a small dove on a branch, a polar bear on skis below holding a cocoa mug.
+  2. The top of the ridge looking down its length: twelve drum stations warming up, slalom flags, the tall pine.
+  3. The second drum station on the ridge in the afternoon, a snowshoe hare behind a round drum, other drum stations below.
+  4. The start of the ridge run: riders lined up on boards and skis, slalom flags snaking down the slope, a dove perched in the middle of the line.
+  5. The middle of the ridge: a big brown gorilla in a red necktie on the slope, the snow wobbling, flags boinging, riders bouncing out of time, a snowbank.
+  6. The ridge run in full flow: riders weaving between the slalom flags in one smooth line, all twelve drums playing, a dove fluttering at the middle.
+  7. The bottom of Victory Ridge: riders gathered, snow shaking off the pines.
+  8. The tall pine at the top of Victory Ridge at night: a dove with her flute, a polar bear with cocoa, a hare dozing on his drum, stars over the ridge.
+- **Cameo shot:** beats 24–28, scene 5; speaks: yes
+- **Budget:** 650 narrated words · 41 beats · 8 scenes · est. 4:48

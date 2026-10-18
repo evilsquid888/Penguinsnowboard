@@ -1,193 +1,132 @@
 # Story 14: Piper on the Moonlit Ice
-### *Inspired by Peter Walks on Water — Matthew 14:22–33*
-**Characters:** Piper Paddlefoot, Aurora Frostholm, Bjorn Bigpaws  
-**Setting:** Frozen Mirror Lake  
+
+**Main Character:** Piper Paddlefoot
+**Guest Characters:** Aurora Frostholm; Bjorn Bigpaws
+**Bible Inspiration:** Peter Walks on Water (Matthew 14:22–33)
+**Setting:** Frozen Mirror Lake, wide and glassy, on a clear moonlit night
 **Theme:** Courage to step out, trust when wobbling
-**Tone:** Fun, whimsical, cozy bedtime adventure
+**Snow Spotlight:** **glide** — moving smoothly over ice
+**Cameo:** Sailor Moon (Sailor Moon) — sparkles onto the ice for a dramatic moon pose, slips, and slides away on her back, sending a wobble straight under Piper's board
 
 ---
 
-> *Some brave moments are loud. Some are quiet and shaky. Both still count.*
+On a clear silver night, Frozen Mirror Lake stretched wide and dark, like a giant polished button.
 
-## Opening Wink
+Aurora Frostholm zoomed along the shore, her skis flashing green, pink and violet like the northern lights.
 
+"Last one across buys cocoa!" laughed Aurora, and swooshed straight out to the very middle of the lake.
 
-*Revision Pass 3 Spark:* The moon painted silver ribbons across the ice, as if cheering quietly from above.
+Bjorn Bigpaws settled on the shore with a coiled rope and his dented red thermos.
 
-Moonlit ice is beautiful, wobbly, and deeply committed to testing everyone’s balance and bravery.
+"I shall stay here," said Bjorn, "dignified and unconcerned." His bent ear twitched.
 
-## The Story
+Piper Paddlefoot narrowed her eyes. "You're concerned."
 
-On a clear silver night, Frozen Mirror Lake stretched wide and dark, like a giant polished gem under the moon.
+"Profoundly concerned," admitted Bjorn, and hugged his thermos a little tighter.
 
-Aurora Frostholm stood at the shoreline, skis sparkling in the light. "Let's cross the center path tonight," she said. "The part no one uses after sunset."
-
-Piper swallowed. "The center looks... very big."
-
-"Exactly," Aurora said with a grin.
-
-Bjorn Bigpaws stood by the shore with a coiled safety rope and his thermos. "I will remain here, dignified and unconcerned," he announced.
-
-Piper narrowed her eyes. "You're concerned."
-
-Bjorn sniffed. "Profoundly concerned."
-
-Piper stepped onto the open ice.
-
-One glide. Smooth.
-
-Two glides. Clean.
-
-Three glides. Wonderful.
-
-Then she looked down.
-
-Beneath the translucent ice, old frozen cracks ran like silver lightning. Deep. Endless. Her chest tightened.
-
-The more she stared, the more she felt herself wobbling.
-
-A wind gust pushed her board sideways. She dropped to one knee.
-
-"AURORA!" she shouted.
-
-Aurora turned instantly and reached out one paw. "Eyes up, Piper. Not down. Come to me one breath at a time."
-
-"I can't," Piper whispered.
-
-"You can," Aurora said calmly. "I'm right here."
-
-Piper took a breath.
-
-She stood.
-
-Another breath.
-
-One tiny glide.
-
-Another breath.
-
-One more.
-
-A hard gust hit and she slipped again, board skittering.
-
-"Piper!" Bjorn called from shore, rope ready.
-
-Piper squeezed her eyes shut for half a second, then opened them and fixed on Aurora's face.
-
-Not the ice.
-Not the cracks.
-Not the fear.
-
-Just Aurora.
-
-She pushed once more and reached Aurora's paw.
-
-Aurora gripped tight. "There you are," she said.
-
-Together they crossed the final stretch to the far bank, laughing breathlessly when their boards touched snow.
-
-On the way back, they moved in tandem, turning together and keeping their eyes on each other whenever wind rose.
-
-At shore, Bjorn wrapped Piper in an enormous blanket and poured warm tea into a tiny cup.
-
-Piper held it with trembling flippers.
-
-"I thought courage meant never wobbling," she said.
-
-Aurora sat beside her. "No. Courage means wobbling and moving anyway."
-
-Bjorn nodded. "Courage is often just the next small step taken before panic finishes speaking."
-
-Piper looked back over the moonlit lake.
-
-It still looked big.
-
-But now big did not mean impossible.
-
-She smiled into her tea.
-
-"Tomorrow night," she said, "same path."
-
-Aurora grinned. "I'll race you."
-
-"Last one buys cocoa," Bjorn added.
-
-And all three agreed that fear had lost this round.
+Piper wanted to cross that wide, dark middle more than anything. She hopped onto her glittery board.
 
 ---
 
-## Cozy Landing
+One **glide** — moving smoothly over ice — and she was out, smooth as butter on hot toast.
 
-Courage is not the absence of wobble. It’s wobbling forward with your eyes on what matters most.
+Two glides. Clean. Three glides. Wonderful. "Slide into it!" sang Piper.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Far ahead, Aurora waited under the moon, one big paw held out. "Come on, Piper! Eyes on me!"
 
-- **Inspiration:** Peter on the water
-- **Theme Check:** Bravery happens while knees wobble.
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (penguin wipeout save, seal applause, narwhal cameo, etc.).
+Then Piper looked down.
 
-## Snowy Giggle Check-In
+Under the clear ice, old frozen cracks zigzagged like silver lightning, deep and endless.
 
-- What was the silliest moment in **14: Piper on the Moonlit Ice**?
-- Which character would you want beside you on a snowy adventure tonight?
-- If you could add one funny winter creature to this story (narwhal, seal, puffin, arctic fox, etc.), who would it be and what chaos would they cause?
+Her crest flattened. Her knees knocked. Her board began to wobble, wibble, wobble.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core: **Courage while afraid**
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Then pink sparkles burst over the ice, and Sailor Moon landed with a flourish, long twin-tails flying.
+
+"In the name of the moon," cried Sailor Moon, striking her grandest pose, "I shall glide!"
+
+Her left red boot slipped. Her right red boot slipped. Her arms whirled like a startled windmill.
+
+WHUMP. Sailor Moon landed flat on her back and slid away across the lake, still holding her pose.
+
+"I'm okaaaaay!" wailed Sailor Moon from the far side, lying in the snow and waving one boot.
+
+---
+
+Her slide sent a shiver through the ice. Piper's board skittered. She dropped to one knee. "AURORA!"
+
+On the shore, Bjorn leapt up, spilling tea down his tummy. "Hold on, Piper!"
+
+He swung the rope round and round like a very worried lasso, and let it fly.
+
+The rope sailed high, looped once, and landed neatly on his own head. Bjorn's bent ear poked out.
+
+---
+
+Out in the middle, Aurora skied to Piper in three swift strides and held out her paw.
+
+"Eyes up, Piper," said Aurora. "Not on the cracks. On me."
+
+"I can't," whispered Piper, and her flippers shook.
+
+"You can," said Aurora softly. "I'm right here. One breath at a time."
+
+Piper took a breath. She stood. Another breath. One tiny, wobbly glide.
+
+A gust shoved her board. She tipped, then fixed her eyes on the shimmer on Aurora's brow.
+
+She pushed once more and caught Aurora's paw. "There you are," said Aurora, and held on tight.
+
+---
+
+Piper looked up and gasped. The moon had laid a shining silver path straight across the lake.
+
+Paw in flipper, they swooshed down it together, leaning when Aurora leaned, curving when Aurora curved.
+
+From up here, the cracks below looked less like lightning and more like pretty silver ribbons.
+
+At the far shore, board and skis crunched onto snow, and they toppled over in a laughing heap.
+
+---
+
+Back home, Bjorn wrapped Piper in an enormous blanket, the rope still draped over his ear.
+
+He poured warm tea into a tiny cup. "I was only slightly worried," he said. "Hugely."
+
+"I thought courage meant never wobbling," said Piper, cradling the cup in both flippers.
+
+"Courage is wobbling and coming anyway," said Aurora, "with your eyes on a friend."
+
+Piper looked out over the moonlit lake. It still looked big. But big wasn't the same as impossible.
+
+"Tomorrow night," yawned Piper, "same path."
+
+"Last one across buys cocoa," mumbled Bjorn, and dozed off against his thermos with a happy snore.
+
+---
 
 ## Goodnight Blessing
+When the ice looks wide and the dark looks deep, may you lift your eyes to a friend who is holding out a paw. Wobble if you must, little one, and keep coming. Goodnight.
 
-*If tomorrow asks a brave step from you,*  
-*may you find it.*  
-*If your knees shake,*  
-*may you keep going gently.*  
-*If fear gets loud,*  
-*may love be louder.*  
-*One breath. One glide. One more.*  
-*Goodnight, brave boarder.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a wide frozen lake at night under a huge full moon: a tall sleek emperor penguin with a golden-orange neck patch wobbling on one knee on a glittery blue snowboard, silver cracks glowing under the clear ice, an athletic young polar bear with a shimmering swirl on her brow on iridescent green-pink-violet skis reaching out one big paw, and far across the ice an anime heroine with long blond twin-tails in a white-and-blue sailor uniform sliding away on her back, still posing, pink sparkles trailing. Silver, midnight-blue and rainbow-shimmer palette, funny and brave.
+2. Character portrait — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, gliding on a glittery blue snowboard with silver snowflakes, eyes lifted up toward the moon, flippers out for balance, a shining moon path on the ice behind her. Soft moonlit storybook style.
+3. Closing scene — a snowy lakeshore at night: an emperor penguin wrapped in an enormous blanket sipping from a tiny cup, an athletic polar bear with iridescent skis sitting beside her, and a huge regal polar bear with one bent ear dozing against his dented red thermos with a coiled rope draped over his ear, the silver moon path glowing across the lake. Calm, cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Moonlit frozen lake with Piper on snowboard reaching toward Aurora's outstretched paw, Bjorn on shore with rope and lantern, dramatic but cozy children's illustration.
-
-**Scene 1 — First Wobble:**  
-> Piper looking down through translucent ice at silver crack patterns, wind lifting snow, expression anxious but determined.
-
-**Scene 2 — Eyes Up:**  
-> Aurora calm and steady in center frame, Piper breathing and regaining balance, visual contrast between stormy wind and focused faces.
-
-**Scene 3 — Warm Shore:**  
-> Bjorn wrapping Piper in blanket, steaming tea under moonlight, soft emotional relief scene.
-
----
-
-## Video Prompts
-
-**Cinematic Crossing:**  
-> Wide moonlit lake, two skiers crossing, wind builds, Piper wobbles, intimate rescue by Aurora, hopeful score.
-
-**Breath and Step Sequence:**  
-> Close-up cuts: breath in cold air, board edges scraping ice, gloved paw reaching, fear to calm transition.
-
-**Ending Shot:**  
-> Trio by the shore with lantern and tea, camera pulling back over serene lake and stars.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-Use these add-ons with every image/video prompt in this story to keep visuals consistent and lively.
-
-- **Character Lock:** Keep **Piper** visually consistent across shots (same outfit colors, board/ski design, and size relationships).
-- **Style Lock:** cozy storybook fantasy, soft volumetric snowfall, aurora glow, warm rim-light, expressive faces, playful motion arcs.
-- **Camera Mix:** include at least one **wide establishing shot**, one **medium character performance shot**, and one **low-angle action shot**.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, joyful group reactions.
-- **Kid-Safe Tone:** wonder + comedy, never frightening; challenges feel adventurous, not scary.
-- **Negative Prompt (optional):** no horror, no photoreal harshness, no gloomy desaturated palette, no weapons, no realistic peril.
-
+## Animation Notes
+- **Cast:**
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `AURORA` — Aurora Frostholm: an athletic young polar bear with a swirl of shimmering fur on her brow, on iridescent skis that shift green, pink and violet like the northern lights; voice: sparky, fast, laughing.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `SAILORMOON` — Sailor Moon: an anime girl with very long blond twin-tails in two buns, a white-and-blue sailor uniform with a red bow and red boots, a crescent tiara; voice: dramatic, then whiny, food-loving.
+- **Scenes:**
+  1. The shore of Frozen Mirror Lake at night: a wide dark glassy lake under a bright moon, a snowy bank, a coiled rope and a red thermos.
+  2. Out on the open ice at night: clear ice with silver cracks deep below, moonlight, Aurora waiting far out in the middle.
+  3. The open ice at night with pink sparkles bursting, an anime heroine in a sailor uniform posing, slipping and sliding away toward the far shore.
+  4. The lake shore at night: Bjorn on his feet, spilled tea, a rope swinging overhead, the lake beyond.
+  5. The middle of the lake at night: Piper on one knee on her board, Aurora reaching out a paw, silver cracks under the ice.
+  6. The lake at night with a shining silver moon path laid straight across the ice, the far shore of soft snow.
+  7. Back on the home shore at night: an enormous blanket, a tiny tea cup, the red thermos, the moon path glowing on the lake.
+- **Cameo shot:** beats 15–19, scene 3; speaks: yes
+- **Budget:** 638 narrated words · 41 beats · 7 scenes · est. 4:43

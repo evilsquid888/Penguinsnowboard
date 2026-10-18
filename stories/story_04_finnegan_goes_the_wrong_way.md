@@ -1,213 +1,136 @@
 # Story 4: Finnegan Goes the Wrong Way
-### *Inspired by Jonah and the Whale — Jonah 1–3*
-**Characters:** Finnegan Flipsworth, Magnus Meltsworth, Nora Snowmane
-**Setting:** Frostpeak Valley, The Icy Underground River, The Snowfall Plains
+
+**Main Character:** Finnegan Flipsworth
+**Guest Characters:** Nora Snowmane; Magnus Meltsworth; three stubborn old glacier foxes
+**Bible Inspiration:** Jonah and the Whale (Jonah 1–3)
+**Setting:** Frostpeak Valley, a glittering ice cavern under the mountain, and the Snowfall Plains, on a bright winter day
 **Theme:** Running away doesn't fix things; second chances are real and wonderful
+**Snow Spotlight:** **switch** — riding with your other foot forward
+**Cameo:** Wailord (Pokémon) — surfaces like a hill under Finnegan in the cavern lake and blows a snow spout that launches him the wrong way again
 
 ---
 
-> *Get comfortable. This is a story about a penguin who ran the wrong direction — and found out that you can't outsnowboard your calling.*
+Finnegan Flipsworth arrived at the valley meeting the way he arrived everywhere: sideways, airborne and yelling.
+
+"WOOOHOOOOO — wait, how do I stop?!" cried Finnegan, and stopped in a snow pile, face-first. Poof.
+
+Nora Snowmane sipped her cocoa. "Someone needs to go to the Snowfall Plains," said Nora.
+
+"Bad grey ice is spreading over their sledding hill, and nobody there will listen," said Nora.
+
+"We need someone loud," said Nora, "who keeps going until everybody pays attention." Every head turned to Finnegan.
+
+Finnegan's yellow eyebrow-feathers boinged straight up. "Oh no," said Finnegan. "Nope. WRONG penguin!"
 
 ---
 
-## Opening Wink
+He grabbed his red board, pointed it at the far side of the mountain, and launched.
 
+Past the trail. Past the trees. Straight into the icy back chute that nobody rides on purpose.
 
-*Revision Pass 3 Spark:* A puffin spectator shouted unhelpful directions with complete confidence and excellent enthusiasm.
+WHOOSH! Down he went, bouncing off blue walls, boing, boing, boing, eyebrows flapping.
 
-Finnegan promised to follow directions this time, which is exactly what he says right before doing the opposite at top speed.
+SPLOOSH! He shot out into a huge glittering ice cavern with a still blue lake in the middle.
 
-## The Story
-
-There was a task that needed doing in Frostpeak Valley.
-
-Nobody much wanted to do it.
-
-The task was this: the Snowfall Plains — a wide, flat stretch of frozen tundra on the far northern side of the mountain — had developed a Problem. The Problem was a great big patch of bad ice. Not the exciting kind of bad ice that makes for a thrilling run. The *boring* kind of bad ice: thin, grey, unloved, slowly spreading and ruining the best sledding hill for miles.
-
-Everybody knew about the bad ice. Everybody agreed it was a shame. Everybody walked right past the task of Actually Doing Something About It.
-
-But one morning, Nora Snowmane called a valley meeting and looked around at everyone with those warm steady eyes of hers and said:
-
-"Someone needs to go to the Snowfall Plains, talk to the ice-layers there, and help them fix the bad patch before it spreads to the whole hill. Someone brave, someone loud, someone with a lot of energy."
-
-Everyone slowly turned to look at Finnegan Flipsworth.
-
-Finnegan — wild yellow pompom eyebrow-feathers standing straight up, bright red snowboard covered in fish stickers leaning against his knee — felt every eye in the valley land on him.
-
-"Oh no," said Finnegan.
-
-"The Snowfall Plains ice-layers are stubborn," Nora said. "It'll take someone persistent."
-
-"Nope," said Finnegan.
-
-"Someone who doesn't give up easily."
-
-"Absolutely not," said Finnegan.
-
-"Someone who makes a lot of noise until people pay attention."
-
-"I am the WRONG penguin for this," said Finnegan, and he immediately grabbed his snowboard, pointed it down the steepest slope on the opposite side of the mountain, and yelled **"WOOOHOOOO — wait, how do I STOP?!"** and launched himself in entirely the wrong direction.
+"Ha! Nobody will find me here!" shouted Finnegan. His echo said it back eleven times, which was annoying.
 
 ---
 
-There was, on the back side of the mountain, a very large ice chute that fed into the underground glacier river. Nobody rode it on purpose. The signs said DO NOT ENTER (Finnegan had always assumed those signs were for other penguins).
+He climbed onto a smooth blue island in the lake. Then the island rose. It was Wailord!
 
-Finnegan hit the entrance of the chute at approximately too-fast miles per hour.
+Wailord was a gigantic round blue-and-cream whale, big as a hill. "WHOOOM," he said, which means hello.
 
-*WHOOOOOOSH.*
+"Nice whale," whispered Finnegan. "Good whale. Which way is OUT?"
 
-Down the chute he went, spinning and tumbling and bouncing off the icy walls until — with a tremendous *SPLOOOSH* — he shot out the bottom into the underground river and immediately got stuck, in the most embarrassing possible way, inside a great rounded ice pocket in the glacier wall. It was dark. It was cold. The water gurgled past him. His red snowboard with the fish stickers was wedged in beside him.
+Wailord took one deep, happy breath, and blew a mighty spout of snow from his blowhole. FWOOSH!
 
-It was, in fact, not unlike being inside a very large fish.
+Up shot Finnegan, tumbling through the air. The wrong way. Again.
 
-Except slightly colder.
-
----
-
-Finnegan sat there for a long time.
-
-It was, if he was being honest — and when you're alone in a dark ice cave with nothing to do, honesty becomes surprisingly easy — not that much fun.
-
-He thought about the Snowfall Plains. He thought about the bad ice spreading over the sledding hill. He thought about how much he hated being stuck. He thought about how all his running away had led him here, which was *worse* than the thing he'd been running from.
-
-He thought: *Maybe I should have just... gone.*
-
-He thought: *Maybe the loud noisy energetic penguin who doesn't give up is exactly who they needed.*
-
-He sat with this thought for what felt like a very long time.
-
-Then, from somewhere upstream, he heard a voice.
-
-"Finnegan. I know you're in there."
-
-It was **Magnus Meltsworth**, polar bear of ancient and grumpy disposition, standing at the mouth of the ice pocket with an extremely long rescue pole, wearing an expression of deep personal inconvenience.
-
-"Magnus?" Finnegan croaked.
-
-"Obviously," said Magnus. "Nora sent me. Half the valley knew you'd end up in the glacier cave eventually. It was only a matter of when." He extended the pole. "Take it."
-
-"I'm going to the Snowfall Plains," Finnegan said, before he'd even fully decided.
-
-Magnus stared at him. "I know."
-
-"I should have gone in the first place."
-
-"Yes," said Magnus. "You should have." A pause. "Don't make it a speech. Take the pole."
-
-Finnegan grabbed the pole. Magnus pulled with the magnificent muscle of a grumpy polar bear who was *fine, just doing this once*, and out came Finnegan in a cascade of ice-water, gasping and blinking and wild-eyebrowed.
-
-He stood up. He shook the water off. He picked up his red snowboard.
-
-"*Fine,*" said Magnus, to nobody in particular. "But I'm only doing this once."
+Wailord sank slowly back under the lake, smiling, and puffed one last little snow bubble goodbye.
 
 ---
 
-The Snowfall Plains ice-layers were indeed stubborn. They were three old glacier foxes who sat in a warming hut playing cards and insisting the bad ice wasn't their problem, thank you very much, they'd been laying ice this way for forty years and it was fine.
+Plop. Finnegan landed in a round pocket of ice in the cavern wall, wedged in tight.
 
-Finnegan arrived — still slightly damp, eyebrow-feathers at maximum amplitude — and knocked on the door.
+It was drippy and cold and gloomy, rather like the inside of a very big fish.
 
-*"HEY!"* he announced. *"THE SLEDDING HILL IS BEING RUINED AND WE NEED TO FIX IT AND I KNOW YOU DON'T WANT TO HEAR THIS BUT I AM NOT LEAVING UNTIL YOU LISTEN."*
+Finnegan sat very still, which was a first. His eyebrow-feathers drooped, one, then the other.
 
-The glacier foxes opened the door and looked at him.
+"All that running," said Finnegan, "and I ended up somewhere worse than where I started."
 
-*"...ALSO I HAVE BARNABY'S FISH CRACKERS, WHICH I KNOW NORA PUT IN MY VEST BECAUSE SHE THINKS OF EVERYTHING."*
-
-He held up a large bag of fish crackers.
-
-The glacier foxes looked at the fish crackers. They looked at each other. They opened the door wider.
-
-Six hours later, Finnegan and the glacier foxes had repaired the entire bad ice patch. It took energy. It took noise. It took someone who would not be ignored and would not go away and would not let the problem just keep being a problem.
-
-It took, in other words, exactly Finnegan Flipsworth.
-
-He stood on the fixed sledding hill as the sun set over the Snowfall Plains — red and gold and spectacular — and took one very long, very satisfied, slightly damp breath.
-
-*Of course,* he thought. *Of course it was me.*
-
-He should have gone the first time.
-
-But he was glad he'd gone at all.
+"Maybe loud is exactly what they need," he whispered, very quietly for him.
 
 ---
 
-## Cozy Landing
+A long rescue pole poked into the pocket. Bonk. Right on Finnegan's beak.
 
-Wrong turns happen. Good friends, honest apologies, and one very patient mountain can still bring you home.
+"Grab it," grumbled Magnus Meltsworth, on his ancient wooden ski planks, looking deeply inconvenienced.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"I'm going to the Snowfall Plains," blurted Finnegan. "I should have gone the first time."
 
-- **Inspiration:** Jonah
-- **Theme Check:** Running away usually adds extra snowdrifts.
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (penguin wipeout save, seal applause, narwhal cameo, etc.).
+"Yes," said Magnus. "Don't make it a speech. Grab the pole."
 
-## Snowy Giggle Check-In
+Magnus heaved. Out popped Finnegan like a cork, in a whoosh of icy water.
 
-- What was the silliest moment in **4: Finnegan Goes the Wrong Way**?
-- Which character would you want beside you on a snowy adventure tonight?
-- If you could add one funny winter creature to this story (narwhal, seal, puffin, arctic fox, etc.), who would it be and what chaos would they cause?
+"Fine," said Magnus. "But this is my one noble act for the week."
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core: **Second chances after wrong turns**
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+To go back, Finnegan turned his board around to ride **switch** — riding with your other foot forward.
+
+He wobbled. He flailed. He sat down very suddenly, with a splat.
+
+Magnus leaned on his pole. "You can always turn around," said Magnus. "That's what a second chance is."
+
+Finnegan stood up, found his balance, other foot forward, and carved out of the cavern toward the plains.
+
+---
+
+On the Snowfall Plains, three stubborn old glacier foxes sat in their hut, playing pebbles.
+
+Outside, a wide grey patch of bad ice crept across their sledding hill like a spilled puddle.
+
+Finnegan burst in. "HEY! YOUR HILL IS GOING GREY, AND I'M STAYING RIGHT HERE UNTIL YOU LISTEN!"
+
+The foxes flattened their ears. Then he held up fish crackers. Their ears popped right up.
+
+All afternoon they scraped and smoothed and sprinkled fresh snow, Finnegan loudest of all.
+
+---
+
+When the sun turned the plains pink and gold, the sledding hill shone smooth and white.
+
+Finnegan rode down it switch, slow and steady, while the foxes cheered from their sleds.
+
+He flopped onto his back in the soft snow and let out the biggest, happiest yawn.
+
+"Second time's the charm," said Finnegan. Then, very softly, "Woohoo."
+
+---
 
 ## Goodnight Blessing
+When you've gone the wrong way, you can always turn around. Second chances are waiting, warm and patient as the snow. Rest now, brave heart, and let tomorrow be your second try. Goodnight.
 
-*Close your eyes, traveler.*
-*Sometimes we run the wrong way*
-*because we're scared we're not enough.*
-*But you are enough.*
-*You were made for exactly what you're here for.*
-*And if you've been running the wrong way —*
-*it's okay. You can turn around.*
-*There are second chances waiting.*
-*Goodnight. Rest in that grace.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a huge glittering blue ice cavern with a still lake: a gigantic round blue-and-cream whale as big as a hill rising out of the water, blowing a tall spout of snow from its blowhole, and a scrappy rockhopper penguin with spiky yellow eyebrow-feathers and a red snowboard with fish and lightning-bolt stickers tumbling high through the air, eyebrows flapping. Icy blues, cream and bright red, funny and gentle.
+2. Character portrait — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers in switch stance, wobbling, dripping wet, grinning. Soft storybook lighting, pale ice-blue background.
+3. Closing scene — wide snowy plains in pink and gold late-afternoon light: a smooth white sledding hill, three old glacier foxes cheering on sleds outside a small wooden hut, a rockhopper penguin lying on his back in the snow yawning beside his red snowboard. Soft pink, gold and white palette, calm and cozy.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**
-> A wild-eyebrowed penguin shoots out of an underground ice chute into a dark glacier cave, splash of water everywhere, red snowboard wedged beside him. He sits in the dark blue ice pocket, looking contemplative. Above, through a crack of ice, a single star is visible. Style: moody watercolor, deep blues and blacks with one warm spot of light, funny but tender.
-
-**Scene 1 — Running the Wrong Way:**
-> A penguin with spectacular yellow pompom eyebrows launches down the wrong slope on a red snowboard, arms flailing, scarf trailing. Signs behind him read DO NOT ENTER. Other animals watch with expressions of knowing resignation. Style: energetic, comedic, full motion.
-
-**Scene 2 — Stuck in the Ice Cave:**
-> A small penguin sitting alone in a rounded dark blue ice pocket, water flowing past, fish-sticker snowboard wedged beside him. He looks thoughtful — a little sad, a little sheepish — in the blue-grey dark. One shaft of cold light from above. Style: quiet, reflective, intimate. A moment of reckoning.
-
-**Scene 3 — The Fixed Hill:**
-> Sunset over a wide flat snowy plain. A penguin with wild eyebrows stands at the top of a perfect sledding hill, arms open, the great red-and-gold sky behind him. Three glacier foxes wave from below. Magnus watches with arms crossed but the hint of a smile. Style: wide, triumphant, warm golden sunset.
-
----
-
-## Video Prompts
-
-**The Escape:**
-> Fast, comedic animation: Finnegan spots everyone looking at him, grabs his board, and launches down the wrong slope. Signs blur past. Speed increases. The ice chute entrance appears. He hits it. CUT TO: darkness, spinning, echoing tunnel sounds. SPLOOOSH. Silence. Dark cave. Dripping water. Score: frantic strings → silence.
-
-**The Cave Monologue:**
-> Quiet, intimate scene. Close on Finnegan's face in the blue ice cave. His over-the-top expression slowly settles into something genuine and thoughtful. The dripping water, the dark, the stillness. This is the moment he knows he has to go back. Music: single quiet piano note, then slowly building warmth. No words needed.
-
-**Magnus to the Rescue:**
-> Magnus appears at the cave mouth, completely unimpressed, extending the rescue pole. Finnegan grabs it. Magnus pulls with enormous effort, grumbling audibly. Out Finnegan comes in a splash. Magnus shakes his head. Finnegan, soaking wet and grinning, says: "I'm going to the Snowfall Plains." Long pause from Magnus. Then: "I know." Warm, funny, gruff-but-loving tone. Score: gentle horns.
-
----
-
-*Goodnight. The hill is fixed. You can go to sleep now.*
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-Use these add-ons with every image/video prompt in this story to keep visuals consistent and lively.
-
-- **Character Lock:** Keep **Finnegan** visually consistent across shots (same outfit colors, board/ski design, and size relationships).
-- **Style Lock:** cozy storybook fantasy, soft volumetric snowfall, aurora glow, warm rim-light, expressive faces, playful motion arcs.
-- **Camera Mix:** include at least one **wide establishing shot**, one **medium character performance shot**, and one **low-angle action shot**.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, joyful group reactions.
-- **Kid-Safe Tone:** wonder + comedy, never frightening; challenges feel adventurous, not scary.
-- **Negative Prompt (optional):** no horror, no photoreal harshness, no gloomy desaturated palette, no weapons, no realistic peril.
-
+## Animation Notes
+- **Cast:**
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `FOXES` — three stubborn old glacier foxes: grey-white arctic foxes with frosty muzzles, one in a knitted cap, one with a long fluffy tail, one very round; voice: creaky, stubborn, snacky.
+  - `WAILORD` — Wailord: a gigantic round blue-and-cream whale Pokémon as big as a hill, tiny eyes, a blowhole that spouts snow; voice: a deep happy whoom.
+- **Scenes:**
+  1. Outside the Cocoa Warming Hut on a bright winter morning: a ring of valley friends, a big snow pile, steaming cocoa.
+  2. The far side of the mountain by day: an icy blue back chute plunging down into a glittering ice cavern with a still blue lake.
+  3. The ice cavern lake: a smooth blue island rising out of the water into a gigantic whale, a tall snow spout.
+  4. A round pocket of ice in the cavern wall, dim and drippy, a red snowboard wedged inside.
+  5. The mouth of the ice pocket in the cavern: a long rescue pole, splashing icy water.
+  6. The cavern floor sloping up toward daylight, a penguin wobbling on his board in switch stance.
+  7. The Snowfall Plains by day: a small wooden hut with a pebble game inside, a sledding hill with a creeping grey patch of ice.
+  8. The Snowfall Plains in pink and gold late-afternoon light: the sledding hill smooth and white, sleds at the bottom.
+- **Cameo shot:** beats 12–17, scene 3; speaks: yes
+- **Budget:** 653 narrated words · 41 beats · 8 scenes · est. 4:49

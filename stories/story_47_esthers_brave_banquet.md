@@ -1,202 +1,133 @@
 # Story 47: Esther's Brave Banquet
-### *Inspired by Esther's Courage — Esther 4–7*
-**Characters:** Esti Stoat, Aurora Frostholm  
-**Setting:** Frostpeak Valley, Winter Palace  
+
+**Main Character:** Esti Stoat
+**Guest Characters:** Pip Starling; Aurora Frostholm; Aldric, a beaver who chairs the Games committee
+**Bible Inspiration:** Esther's Courage (Esther 4–7)
+**Setting:** The Winter Palace, a glittering ice palace on top of Palace Hill, from a busy morning to a lantern-lit banquet night
 **Theme:** Courage for others
+**Snow Spotlight:** **toboggan** — a long flat sled
+**Cameo:** Princess Peach (Mario) — arrives early to the banquet and gives Esti a long, long royal wave from the palace steps
 
 ---
 
-## Opening Wink
+In the Winter Palace equipment room, a small white stoat in a long amber scarf was untangling skates.
 
-*Revision Pass 3 Spark:* The bravest creatures in Frostpeak Valley were not always the biggest ones. Sometimes they were small, nervous stoats in their best scarves, shaking slightly but walking forward anyway.
+Esti Stoat tugged one lace too hard, and twelve pairs of skates clattered down on her head.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+Out from the pile popped a little starling, feathers ruffled. "Morning, Esti!" chirped Pip.
 
-## The Story
+Pip Starling had laced up these rental skates every single morning for a year and a half.
 
-**Esti Stoat** was not, by nature, a creature who spoke up in meetings.
+But today, Pip's wings drooped low. "There's a new rule," said Pip. "Only five-year valley animals can skate."
 
-She was small — even for a stoat — with a winter-white coat, a hand-knitted amber scarf that came almost to her knees, and the kind of quiet, watchful quality that meant she noticed everything and said very little. She worked in the Winter Palace's equipment room, keeping records of rentals and maintaining the boot-fitting inventory, and she was very good at her job, and almost nobody knew her name.
-
-Which made what she was about to do considerably more terrifying.
-
-The problem had started two weeks ago, when the Winter Palace Games Committee — a seven-member body of senior animals who organized all official valley competitions — had passed a new rule. The rule was called the **Valley Residency Requirement**, and what it said was this: only creatures who had lived in Frostpeak Valley for five or more years could enter the Winter Palace's official skating events.
-
-This sounded reasonable until you realized what it meant in practice.
-
-The Nestling Flock — a group of seventeen young birds who had arrived in the valley eighteen months ago, refugees from a storm that had destroyed their original home — loved skating. They had learned at the Winter Palace's morning sessions. They had gotten good. Several of them were the best junior skaters in the valley. And now, under the new rule, they could not compete.
-
-Nobody on the Games Committee had meant to hurt anyone. They'd been trying to solve a different problem — crowded qualification rounds — and they hadn't thought through who the residency rule would affect. But the effect was real, and the Nestling Flock was heartbroken, and nobody seemed to be doing anything about it.
-
-**Aurora Frostholm** found Esti sitting at the equipment counter with her forehead resting on the rental ledger.
-
-"You know about the rule," said Aurora.
-
-"Everyone knows about the rule."
-
-"You're the only person in the valley who has personally fitted skates for every single member of the Nestling Flock," said Aurora. "You know their names. You know which ones have been working on their footwork for six months straight. You know little Pip Starling practiced until her ankles ached."
-
-"I do know that," said Esti quietly.
-
-"The Games Committee listens to people who work in the Palace. You have access they don't."
-
-Esti looked up. "They're very senior animals. I'm the equipment records keeper. They're not going to listen to—"
-
-"You won't know until you try," said Aurora. "And if you don't try, you already know the answer."
-
-A silence.
-
-"What if I say the wrong thing? What if they dismiss me before I finish? What if I get nervous and forget my words and just sort of—" Esti made a gesture that suggested dissolving into the floor.
-
-"Then you get nervous and you still say it," said Aurora. "The Nestling Flock didn't choose to come here without five years of residency. They arrived in a storm. Pip Starling has been here eighteen months and she works harder than anyone. That's the truth. You know that truth. You just have to be willing to say it in a room that feels too big."
+"My flock came in a storm, just eighteen months ago," said Pip. "So we're out."
 
 ---
 
-Esti spent three days preparing.
+Aurora Frostholm skidded in on her shimmering skis and stopped in a spray of sparkle.
 
-She read the original committee meeting notes. She made a list of every member of the Nestling Flock and their training hours and their skill progression. She wrote out what she wanted to say four times, crossed it out three times, and kept the fourth version because it was the only honest one — the one where she stopped trying to sound important and just said what was true.
+"The Games committee feasts at the palace banquet later," said Aurora. "Somebody has to tell them."
 
-On the morning of the committee's regular meeting, she put on her amber scarf. She took a very deep breath. She walked to the meeting room door.
+"Me?" squeaked Esti. "They're grand old animals. I'm the stoat who untangles laces."
 
-She almost turned around twice. Once at the door, and once just inside it, when seven senior animals looked up from their agenda and she became suddenly, intensely aware that she was small and they were large and she had not been invited.
+"You've fitted skates for every bird in that flock," said Aurora. "You know all their names."
 
-"I'm sorry to interrupt," she said. Her voice was steadier than she expected. "My name is Esti Stoat. I work in the equipment room. I have something to ask the committee about the residency rule."
+"Maybe you're in this palace for exactly a time like this," said Aurora gently.
 
-The committee chairperson — a large beaver named Aldric — peered at her over his reading glasses. "The agenda is full today."
-
-"I know," said Esti. "I'll be brief."
-
-She was not, in the end, particularly brief. But she was thorough and she was honest, and she said things like *Pip Starling has logged more practice hours in eighteen months than most five-year residents log in three* and *they didn't choose to arrive without history; the storm chose for them*, and she said them looking directly at Aldric without looking away, even when her knees were uncertain about the whole enterprise.
-
-When she finished, there was a silence.
-
-Then Aldric took off his reading glasses.
-
-"How many members of the Nestling Flock are currently registered for the spring competition?"
-
-"Eleven," said Esti. "They registered before the rule passed. They've been training for four months."
-
-Another silence. The committee members looked at each other.
-
-"We could add a training-hours provision," said one of the members slowly. "Equivalent standing for creatures who can demonstrate equivalent dedication, regardless of years of residency."
-
-"That would address the problem," said Aldric.
-
-"And it's fairer than the original rule," said a second member.
-
-"It's considerably fairer," said Aldric. He looked at Esti. "Thank you, Miss Stoat. This was — useful."
-
-Esti nodded. She walked out.
-
-In the hallway, she sat down on a bench and her knees finished being uncertain all at once, because they had been waiting politely while she needed them.
+Esti's scarf trembled all the way down to her toes. "All right," whispered Esti. "I'll try."
 
 ---
 
-**Aurora** found her there five minutes later.
+That evening, Esti hopped onto a **toboggan** — a long flat sled — at the top of Palace Hill.
 
-"Well?" said Aurora.
+Whoosh! Down she zoomed, her scarf streaming behind her like a long amber flag.
 
-"They're going to change it," said Esti. "I think. They didn't say for certain, but they're going to change it."
+She hit a bump, flew up, and landed facing backward, still zooming, still holding on.
 
-Aurora sat down beside her. "You went in."
+The sled shot through a snowdrift and came out wearing it like a giant white hat.
 
-"I went in."
-
-"Was it terrifying?"
-
-"Extremely," said Esti. "The whole time. I was terrified the entire time."
-
-"But you said the true thing."
-
-Esti thought about Pip Starling's ankles. She thought about seventeen birds who had arrived in a storm and built a home from nothing and laced up skates they'd rented from her counter every single Tuesday and Thursday morning for a year and a half.
-
-"It wasn't really about me," she said. "When you realize it's not about you, it gets easier. Just slightly."
-
-Three days later, the committee posted the revised rule. The training-hours provision was there, clearly worded, fair. Eleven members of the Nestling Flock would be competing in the spring event.
-
-When Pip Starling came to pick up her rental skates that Thursday morning, Esti handed them over as usual.
-
-"I heard the rule changed," said Pip.
-
-"Yes," said Esti.
-
-"Do you know who asked them to change it?"
-
-Esti straightened the rental ledger. "Someone who knew your training hours," she said.
-
-Pip looked at her.
-
-"The skates are ready," said Esti. "Don't be late for the ice."
+It skidded to a stop at the palace steps, and Esti tumbled off into a soft snowbank. Poof.
 
 ---
 
+At the top of the steps stood Princess Peach, pink gown, white fur stole, golden crown.
+
+"Am I early?" asked Peach sweetly. "I'm always a teeny bit early."
+
+She gave Esti a royal wave. A long, slow, graceful royal wave. It kept going.
+
+Esti waved back. Peach went on waving. Esti waved again, with both paws, to be polite.
+
+"Lovely scarf," said Peach, still waving, smiling gently, endlessly.
+
+Esti tiptoed past and slipped inside. Behind her, Peach waved on from the top step, glowing.
+
 ---
 
-## Cozy Landing
+The banquet hall glittered with ice chandeliers, and a long table steamed with berry pies.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+At its head sat Aldric the beaver, chewing thoughtfully on a breadstick. Crunch.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Esti's knees knocked together like two little drumsticks. Clackety-clack.
 
-- **Inspiration:** Esther's Courage — Esther 4–7
-- **Theme Check:** Courage for others
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Uninvited, she stepped forward anyway. "Excuse me," said Esti, steadier than she expected.
 
-## Snowy Giggle Check-In
+"This is a feast, not a meeting," rumbled Aldric, peering over his little round spectacles.
 
-- What made you giggle most in **Story 47: Esther's Brave Banquet**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"Then I'll be quick," said Esti, and she was not very quick at all.
 
-## Fun Theme Checklist (Revision Pass 1)
+"The starling flock came here in a storm," said Esti. "They never chose that. The storm did."
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+"Pip practices every single morning. She works harder than any skater I know," said Esti.
+
+---
+
+The hall went so quiet you could hear a pie cooling.
+
+Aldric set down his breadstick. "Then hard work should count, not only years," said Aldric slowly.
+
+"The rule changes tonight," said Aldric. "Every skater who trains may skate."
+
+Esti's knees gave out all at once, and she sat down, plop, right into a berry pie.
+
+"It wasn't about me," said Esti, licking pie off her whiskers. "That made being brave easier."
+
+---
+
+Outside, lanterns glowed along the palace steps, and Pip came fluttering up the hill.
+
+"I heard the rule changed," said Pip. "Do you know who asked them?"
+
+"Someone who knew your practice hours," said Esti, and handed Pip her rental skates.
+
+Aurora pulled the toboggan up beside them, and the three friends squeezed on together.
+
+They slid home slowly under the stars, Esti's amber scarf trailing, warm and brave and sleepy.
+
+---
 
 ## Goodnight Blessing
+May you be brave for someone who needs you, even when your knees knock. Small voices can change big rooms. Rest now, little brave one, warm and loved. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a glittering ice palace at dusk: a small white stoat in a very long amber scarf tumbles off a long wooden toboggan into a soft snowbank at the foot of the palace steps, while at the top a tall princess in a pink gown, a white fur stole and a golden jeweled crown gives a long graceful royal wave, lanterns glowing along the steps, palette of ice blue, amber, pink and gold.
+2. Character portrait — Esti Stoat: a small slender white stoat with a black tail tip, bright nervous eyes and a knitted amber scarf that reaches almost to her toes, standing very straight in a glittering ice hall with her knees knocking, brave and trembling. Soft storybook lighting.
+3. Closing scene — a long wooden toboggan sliding slowly down a snowy hill under the stars, a small white stoat in a trailing amber scarf, a little starling and an athletic young polar bear with a swirl of shimmering fur on her brow squeezed on together, the ice palace glowing with lanterns behind them. Deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Esther's Brave Banquet at Winter Palace, featuring Esti Stoat in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**
-> Esti Stoat in her amber scarf standing outside the Winter Palace Games Committee meeting room door, hesitating, Aurora Frostholm nearby offering quiet encouragement, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**
-> Small, nervous Esti Stoat addressing seven large senior animals at the Games Committee table, speaking up for the Nestling Flock's right to compete despite the unfair Residency Rule; close-up on her steady gaze, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to the Winter Palace equipment room where Esti Stoat sits with her forehead on the rental ledger, amber scarf nearly to her knees, as Aurora Frostholm arrives to encourage her; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**
-> Tiny Esti Stoat walks through the Games Committee meeting room door — almost turns back twice — then faces seven large senior animals and speaks up for the Nestling Flock's right to compete, voice steady despite shaking knees; the committee listens, the rule changes, Pip Starling's skates are ready; courage for others wins the day.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `ESTI` — Esti Stoat: a small slender white stoat with a black tail tip, bright nervous eyes and a knitted amber scarf that reaches almost to her toes; voice: small, nervous, determined.
+  - `PIP` — Pip Starling: a little speckled starling with glossy dark feathers flecked with white, a bright yellow beak and tiny rental skates; voice: chirpy, hopeful, quick.
+  - `AURORA` — Aurora Frostholm: an athletic young polar bear with a swirl of shimmering fur on her brow, on iridescent skis that shift green, pink and violet like the northern lights; voice: sparky, fast, laughing.
+  - `ALDRIC` — Aldric: a big brown beaver with a wide flat tail, little round spectacles and a velvet green waistcoat, seated at the head of the table; voice: gruff, slow, fair.
+  - `PEACH` — Princess Peach: a tall princess in a pink gown with long blond hair and a gold crown with jewels, a white fur stole for the snow; voice: sweet, kind, regal.
+- **Scenes:**
+  1. The Winter Palace equipment room on a busy morning: wooden shelves of rental skates, tangled laces, ice walls glowing pale blue.
+  2. The same equipment room in morning light, an iridescent spray of sparkle by the door.
+  3. Palace Hill at evening: a long snowy slope down to the glowing ice palace, a wooden toboggan, a big snowdrift.
+  4. The palace steps at evening: lanterns along a wide ice stairway, a princess in pink waving from the top step.
+  5. The banquet hall in the evening: ice chandeliers, a long table of steaming berry pies, a beaver at its head.
+  6. The banquet hall, quiet now, a squashed berry pie on the floor beside a small stoat.
+  7. The palace steps and Palace Hill at night under the stars, lanterns glowing, a toboggan with three friends sliding home.
+- **Cameo shot:** beats 18–23, scene 4; speaks: yes
+- **Budget:** 636 narrated words · 41 beats · 7 scenes · est. 4:42

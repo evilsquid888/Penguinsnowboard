@@ -1,230 +1,145 @@
 # Story 97: Zacchaeus and the Tree Lift
-### *Inspired by Zacchaeus — Luke 19*
-**Characters:** Zack Zebra, Piper Paddlefoot  
-**Setting:** Frostpeak Valley, Pine Lift  
+
+**Main Character:** Zack Shortstack, a very short chinstrap penguin who runs the Pine Lift
+**Guest Characters:** Piper Paddlefoot; the Rider, a legendary traveling snowboarder; Finnegan Flipsworth; Barnaby Beaksworth; Teddy Powderpuff; Magnus Meltsworth
+**Bible Inspiration:** Zacchaeus (Luke 19)
+**Setting:** The Pine Lift and the main avenue of Frostpeak village, lined with tall snowy pines, on a bright winter day
 **Theme:** Change of heart
+**Snow Spotlight:** **tree line** — the highest place trees can grow
+**Cameo:** Groot (Guardians of the Galaxy) — grows taller and taller as Zack climbs him, lifting him far higher than he meant to go
 
 ---
 
-## Opening Wink
+At the bottom of the creaky Pine Lift sat a tiny booth and Zack Shortstack.
 
-If moonbeams had mittens, this would be the night they came out to clap for the valley. And if a certain small penguin had a ladder, well -- he wouldn't have needed the tree.
+Zack was a chinstrap penguin barely taller than a cocoa mug, with an enormous voice.
 
-## The Story
+"Cushion chair today," announced Zack, "is two fish crackers AND a marshmallow. Plus a wobble fee."
 
-Nobody in Frostpeak Valley liked **Zack Shortstack**.
+"It was ONE marshmallow yesterday!" cried Finnegan Flipsworth, eyebrow-feathers boinging straight up.
 
-That was the honest truth, and it sat in Zack's belly like a cold rock every single morning. He was a chinstrap penguin, but shorter than most -- barely taller than Willa Wobble, and Willa could fit inside a cocoa mug. He had beady little eyes that darted around nervously and a voice that came out louder than he meant it to, which made everything he said sound like an accusation even when he was just asking for the time.
+"Five today," said Zack, polishing his beak. "Inflation."
 
-But the real reason nobody liked Zack wasn't his size or his voice.
-
-It was the tolls.
-
-Zack ran the Pine Lift -- the rickety old chairlift that carried skiers and snowboarders up to Timberline Ridge. And somewhere along the way, Zack had started charging *extra*. A fish cracker here, a marshmallow there, an "equipment inspection fee" that he'd invented on a Tuesday afternoon because he was bored. If you wanted the good chair -- the one with the cushion and the wind guard -- that was two fish crackers AND a marshmallow. Nobody could prove the prices were unfair because Zack kept changing them, scribbling new numbers on a little chalkboard and then erasing them before anyone could complain.
-
-"That said THREE marshmallows yesterday!" Finnegan Flipsworth protested one morning, his rockhopper crest standing straight up with outrage.
-
-"It says five today," said Zack, not looking up from his chalkboard. "Inflation."
-
-"You don't even know what inflation means!"
+"You don't even know what inflation means!" cried Finnegan.
 
 "It means I get more marshmallows," said Zack.
 
-He had a whole stash behind the lift station -- towers of fish crackers, mountains of marshmallows, bags of candied snowberries. More snacks than any one penguin could eat in a lifetime. And yet every evening, Zack sat alone in his little booth, counting his hoard, and felt absolutely hollow inside.
+---
 
-He told himself it didn't matter.
+Behind the booth towered Zack's snack mountain: crackers, marshmallows, snowberries, higher than the roof.
 
-It mattered.
+Every afternoon he sat beside it alone, nibbling, and his tummy felt as empty as a drum.
+
+Then Piper Paddlefoot carved past in a glittery blue blur, scattering snow over his booth.
+
+"The Rider is coming down the main avenue at noon!" called Piper. "Slide into it!"
+
+Zack's heart hopped. He wanted to see the Rider more than all the marshmallows in Frostpeak.
 
 ---
 
-One crisp winter morning, a rumor swept through Frostpeak Valley like wind through pine needles: **Piper Paddlefoot** was bringing a very special visitor to the valley. A legendary snowboarder from beyond the Eastern Peaks -- someone called the Rider, who had been traveling from valley to valley all winter, doing the most extraordinary things. The Rider had supposedly carved a path through a blizzard that nobody else could navigate. The Rider had taught a group of lost seal pups to find their way home by following the stars reflected in ice. Everywhere the Rider went, things got *better*.
+But the avenue was packed with polar bears, scarves and skis, shoulder to furry shoulder.
 
-"The Rider is coming through the main avenue at noon!" Barnaby Beaksworth announced, waddling through the village square with his megaphone (which was actually a rolled-up newspaper, but Barnaby committed to it). "Everyone to the avenue! This is going to be AMAZING!"
+Zack hopped. Fur. He hopped higher. More fur. He hopped highest and saw an elbow.
 
-Zack heard the commotion from his lift booth. He pressed his beak against the frosty window. Animals were pouring toward the main avenue -- polar bears lumbering with their cubs on their shoulders, penguins sliding on their bellies to get there faster, even Captain Prism surfacing in the canal and bellowing, "MAKE WAY FOR THE ARRIVAL OF LEGEND! ALSO, SOMEONE TOSS ME A FISH CRACKER!"
+"Oh, it's the toll penguin," said Barnaby, glancing down. Everyone stayed squished tight.
 
-Something flickered in Zack's chest. He wanted to see the Rider. He *needed* to see the Rider, though he couldn't have explained why. It was the same ache he felt every night sitting alone with his marshmallow mountain -- a hunger that snacks couldn't fill.
-
-He locked the lift booth and hurried toward the avenue.
-
-But when he got there, the crowd was enormous. Bjorn Bigpaws stood near the front, his great white bulk blocking the view of anyone behind him. Nora Snowmane stood beside Bjorn. Behind them were rows and rows of animals, packed tight, scarves and goggles and skis sticking out at every angle.
-
-Zack pushed toward the front. An otter glanced down at him and shifted away -- not cruelly, but not warmly either. A snow fox looked at him and muttered, "Oh, it's the toll penguin." Nobody moved to make space. Nobody offered a shoulder to sit on.
-
-Zack tried jumping. He could see nothing but fur and feathers and the backs of heads.
-
-"Excuse me -- could I just --"
-
-"Line's full," someone said, not unkindly.
-
-Zack stood on his tiptoes. He could hear cheering in the distance. The Rider was coming and he was going to miss it. After all those evenings alone, after all those marshmallows that tasted like nothing, after all that hollow feeling -- he was going to miss the one thing that felt like it might matter.
-
-Then he spotted the tree.
-
-It was a massive Frostpeak pine at the edge of the avenue, its branches heavy with snow, its trunk rough and knotted with handholds. It was tall enough to see over every polar bear in the valley.
-
-*I can't climb a tree*, Zack thought. *I'm a penguin. Penguins don't climb trees. This is ridiculous.*
-
-He was already climbing.
-
-His flippers slipped on the bark. Snow fell down his scarf in cold clumps. A branch poked him in the belly. He scrabbled and scrambled and slid backward twice and made a sound like "GNNNGHHH" that was deeply undignified, but he kept going. Barnaby spotted him from below and nearly choked on a fish cracker.
-
-"Is that -- is Zack up a TREE?"
-
-"I believe it is," said Willa Wobble, tilting her tiny head.
-
-"Penguins don't climb trees!" said Finnegan.
-
-"That one does," said Willa.
-
-Zack reached a thick branch about fifteen feet up. He wrapped both flippers around it and held on, breathing hard, snow in his goggles, bark scratches on his belly. But he could see.
-
-He could see *everything*.
-
-And there, coming down the main avenue on a snowboard that gleamed like starlight on fresh powder, was the Rider. She moved with a grace that made the snow itself seem to hold its breath. She wore a simple silver scarf, and her eyes were warm and deep, and when she smiled, it was like the first sun of spring.
-
-The crowd cheered. Animals waved scarves and threw snowflakes in the air. Captain Prism attempted a backflip in the canal and mostly succeeded.
-
-The Rider carved a long, smooth arc down the avenue, spraying a gentle fan of powder -- and then she stopped.
-
-She stopped right under Zack's tree.
-
-She looked up.
-
-The whole valley went quiet.
-
-Zack's heart was hammering so hard he was sure the branch was shaking. *She's looking at ME. Why is she looking at ME? I'm the one nobody likes. I'm the toll penguin. I'm --*
-
-The Rider smiled. It was the warmest thing Zack had ever felt, including hot cocoa.
-
-"Zack," she said. "Come on down. I'm having dinner at your place tonight."
-
-Zack stared. His beak fell open. A small chunk of bark fell out of his scarf.
-
-"My -- my place?" he squeaked.
-
-"Your place," she said.
-
-The crowd rippled with whispers. "The TOLL penguin's house?" "She picked HIM?" "But he's the one who charges five marshmallows for the cushion chair!"
-
-Zack scrambled down that tree so fast he left a trail of pine needles and penguin dignity behind him. He landed in a heap at the Rider's feet, popped up, brushed bark off his belly, and said, "I -- I'll make cocoa. I have a LOT of marshmallows."
-
-The Rider laughed. It sounded like sleigh bells.
+At the edge of the avenue stood a tall, knobbly tree. Zack waddled over and started climbing.
 
 ---
 
-That evening, something happened in Zack's little booth that had never happened before.
+His flippers slipped. Bark poked his belly. Then the tree opened two big dark eyes.
 
-It was full of warmth.
+"I am Groot," said Groot gently, a tall tree-creature with little leaves sprouting from his shoulders.
 
-The Rider sat at his tiny table, and they talked. Really talked. She didn't lecture him or scold him or make him feel small -- well, smaller. She told him stories about the valleys she'd visited, about animals who had found their way back from being lost, about the joy of giving instead of collecting. She listened to him, too. She listened to the loneliness and the hollow feeling and the marshmallow mountain that never filled the empty space.
+Groot grew. And grew. Zack clung on as they shot past the treetops. "Too high!" squeaked Zack.
 
-And somewhere between the second and third cup of cocoa, Zack felt something crack open inside his chest. Not painfully. More like a frozen window finally letting in the light.
+Up past the **tree line** — the highest place trees can grow — where only snow and clouds live.
 
-"I've been terrible," he whispered.
+"I am Groot," said Groot apologetically, and lowered Zack onto the very top of the tallest pine.
 
-"You've been lost," she said gently. "Those are different things."
-
-Zack stood up. He walked to the back of the booth where his enormous stash was piled -- fish crackers and marshmallows and candied snowberries, all the things he'd overcharged for, all the things he'd hoarded while his neighbors went without.
-
-He opened the booth door.
-
-"BARNABY!" he shouted into the evening air. "FINNEGAN! EVERYONE! Come here!"
-
-They came cautiously, the way you approach a penguin who has been up a tree and might still be unpredictable. Barnaby arrived first, because Barnaby always arrived first when snacks might be involved.
-
-"I owe you all... a lot," Zack said. His voice was shaking, but he stood as tall as a very short penguin could stand. "Every extra marshmallow, every made-up fee, every time I charged you for the cushion chair -- I'm giving it all back. Double."
-
-Silence.
-
-"Did he say DOUBLE?" Teddy Powderpuff whispered.
-
-"Double," Zack confirmed. He started handing out marshmallows by the fistful. Fish crackers rained from his flippers. He gave Finnegan back so many snowberries that Finnegan's pockets overflowed and left a trail of berries in the snow behind him.
-
-"And the Pine Lift?" Zack said. "It's free now. For everyone. Forever. The cushion chair too."
-
-Bjorn Bigpaws, watching from the edge of the crowd, took a slow sip from his thermos. "Well," he said quietly. "Well, well, well."
-
-Willa Wobble smiled her small, steady smile. "That," she said, "is what it looks like when someone finds their way home."
-
-The Rider stood in the doorway of Zack's booth, silver scarf catching the glow of the northern lights that had begun to dance above the valley. She watched Zack handing out treats with both flippers, laughing for what might have been the first time in months, surrounded by animals who were looking at him -- really *looking* at him -- with something new in their eyes.
-
-"Today," the Rider said softly, "this little booth became the warmest place in the whole valley."
-
-Magnus Meltsworth lumbered over, accepted a marshmallow, grunted, and said, "Don't think this means I like you." Then he came back for three more marshmallows and muttered, "Fine. I slightly like you."
-
-That night, for the first time ever, Zack's booth was full of friends. Herschel brought a fresh pot of his legendary peppermint cocoa. Cleo Coldwater sketched the scene in her notebook -- the booth glowing golden, the crowd gathered close, the little penguin in the middle who looked like he'd grown three inches just from smiling. Teddy and Tilda Powderpuff fell asleep in a marshmallow pile, which Nora had to carefully extract them from.
-
-And Zack, who had spent so many evenings alone counting things that didn't matter, sat surrounded by warmth that no amount of marshmallows could buy -- and found that the hollow feeling was completely, perfectly, wonderfully gone.
+Then Groot stood still at the edge of the avenue, a tree among trees, waving one leafy branch.
 
 ---
 
-## Cozy Landing
+Down the avenue swooped the Rider, a tall king penguin in a silver scarf, on a pearl-white board.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+She carved one long, smooth arc through the snow, and the whole avenue cheered.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Then she stopped. Right under Zack's pine. And she looked straight up at him.
 
-- **Inspiration:** Zacchaeus — Luke 19
-- **Theme Check:** Change of heart
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+The whole valley went quiet. Zack's heart thumped so hard the branch shook snow loose. Plop.
 
-## Snowy Giggle Check-In
+"Zack," called the Rider warmly. "Come on down. I'm having cocoa at your place today."
 
-- What made you giggle most in **Story 97: Zacchaeus and the Tree Lift**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"The TOLL penguin?" gasped Barnaby. "She picked HIM?"
 
-## Fun Theme Checklist (Revision Pass 1)
+Zack slid down so fast he landed in a heap of needles. "I have LOTS of marshmallows!"
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
+
+That afternoon, the little booth was warm for the first time ever.
+
+The Rider sipped cocoa and really listened while Zack talked about his hollow tummy.
+
+"I've been terrible," whispered Zack, staring into his mug.
+
+"You've been lost," said the Rider gently. "Those are different things."
+
+Something inside Zack cracked open, soft and bright, like a frosty window letting in the sun.
+
+---
+
+Zack flung open the booth door. "EVERYONE!" hollered Zack. "Come here! I owe you all!"
+
+"Every extra marshmallow, every made-up fee, I'm giving it back," said Zack. "Double."
+
+"Did he say DOUBLE?" whispered Teddy Powderpuff, pom-pom hat quivering.
+
+Snacks rained from the booth. Finnegan's snowboard piled so high with snowberries he tipped over.
+
+"And the Pine Lift is free now," said Zack. "For everyone. Forever. The cushion chair too."
+
+---
+
+The sun went down, and the northern lights rippled green and rose over the busy little booth.
+
+Magnus took one marshmallow. "Don't think this means I like you," grumbled Magnus.
+
+He came back for three more. "Fine," grumbled Magnus. "I slightly like you."
+
+"Today," said the Rider softly, "this little booth became the warmest place in the valley."
+
+Zack sat among his friends, feeling taller than the tree line, and full right to the top.
+
+---
 
 ## Goodnight Blessing
+However lost you have been, little one, someone knows your name and is glad to come to your door. Share what you have, warm and full. Rest now. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter day: a tall slender tree-creature of bark and branches with a gentle wooden face and big dark eyes, little leaves sprouting from his shoulders, stretching up far above a snowy pine forest past the tree line with a very short chinstrap penguin clinging to the top of his head, clouds and bare snowy peaks around them, a village avenue of polar bears and penguins far below, palette of pine green, snow white and sky blue.
+2. Character portrait — Zack Shortstack: a very short chinstrap penguin with a thin black chinstrap line, beady nervous eyes and a big hopeful grin, standing in the doorway of a tiny wooden lift booth with snacks spilling from his flippers, soft storybook lighting.
+3. Closing scene — a tiny wooden lift booth glowing warm under green and rose northern lights, a tall king penguin in a silver scarf sitting with a cocoa mug, a grumpy old polar bear holding three marshmallows, a very short penguin smiling in the middle of a cozy circle of friends, a snowy pine forest around them, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Zacchaeus and the Tree Lift at Pine Lift, featuring Zack Zebra in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for tree lookout ski in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Zacchaeus — Luke 19; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Pine Lift as characters gather for tree lookout ski; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Zacchaeus — Luke 19, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `ZACK` — Zack Shortstack: a very short chinstrap penguin with a thin black chinstrap line, beady nervous eyes and a little blue toll-keeper cap; voice: loud, squeaky, sheepish.
+  - `RIDER` — the Rider: a tall graceful king penguin with a golden ear patch, warm deep eyes and a long silver scarf, riding a pearl-white snowboard; voice: warm, calm, kind.
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `TEDDY` — Teddy Powderpuff: a small round polar bear cub with a yellow pom-pom hat, on matching mini yellow skis; voice: squeaky, quick, mischievous.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `GROOT` — Groot: a tall slender tree-creature of bark and branches with a gentle wooden face and big dark eyes, little leaves sprouting from his shoulders; voice: "I am Groot."
+- **Scenes:**
+  1. The bottom of the Pine Lift on a bright morning: a creaky old chairlift, a tiny wooden booth, one cushioned chair.
+  2. Behind the lift booth: a towering pile of fish crackers, marshmallows and candied snowberries, the snowy slope beyond.
+  3. The village main avenue, packed with polar bears and penguins, scarves and skis everywhere, tall snowy pines along the edge.
+  4. The edge of the avenue, then high above the pine forest: past the tree line, bare snowy peaks and clouds, the village small below.
+  5. The village main avenue: the tallest snowy pine, a smooth carved arc in the snow, everyone looking up.
+  6. Inside the tiny lift booth in the afternoon: a small table, two steaming cocoa mugs, a frosty window full of sun.
+  7. The open booth door: snacks pouring out, snowberries heaped on a red snowboard, the lift chairs behind.
+  8. The lift booth at night: green and rose northern lights over the pines, a warm glow from the booth, friends gathered close.
+- **Cameo shot:** beats 17–22, scene 4; speaks: yes
+- **Budget:** 657 narrated words · 44 beats · 8 scenes · est. 4:53

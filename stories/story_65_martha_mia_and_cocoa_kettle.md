@@ -1,176 +1,135 @@
 # Story 65: Martha, Mia, and the Cocoa Kettle
-### *Inspired by Mary and Martha — Luke 10*
-**Characters:** Martha Marmot, Mia Mink, Willa Wobble  
-**Setting:** Frostpeak Valley, Cocoa Cottage  
+
+**Main Character:** Martha Marmot
+**Guest Characters:** Mia Mink, Martha's easygoing friend; Willa Wobble
+**Bible Inspiration:** Mary and Martha (Luke 10)
+**Setting:** Cocoa Cottage, a snug round-doored cottage with a crackling fireplace and a busy little kitchen, on a snowy afternoon
 **Theme:** Presence over fussing
+**Snow Spotlight:** **fireside** — the warm spot by the fire
+**Cameo:** Remy (Ratatouille) — pops out of the cocoa kettle in a tiny chef's hat and adds far too many spices
 
 ---
 
-## Opening Wink
+Cocoa Cottage puffed little chimney clouds into the snowy afternoon, round and snug as a teapot.
 
-If moonbeams had mittens, this would be the night they came out to clap for the valley.
+Inside, Martha Marmot zipped from cupboard to cupboard, whisk in her teeth, apron flapping.
 
-## The Story
+She stacked biscuits on the good blue plate. Twelve. Then twenty. Then a wobbling tower of forty.
 
-**Willa Wobble** had come to Cocoa Cottage on a Tuesday afternoon to visit, and the sisters were very different about it.
+The tower leaned left. Martha leaned left. The tower leaned right. Martha leaned right. Phew.
 
-**Mia Mink** took Willa's coat at the door and sat down immediately, cross-legged on the floor cushions, and said: "Tell me everything. How was the north face this morning? And the thing with the Nestling Flock — did it resolve?"
+"Willa is coming," said Martha, "and EVERYTHING must be perfect. Kettle, biscuits, cocoa, cushions!"
 
-Willa sat down too, and they were immediately deep in conversation — the comfortable, unhurried kind, where one story leads to another and before you know it an hour has gone by and you haven't moved.
-
-**Martha Marmot**, meanwhile, was in the kitchen.
-
-Martha was making cocoa — good cocoa, the real kind, with the good dark powder and the milk warmed to exactly the right temperature and the tiny pinch of salt that made all the difference. She was also arranging the biscuits on the good plate (the round one with the blue border, which she only brought out for proper guests), warming the second cup in case the first one cooled too quickly, and wondering why she was doing all of this alone.
-
-She came to the kitchen doorway and looked at Mia and Willa on the floor cushions, laughing about something.
-
-"Mia," she said.
-
-Mia looked up.
-
-"The biscuits need arranging."
-
-"They'll be fine," said Mia.
-
-"The second cocoa needs watching."
-
-"Willa doesn't mind waiting."
-
-"I don't mind at all," said Willa cheerfully.
-
-"Someone," said Martha, in the tone of someone who has been extremely patient and is ending that phase, "should be helping."
-
-A small silence.
-
-"Martha," said Willa, gently, "come sit down."
-
-"The kettle—"
-
-"Has a whistle," said Willa. "We'll hear it."
-
-"The biscuit arrangement—"
-
-"Is already lovely," said Willa. "I can see it from here. The round plate with the blue border. It's perfect."
-
-Martha looked at the plate she had been about to improve. It did look nice, actually.
-
-"Sit," said Willa. "I came to see *you*, not the biscuits."
-
-Martha stood in the doorway for another moment. She was aware, dimly, that she was arguing for the right to remain stressed in her own kitchen, which was not the triumph it felt like from the inside.
-
-She sat down.
-
-The kettle whistled. Mia got up, poured the cocoa with approximately sixty percent of Martha's precision (she only added the tiny pinch of salt because Martha said it from the floor, pointedly), and handed around the good cups.
-
-The biscuits were on the round plate, un-rearranged.
-
-The cocoa was warm.
-
-And Willa was talking about the north face, about the way the light had been in the trees this morning, and the thing with the Nestling Flock had resolved beautifully actually, and the afternoon passed the way afternoons should when there is someone worth talking to and the cocoa is warm and nobody is arranging biscuits when they could be listening instead.
+Mia Mink lay on the rug by the fire, tail curled, watching the flames dance.
 
 ---
 
-Later, when Willa had gone home and the good cups were being washed, Martha was quiet.
+Knock-knock. Willa Wobble hopped in, shaking snow off her long lavender scarf.
 
-"She didn't care about the biscuit arrangement," she said.
+Mia patted a cushion at the **fireside** — the warm spot by the fire — and Willa plopped down.
 
-"No," said Mia.
+"Tell me everything," said Mia. "How was the north face this morning?"
 
-"She came to talk."
+"I belly-slid so far I passed the same hare twice," said Willa, giggling.
 
-"Yes."
-
-"And I spent the first forty minutes not talking."
-
-Mia dried a cup carefully. "You made very good cocoa, though."
-
-Martha took the cup from her. "The biscuits were fine without rearranging."
-
-"They really were," Mia agreed. "The blue-border plate does all the work."
-
-"I know that," said Martha. "I just — when there's a guest, I feel like everything has to be — exactly—"
-
-"Ready," said Mia. "But Martha. *You're* what she comes for. Not the readiness."
-
-Martha looked at the stack of good cups on the drying rack. She thought about the forty minutes of conversation she'd missed while standing in the kitchen doorway worrying about biscuits.
-
-"Next time," she said, "I'll sit first."
-
-"And the kettle?"
-
-"Has a whistle," said Martha. "Apparently."
-
-They both laughed, and the cottage was warm, and it was a good Tuesday.
+From the kitchen came a clatter, a crash, and one very small "eep."
 
 ---
 
+Martha popped into the doorway, flour all over her whiskers. "Mia! The biscuits need arranging!"
+
+"They're lovely already," called Mia, stretching her toes toward the fire.
+
+Martha zipped back to the stove. The kettle rattled. The milk bubbled. The biscuit tower swayed.
+
+"Somebody," muttered Martha, stirring with two spoons at once, "should be HELPING."
+
 ---
 
-## Cozy Landing
+She lifted the kettle lid. Up popped a small blue-grey rat in a tiny white chef's hat.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+"More spice!" cried Remy, sniffing his ladle. In went cinnamon. In went nutmeg. In went pepper.
 
-## Allegory Fun Alignment (Revision Pass 2)
+The kettle hiccuped a cinnamon cloud, and Martha sneezed so hard her apron flapped.
 
-- **Inspiration:** Mary and Martha — Luke 10
-- **Theme Check:** Presence over fussing
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"Magnifique!" squeaked Remy, adding chili, clove, and one very surprised pickle.
 
-## Snowy Giggle Check-In
+The cocoa turned bright orange and bubbled up like a tiny volcano. Blorp. Blorp. BLORP.
 
-- What made you giggle most in **Story 65: Martha, Mia, and the Cocoa Kettle**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Remy took one proud sip, curled his whiskers, and sank back into the kettle, waving. Clink.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+The kettle shrieked. The tower toppled. Forty biscuits bounced across the floor like hailstones.
+
+Martha stood in the middle of it all, flour-whiskered and cinnamon-sneezy, ears drooping flat.
+
+"It's RUINED," wailed Martha. "Orange cocoa and floor biscuits!"
+
+Willa waddled in, picked up one biscuit with her flipper, blew on it, and ate it.
+
+"Delicious," said Willa. "Martha, come sit down."
+
+---
+
+"But the kettle!" said Martha, waving her whisk.
+
+"Has a whistle," said Willa gently. "We'll hear it."
+
+Martha looked at the mess. She looked at the fire. She set down her whisk, very slowly.
+
+Mia scooted over and patted the warm rug. Martha sat. Plop. Her whole body went soft.
+
+"You're what she comes for," said Mia, leaning on her friend. "Not the perfect plate."
+
+---
+
+So they talked. Willa told about the north face. Mia told about a squirrel who sneezed.
+
+Martha laughed so hard she snorted, and a puff of flour flew off her nose.
+
+The kettle whistled, high and happy. Mia hopped up and poured the cocoa, a little lopsided.
+
+It was still a tiny bit orange. "Spicy," said Willa, eyes watering. "I love it."
+
+Martha sipped too. Her ears shot straight up. "That rat has opinions," said Martha.
+
+---
+
+Outside, the snowy afternoon turned soft evening blue, and the cottage windows glowed gold.
+
+Three friends sat fireside, toes warm, mugs steaming, cheeks pink.
+
+Martha leaned on Mia. Mia leaned on Willa. Willa's scarf trailed across all three laps.
+
+"Next time," yawned Martha, "I'll sit first."
+
+The fire popped, the kettle hummed, and forty biscuits rested on the floor, perfectly happy.
+
+---
 
 ## Goodnight Blessing
+May you find time to sit beside the ones you love. May the busy things wait their turn. Snuggle close by the warm fire of your heart, and rest. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a cozy cottage kitchen on a snowy afternoon: a small blue-grey rat in a tiny white chef's hat pops out of a bubbling copper cocoa kettle, flinging spices, the cocoa foaming bright orange like a little volcano, a plump golden-brown marmot in a flour-dusted red apron sneezing a cinnamon cloud, a tower of forty biscuits toppling off a blue plate. Through the doorway, a silvery mink and a tiny blue penguin in a lavender scarf sit by a crackling fire. Palette of copper, cinnamon, cream and warm firelight, silly and cozy.
+2. Character portrait — Martha Marmot: a plump golden-brown marmot with a cream belly, a flour-dusted red apron and a whisk tucked behind one ear, flour on her whiskers, a flustered but fond smile. Soft storybook lighting, warm kitchen background.
+3. Closing scene — Cocoa Cottage in soft evening blue: a marmot, a silvery mink and a tiny blue penguin leaning together on a rug by a glowing fireplace, mugs of cocoa steaming, a long lavender scarf trailing across all three, biscuits scattered happily on the floor, snow falling past a golden window. Deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Martha, Mia, and the Cocoa Kettle at Cocoa Cottage, featuring Martha Marmot in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**
-> Martha Marmot fussing alone in the Cocoa Cottage kitchen over the good biscuit plate and perfectly warmed cocoa, while Mia Mink and guest Willa Wobble sit laughing on floor cushions in the next room, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**
-> Martha standing in the kitchen doorway with the almost-rearranged biscuit plate, realizing she is arguing for the right to stay stressed while Willa gently says "I came to see you, not the biscuits" — cozy cottage interior, warm lantern light, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Cocoa Cottage where Martha Marmot fusses alone in the kitchen with the good biscuit plate while Mia and Willa's laughter drifts in from the floor cushions; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**
-> Martha stands in the kitchen doorway with the almost-rearranged biscuit plate, arguing (to herself) for the right to stay stressed, until Willa says gently "I came to see you, not the biscuits" and "the kettle has a whistle"; Martha sits down, Mia pours the cocoa with approximately sixty percent of Martha's precision, and the afternoon becomes what it was supposed to be: warm, unhurried, present.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `MARTHA` — Martha Marmot: a plump golden-brown marmot with a cream belly, a flour-dusted red apron and a whisk tucked behind one ear; voice: brisk, flustered, fond.
+  - `MIA` — Mia Mink: a slim silvery-grey mink with a fluffy tail and a cozy striped knitted sweater; voice: easy, warm, teasing.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `REMY` — Remy (Ratatouille): a small blue-grey rat with a pink nose and big ears, wearing a tiny white chef's hat, sniffing a ladle; voice: quick, earnest, foodie.
+- **Scenes:**
+  1. Cocoa Cottage on a snowy afternoon: a round snug cottage puffing chimney smoke, inside a busy kitchen, a tower of biscuits on a blue plate, a rug by the fire.
+  2. The fireside of Cocoa Cottage: a crackling fireplace, cushions on a rug, the round front door with snow outside.
+  3. The kitchen doorway and stove: a rattling copper kettle, a bubbling milk pot, the tall biscuit tower swaying.
+  4. The stove up close: the copper cocoa kettle with its lid lifted, spice jars, orange cocoa bubbling over.
+  5. The kitchen floor covered in scattered biscuits, the kettle steaming, flour in the air.
+  6. The fireside rug, the whisk set down, the fire glowing.
+  7. The fireside with mugs of slightly orange cocoa, the kettle whistling on the stove behind.
+  8. Cocoa Cottage in soft evening blue: windows glowing gold, the fire low, three friends leaning together, biscuits on the floor.
+- **Cameo shot:** beats 16–21, scene 4; speaks: yes
+- **Budget:** 593 narrated words · 41 beats · 8 scenes · est. 4:26

@@ -1,192 +1,134 @@
 # Story 34: Rahab's Scarlet Ski Rope
-### *Inspired by Rahab and the Scarlet Cord — Joshua 2*
-**Characters:** Raya Snow-Fox, Aurora Frostholm  
-**Setting:** Frostpeak Valley, Wallside Cliffs  
+
+**Main Character:** Raya Snow-Fox
+**Guest Characters:** Willa Wobble; Piper Paddlefoot; Barnaby Beaksworth
+**Bible Inspiration:** Rahab and the Scarlet Cord (Joshua 2)
+**Setting:** Wallside Cliffs, tall walls of grey ice above Frostpeak Valley, with a little fox den near the top, on a cold bright day
 **Theme:** Brave hospitality
+**Snow Spotlight:** **belay** — holding a rope safe for a climber
+**Cameo:** Luffy (One Piece) — stretches his arms down the ice wall like a second rope and gets tangled up with Piper
 
 ---
 
-## Opening Wink
+High on Wallside Cliffs, in a tiny den carved into the ice, lived a shy snow-fox named Raya.
 
-Tonight's story has a rope, a cliff, and a snow-fox who decided that being brave was more important than being safe. Tuck your blankets tight -- this one's an adventure.
+From her round window she watched the valley below, like peeking into a snow globe from outside.
 
-## The Story
+She practiced a friendly wave. Her roof dropped a clump of snow on her head. Flump.
 
-Nobody in Frostpeak Valley knew much about the snow-fox who lived at the top of Wallside Cliffs.
+"Hello," Raya told the snow on her nose. "May I sit with you?" The snow kept quiet.
 
-Her name was Raya, and she kept to herself. She had a small den carved into the ice near the cliff's edge, with a window that looked out over the entire valley. She could see the warming lodge and the cocoa cart and the tiny dots of penguins and bears sliding down the slopes, and she watched them the way you might watch a snow globe -- from the outside, nose pressed to the glass, not quite part of the picture.
-
-Raya wasn't from Frostpeak Valley. She'd wandered in during a blizzard two winters ago, half-frozen and starving, and she'd found the empty den and stayed. She traded small ice carvings at the market for food and supplies, but she never joined the slope days or the cocoa circles or the campfire singalongs. She was polite. She was quiet. She was alone.
-
-And then came the day the avalanche warning sounded.
-
-It was a Thursday, cold and sharp, with a sky the color of steel wool. Bjorn Bigpaws had posted the warning flags at dawn -- three red triangles, which meant "stay off the upper cliffs until further notice." The snowpack above Wallside Cliffs was unstable, loaded with two weeks of powder sitting on a layer of hard crust. One wrong vibration and the whole shelf could break loose.
-
-Everyone in the valley knew to stay low. Everyone, that is, except Piper Paddlefoot and Barnaby Beaksworth, who had gone up to the high cliffs early that morning -- before the flags went up -- to scout a new freestyle route.
-
-Willa Wobble was the first to notice they were missing.
-
-"Has anyone seen Piper?" she asked at the warming lodge, her small voice tight with worry. "She said she'd be back for breakfast. Barnaby too."
-
-Finnegan checked the trail log. "They signed out for Upper Wallside at six a.m. That's above the avalanche line."
-
-The room went cold in a way that had nothing to do with the weather.
-
-Bjorn moved fast. "The main trail to Upper Wallside is blocked -- the snow shelf is hanging right over it. If we send a group up that way, we could trigger the slide ourselves and make everything worse."
-
-"Is there another route?" Nora Snowmane asked, her calm voice barely hiding the urgency underneath.
-
-Everyone looked at the map pinned to the lodge wall. There wasn't another route. Upper Wallside was bordered by cliffs on three sides and the unstable snowfield on the fourth. Piper and Barnaby were trapped on a ledge with no safe way down.
-
-"There is one way," said a voice from the doorway.
-
-Everyone turned. Raya Snow-Fox stood at the threshold, snow dusting her russet fur, her amber eyes bright and serious. She almost never came to the lodge. Most of the valley creatures had barely heard her speak.
-
-"My den is at the top of Wallside," Raya said. "There's a narrow ice chimney behind it -- a vertical crack in the cliff. It's tight, and it's hidden, but it drops down to a ledge about fifty feet above the valley floor. If your friends can reach my den, I can lower them through the chimney with a rope."
-
-"How would they reach your den?" Bjorn asked. "The snow shelf--"
-
-"Doesn't cover the east face. There's a traverse -- icy, tricky, but passable if you're careful. I use it every time I come to market." Raya paused. "I can guide them across. But I need someone to go up with me."
-
-Silence. The traverse Raya described sounded terrifying -- a narrow ice ledge with a sheer drop on one side and an unstable cliff on the other. Every sensible bone in every sensible body said to wait for the avalanche patrol from the next valley over.
-
-Willa Wobble stepped forward. She was so small that she had to tilt her whole head back to look up at Raya. "I'll go. I'm light, and I'm steady, and Piper would come for me."
-
-Raya looked at the little blue penguin -- barely bigger than a lunch box, wrapped in a scarf three times her size -- and something in her amber eyes softened.
-
-"Then we go now," Raya said. "Before the wind picks up."
-
-Bjorn handed Raya the longest rope in the equipment shed -- a bright scarlet ski rope, fifty meters of braided nylon, the kind used for cliff rescues. "Tie this to your den when you get there. We'll watch for it from below. When we see the scarlet rope hanging from the cliff, we'll know you've made it and we'll have the rescue sled ready."
-
-Raya coiled the rope over her shoulder. Against her russet fur, it looked like a ribbon of red fire.
-
-The climb was everything Raya had warned about and worse. The east traverse was a blade of ice barely wider than Willa's body, glazed with frost and tilted at an angle that made Willa's stomach do somersaults. Raya moved ahead, sure-footed, her claws finding grip where there seemed to be none, and she talked the entire time -- not because she liked talking, but because she could feel Willa trembling behind her.
-
-"See that blue patch of ice? Skip it, step left. Good. Now the rock -- grab with both flippers. Perfect. You're a natural, Willa."
-
-"I am NOT a natural," Willa panted. "I am a small penguin who is very, very determined."
-
-"That's better than a natural," Raya said.
-
-They reached the den in forty minutes. Raya's home was tiny but warm -- a hollow in the ice lined with moss and dried pine needles, with a small lantern and a stack of books and a window that framed the whole valley like a painting.
-
-"It's beautiful up here," Willa whispered, momentarily forgetting to be scared.
-
-"It's lonely up here," Raya corrected quietly. Then she shook herself. "Come on. Your friends are close."
-
-They found Piper and Barnaby huddled on a ledge two hundred meters west, wrapped in each other's scarves, looking cold and sheepish and enormously relieved to see anyone at all.
-
-"HOW did you get up here?" Piper sputtered.
-
-"The snow-fox knows a way," Willa said simply.
-
-Raya led all three of them back along the traverse to her den, moving slowly, calling out every handhold, every safe step. Barnaby kept up a steady stream of nervous chatter ("Is this ice or glass? Why is the sky so close? I should have packed more fish crackers for emergencies like this--"), and Piper was uncharacteristically quiet, her eyes wide, watching Raya's every move with growing admiration.
-
-At the den, Raya tied the scarlet ski rope to the iron bolt she used for her market-day climbs. She fed the rope through the ice chimney -- a vertical crack just wide enough for a penguin or a fox -- and lowered it into the darkness.
-
-"One at a time," she said. "I'll lower you. The rope is strong. Trust it."
-
-Barnaby went first, because Piper insisted ("You've got the snacks -- the valley needs you more"), and he descended into the chimney with a yelp and a prayer and emerged at the bottom blinking in the daylight, where Bjorn caught him like a furry catcher's mitt.
-
-Piper went next, spinning slowly on the scarlet rope, watching the ice walls of the chimney glitter around her like the inside of a geode.
-
-Then Willa. Raya lowered her so gently that Willa barely felt the descent, just a slow, steady drop into the arms of her friends below.
-
-From the valley floor, everyone looked up. The scarlet rope hung from the top of Wallside Cliffs like a bright red lifeline, vivid against the grey ice, and at the top, Raya's small russet face peered down.
-
-"Come down!" Piper shouted up. "Please! There's cocoa!"
-
-Raya hesitated. She'd lived alone for so long. The valley was so full of creatures who knew each other, who had histories and inside jokes and favorite seats at the warming lodge. She was just the fox on the cliff. The outsider.
-
-"COME DOWN!" Willa's small voice echoed off the rocks. "You're one of us now!"
-
-Raya rappelled down the scarlet rope, fast and graceful, and landed in the snow at the bottom to find herself immediately surrounded. Bjorn shook her paw solemnly. Finnegan tackle-hugged her (she was not prepared). Barnaby pressed a bag of fish crackers into her paws ("The good ones -- sea salt and rosemary"). The seal pups barked applause. Herschel poured her a cocoa with double marshmallows and a cinnamon stick, the kind he only gave to family.
-
-"You saved them," Nora said warmly.
-
-"Willa saved them," Raya said. "I just knew the way."
-
-"That's what saving is," Willa said.
-
-That evening, they sat in a circle around the warming lodge fire, and Raya sat with them -- really sat with them, not outside looking in, but right there in the middle, with Willa leaning against her side and Piper's scarf draped over her shoulders because "you look cold and I have seven scarves."
-
-The scarlet rope still hung from the cliff, bright against the darkening sky. Bjorn said they should leave it there.
-
-"As a reminder," he said. "That home isn't a place you're born into. It's a door someone opens for you -- and sometimes the bravest thing you can do is open it for someone else."
-
-Raya looked around the circle at the faces glowing in the firelight -- these ridiculous, wonderful, cracker-eating, avalanche-surviving creatures -- and for the first time in two years, she didn't feel like she was watching a snow globe from the outside.
-
-She was inside it.
-
-And it was warm.
+She wanted, more than anything, to join the cocoa circle by the lodge. But she always stayed home.
 
 ---
 
-## Cozy Landing
+Then came a tap-tap-tap at her door. Raya's big bushy tail puffed up like a bottle brush.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+She took a deep breath, and she opened it. There stood a tiny blue penguin, shivering.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"I'm Willa," said the penguin. "My friends went scouting, and now they're stuck on the high ledge!"
 
-- **Inspiration:** Rahab and the Scarlet Cord — Joshua 2
-- **Theme Check:** Brave hospitality
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Raya looked at the cold little penguin. Then she stepped aside. "Come in. Get warm first."
 
-## Snowy Giggle Check-In
+Willa thawed by the lantern, her scarf steaming. "Is there a way up there?" asked Willa.
 
-- What made you giggle most in **Story 34: Rahab's Scarlet Ski Rope**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"There's my secret way," said Raya, and she slung a coil of scarlet ski rope over her shoulder.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+The east traverse was a ribbon of ice, barely wider than Willa, high above the valley.
+
+"Skip the blue patch. Step left. Good," murmured Raya. "You're a natural, Willa."
+
+"I am NOT a natural," panted Willa. "I am a small penguin who is very, very determined."
+
+"That's better than a natural," said Raya, and her amber eyes crinkled.
+
+---
+
+Round the last bend, Piper and Barnaby huddled on a ledge, wrapped in each other's scarves.
+
+"WILLA!" cried Piper, her crest flaring. "How did you get up here?"
+
+"The snow-fox knows a way," said Willa simply.
+
+Barnaby wobbled behind, chattering. "Is this ice or glass? Why is the sky so close? Snack?"
+
+---
+
+At the den, Raya tied the scarlet rope to a ring and dropped it down an ice chimney.
+
+Raya would **belay** — holding a rope safe for a climber. "Trust the rope," said Raya. "Trust me."
+
+Barnaby went first, because he had the snacks. Down the chimney he dropped. "Wheee-elp!"
+
+Then Piper clipped on and began to slide down the glittering ice wall, slow and steady.
+
+---
+
+WHOOMP. Up from below came two long arms, stretching like rubber all the way up the cliff.
+
+"I'll be your second rope!" laughed Luffy, a teen in a straw hat and red vest, far below.
+
+His stretchy arms looped round the scarlet rope, round Piper, round a pine, and round each other.
+
+Piper dangled in the middle of an enormous knot, like a very surprised bow on a present.
+
+"Huh," said Luffy, grinning up at the tangle. "I'm hungry. Is that a pizza board?"
+
+SPROING. His arms snapped back, and Luffy sat down in a snowdrift, laughing, waving his straw hat.
+
+---
+
+Raya planted her paws, held her belay steady, and gently wiggled the knots loose, one by one.
+
+Piper slid safely down to Barnaby. Then Raya lowered Willa so softly she barely felt it.
+
+Three friends looked up. The scarlet rope hung down the grey ice like a bright red ribbon.
+
+At the top, Raya peeked over the edge, tail drooping. Just the fox on the cliff.
+
+"Come down!" called Willa. "You opened your door for us. That's the bravest kind of brave."
+
+Raya grabbed the scarlet rope and slid down it, whoosh, landing in a soft puff of powder.
+
+---
+
+That night, Raya sat in the middle of the cocoa circle, Willa leaning on her side.
+
+Piper draped a scarf round her shoulders. "You look cold," said Piper. "And I have seven scarves."
+
+Barnaby gave her the good fish crackers. The ones he hides from everybody. Even himself.
+
+Far above, the scarlet rope still hung from her den, glowing in the lantern light.
+
+Raya yawned and curled her bushy tail round all three friends. She was inside the snow globe now.
+
+---
 
 ## Goodnight Blessing
+May you open your door when someone knocks, and may a friendly light hang in your window. You are welcome here, little one. Curl up warm and safe. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of tall grey ice cliffs on a cold bright day: a scarlet ski rope hanging down the ice from a little fox den near the top, an emperor penguin with a golden-orange neck patch dangling in the middle of a huge friendly tangle of stretchy rubbery arms belonging to an anime teen in a straw hat and red vest far below, a slender russet snow-fox holding the rope steady at the top, a tiny blue penguin in a lavender scarf beside her, snowy pines, palette of scarlet, grey-blue, white and warm russet.
+2. Character portrait — Raya Snow-Fox: a slender snow-fox with russet-and-white fur, bright amber eyes and a big bushy white-tipped tail, a coil of scarlet ski rope over one shoulder, standing shyly in the doorway of a cozy ice den with a lantern, soft storybook lighting.
+3. Closing scene — a cocoa circle around a glowing fire beside a ski lodge at night: a russet snow-fox wrapped in a borrowed scarf sitting in the middle, a tiny blue penguin leaning on her side, an emperor penguin and a chinstrap penguin snuggled close, her bushy tail curled round them, far above a scarlet rope hanging from a little den on an ice cliff under the stars, deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Rahab's Scarlet Ski Rope at Wallside Cliffs, featuring Raya Snow-Fox in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for rope rappel skiing in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Rahab and the Scarlet Cord — Joshua 2; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Wallside Cliffs as characters gather for rope rappel skiing; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Rahab and the Scarlet Cord — Joshua 2, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `RAYA` — Raya Snow-Fox: a slender snow-fox with russet-and-white fur, bright amber eyes and a big bushy white-tipped tail, a coil of scarlet ski rope over one shoulder; voice: quiet, low, careful.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `LUFFY` — Luffy: an anime teen in a straw hat, red vest and blue shorts with a scar under one eye, arms that stretch like rubber across the whole scene; voice: loud, laughing, hungry.
+- **Scenes:**
+  1. A tiny ice den near the top of Wallside Cliffs on a cold bright morning: a round window looking down over the snowy valley, snow on the little roof.
+  2. Inside the den: a small lantern, moss and pine needles, a round wooden door, a coil of scarlet ski rope on a hook.
+  3. The east traverse: a narrow ribbon of ice along the grey cliff, a long view down to the valley, a blue patch of ice.
+  4. A high icy ledge round a bend of the cliff, two penguins huddled in scarves, a bright sky close above.
+  5. Back at the den: an iron ring in the ice, a scarlet rope fed down a narrow glittering ice chimney in the cliff wall.
+  6. The tall ice wall below the den: the scarlet rope, a penguin halfway down, long stretchy arms reaching up from the snow below, a pine, a snowdrift at the bottom.
+  7. The foot of Wallside Cliffs: soft powder, the scarlet rope hanging down the grey ice like a ribbon, the den peeking over the top.
+  8. A cocoa circle round a fire by the lodge at night, lanterns glowing, the scarlet rope far above on the cliff under the stars.
+- **Cameo shot:** beats 24–29, scene 6; speaks: yes
+- **Budget:** 671 narrated words · 40 beats · 8 scenes · est. 4:55

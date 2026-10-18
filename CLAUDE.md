@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This is a **content-only creative writing repository** — no code, no build system, no tests. It contains **100 original bedtime stories** set in **Frostpeak Valley**, a snowy fictional world where penguins snowboard, polar bears ski, and winter creatures have gentle adventures. Each story is a playful winter allegory inspired by a Bible story, written for young children (~10 min reading time each).
+This is a **content repository** (plus one checker script). It contains **100 original bedtime stories** set in **Frostpeak Valley**, a snowy fictional world where penguins snowboard, polar bears ski, and winter creatures have gentle adventures. Each story is a playful winter allegory inspired by a Bible story, written for young children and formatted for ~5-minute animated videos.
 
 The project also includes image prompts, video prompts, and a Goodnight Blessing for each story.
 
@@ -14,7 +14,10 @@ The project also includes image prompts, video prompts, and a Goodnight Blessing
 ├── CHARACTER_AND_STORY_GUIDE.md           # Character bios, world rules, tone guide
 ├── BEDTIME_FUN_RESEARCH_STYLE_GUIDE.md    # Style research and quality checklist
 ├── REPO_COMPARISON_NOTES.md               # Notes from cross-repo style comparison
-├── INTERIM_CHECK_REPORT.md                # QA validation report
+├── INTERIM_CHECK_REPORT.md                # QA validation report (pre-rewrite)
+├── FIVE_MINUTE_STORY_GUIDE.md             # The story format spec (video-ready)
+├── CAMEO_ROSTER.md                        # Cameo + Snow Spotlight per story
+├── check_five_minute.py                   # Format checker
 └── stories/
     ├── story_NN_slug.md                   # Individual story files (100 total)
     ├── story_03_*.html                    # HTML-rendered versions (stories 3 & 4)
@@ -23,44 +26,42 @@ The project also includes image prompts, video prompts, and a Goodnight Blessing
     └── videos/                            # Highlight video clips (stories 3 & 4)
 ```
 
-## Build / Run / Test
-
-There are no build, run, or test commands. This is a pure Markdown content repo.
-
-To preview stories, open any `.md` file directly or use a Markdown viewer. The two `.html` story files can be opened in a browser.
-
 ## Key Characters (Core Crew)
 
-- **Piper Paddlefoot** — Emperor Penguin, brave and impulsive, glittery blue board
-- **Barnaby Beaksworth** — Chinstrap Penguin, generous snack oracle, orange pizza-board
-- **Willa Wobble** — Little Blue Penguin, quiet courage, tiny purple board
-- **Bjorn Bigpaws** — Polar Bear, gentle giant on skis
-- **Cleo Frostwhisker** — Arctic Fox, curious investigator
-- **Magnus Mountainhorn** — Narwhal, dramatic and loyal
+Canonical designs, pronouns and voices are in `CHARACTER_AND_STORY_GUIDE.md` → "ANIMATION DESIGN LINES".
 
-## Story File Format
+- **Piper Paddlefoot** (she) — Emperor Penguin, brave and impulsive, glittery blue board
+- **Barnaby Beaksworth** (he) — Chinstrap Penguin, generous snack oracle, orange pizza-board
+- **Willa Wobble** (she) — Little Blue Penguin, quiet courage, tiny purple board
+- **Finnegan Flipsworth** (he) — Rockhopper Penguin, chaos trumpet, red board
+- **Cleo Coldwater** (she) — Macaroni Penguin, artist, teal board
+- **Bjorn Bigpaws** (he) — Polar Bear, regal accidental comedian, green skis
+- **Nora Snowmane** (she), **Magnus Meltsworth** (he), **Aurora Frostholm** (she), **Teddy & Tilda Powderpuff** — polar bears
+- **Herschel the Walrus**, **Captain Prism** (narwhal), **Whistlewick** (arctic fox), **Nibbles & Splash** (seals)
 
-Each story `.md` file follows this structure:
+## Story File Format (five-minute animation format)
 
-1. **Header** — Title, Bible inspiration reference, characters, setting, theme
-2. **Opening Wink** — Humorous narrator aside to set the mood
-3. **The Story** — Main narrative (~10 min read-aloud length)
-4. **Snowy Giggle Check-In** — Mid-story engagement moment
-5. **Goodnight Blessing** — Soothing closing for bedtime
-6. **Image Prompts** — Detailed prompts for illustration generation
-7. **Video Prompts** — Prompts for animated highlight clips
+Every story is written for the local video pipeline (bedtime-video-pipeline) to render as a ~5-minute animated video,
+the same format as the BobaBedtimeStories Japan arc. **`FIVE_MINUTE_STORY_GUIDE.md` is the spec.** In short:
+
+1. Header — `# Story N: Title`, Main Character, Guest Characters, Bible Inspiration, Setting, Theme, Snow Spotlight, Cameo
+2. Body — 36–48 beats (one paragraph = one animated clip, ≤ 18 words), 6–12 scenes split by `---`
+3. Goodnight Blessing (≤ 40 words) · 3 AI Image Prompts · Animation Notes (Cast tokens, Scenes, Cameo shot, Budget)
+
+Cameo and Snow Spotlight assignments: `CAMEO_ROSTER.md`.
+
+## Check
+
+```
+python3 check_five_minute.py --fix stories/story_*.md   # must be 0 FAIL, est. 4:15–5:00
+```
 
 ## Writing Conventions and Tone
 
-These rules are documented in `CHARACTER_AND_STORY_GUIDE.md` and `BEDTIME_FUN_RESEARCH_STYLE_GUIDE.md`:
-
-- **Cozy first, meaningful second** — warmth and fun always come before the moral
-- **Funny always** — gentle, never mean humor; high whimsy density
-- **High wonder, low fear** — every challenge ends in warmth, friendship, and hope
-- **Heart-first, never preachy** — Bible allegories are reimagined playfully
-- **Read-aloud clarity** — short-to-medium sentences, voice-friendly for caregivers
-- **One main moral per story** — concrete allegory, fun before lesson
-- Character catchphrases should appear naturally in their stories
+- **Cozy first, meaningful second**; **funny always** (gentle, never mean); **high wonder, low fear**
+- **Heart-first, never preachy** — the Bible story is the skeleton; Bible names are not spoken; the lesson is one line
+- A laugh line in every scene; physical comedy tied to penguins, boards, bears and skis
+- No humans, hands, readable text or negated actions in the body (they cost re-renders in the pipeline)
 - Stories use the naming convention `story_NN_slug_with_underscores.md`
 
 ## Branch Info

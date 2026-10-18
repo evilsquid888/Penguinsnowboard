@@ -1,196 +1,145 @@
 # Story 92: Faith and the Ice Bridge
-### *Inspired by James 2*
-**Characters:** Faye Ferret, Finnegan Flipsworth  
-**Setting:** Frostpeak Valley, Bridge Creek  
+
+**Main Character:** Willa Wobble
+**Guest Characters:** Finnegan Flipsworth; Magnus Meltsworth; Barnaby Beaksworth; Herschel the Walrus
+**Bible Inspiration:** Faith and Works (James 2)
+**Setting:** Tumble Creek, a rushing gorge in the pines on the way to Powderhorn Peak, on a bright morning after the big thaw
 **Theme:** Faith in action
+**Snow Spotlight:** **snow bridge** — a bridge of snow over a gap
+**Cameo:** a Shinkalion (Shinkalion) — zooms up to cross the ice bridge first, unfolds into a tall robot, and tiptoes, very carefully, right back
 
 ---
 
-## Opening Wink
+Finnegan Flipsworth skidded into the Cocoa Warming Hut so fast his eyebrow-feathers scraped the ceiling beam.
 
-Some bridges you cross with your feet. Some you cross with your heart. Tonight's bridge? Best crossed in fuzzy socks with a mug of cocoa waiting on the other side.
+"A shortcut!" cried Finnegan. "A brand-new ice bridge over Tumble Creek! Solid as a rock!"
 
-## The Story
+He thought for a moment. "Probably," added Finnegan.
 
-The morning after the big thaw, Finnegan Flipsworth came skidding into Herschel's Cocoa Lodge so fast that his rockhopper crest feathers left scratch marks on the ceiling beam.
+Herschel the Walrus raised one frosty eyebrow over his cocoa pot. "After the big thaw?" rumbled Herschel.
 
-"There's a shortcut!" he announced, slamming both flippers on the counter. "A brand-new ice bridge over Tumble Creek! We can shave twenty minutes off the route to Powderhorn Peak!"
+"Powderhorn Peak by lunchtime!" said Willa Wobble, scarf swishing. "Best view in the whole valley."
 
-Herschel the Walrus looked up from the cocoa pot he was stirring -- a massive copper thing that smelled like melted chocolate clouds -- and raised one bristly eyebrow. "A brand-new ice bridge, you say. After the big thaw."
-
-"It reformed overnight! Solid as a rock! Probably!"
-
-That "probably" hung in the air like a snowflake that didn't want to land.
-
-Piper Paddlefoot, who had been waxing her snowboard by the fire, stood up immediately. "Slide into it! Let's go check it out!"
-
-"I'll bring emergency fish crackers," said Barnaby Beaksworth, already stuffing his scarf-pouch with snacks. Barnaby always brought emergency fish crackers. He also brought non-emergency fish crackers, celebratory fish crackers, and just-because-it's-Tuesday fish crackers.
-
-The group that gathered at the trailhead included Piper, Finnegan, Barnaby, Willa Wobble, and Cleo Coldwater, who brought her sketchbook because she said ice bridges were "nature's architecture." Magnus Meltsworth came too, but only because, as he grumbled, "Someone has to be the voice of reason around here, and it's certainly not the penguin who once tried to snowboard down a chimney."
-
-Finnegan pretended not to hear that.
-
-They hiked through the Whispering Pines, where the trees wore capes of snow so thick they looked like frozen kings bowing to each other. Icicles dangled from branches like crystal chandeliers, and every few steps somebody's boot would crunch through a thin crust of ice with a satisfying *crack-tinkle* that made Teddy and Tilda Powderpuff -- who had followed uninvited -- giggle every single time.
-
-Then they saw it.
-
-The ice bridge stretched across Tumble Creek, which was less of a creek and more of a rumbling, frothing, extremely-not-frozen river about thirty feet below. The bridge itself was maybe twelve feet long, pale blue and glassy, curving in a gentle arch between two rocky outcrops. It looked beautiful. It also looked thin.
-
-"There it is!" Finnegan spread his flippers wide. "Magnificent! Glorious! A marvel of frozen engineering!"
-
-Everyone stared.
-
-"It's... pretty narrow," said Willa quietly.
-
-"And I can see through it in places," added Cleo, tilting her head and squinting.
-
-Magnus stepped forward, crossed his enormous polar bear arms, and studied the bridge with the expression of someone inspecting a sandwich they suspect has gone bad. He tapped one massive paw on the rock ledge. He leaned forward. He squinted. He leaned back.
-
-"I believe it's safe," Magnus declared.
-
-Everyone waited.
-
-Magnus did not move.
-
-"So... are you going to cross it?" Piper asked.
-
-"I said I *believe* it's safe. That doesn't mean I need to *prove* it's safe. My belief should be sufficient."
-
-Barnaby blinked. "That's like saying you believe fish crackers are delicious but never eating one."
-
-"That's completely different."
-
-"Is it, though?"
-
-While Magnus and Barnaby debated the philosophy of fish crackers versus ice bridges, Willa Wobble -- all nine inches and four ounces of her -- waddled quietly to the edge of the bridge. She looked at it. She looked at the creek below. She looked at her own tiny feet.
-
-Then she took a step.
-
-The ice held.
-
-She took another step. And another. Each footfall was careful, deliberate, and so gentle it barely left a mark. Her little blue body moved across that glassy surface like a whisper crossing a library. Halfway across, she paused, looked down at the rushing water below, and then looked back at her friends with the calmest expression any of them had ever seen.
-
-"It's solid in the middle," she called. "But step where I step. There are thin patches on the left."
-
-"Willa!" Piper gasped. "You just -- you didn't even say anything! You just *went*!"
-
-"Saying I trust it and standing on the shore wouldn't help anyone cross, would it?" Willa said simply.
-
-Magnus opened his mouth. Then he closed it. Then he opened it again. "She makes an annoyingly good point."
-
-One by one, they followed Willa's path. Piper went next, her emperor penguin feet surprisingly steady as she mimicked Willa's exact footprints. Cleo came after, pausing in the middle to marvel at the way the light filtered through the ice and turned everything underneath a dreamy shade of turquoise. Barnaby shuffled across while eating a fish cracker for courage, dropping crumbs that the creek below would never get to taste. Finnegan practically bounced across, which made everyone hold their breath, but the bridge held firm.
-
-Finally, Magnus stood alone on the far side.
-
-"I believed it was safe the whole time," he reminded everyone.
-
-"Then come prove it," said Willa.
-
-Magnus took a deep breath. He placed one enormous paw on the ice. It creaked. He winced. He placed the second paw. The bridge groaned slightly but held. Step by enormous step, the great polar bear made his way across, each footfall landing precisely in the path the others had carved. When he reached the far side, Teddy and Tilda tackled his legs in a bear-cub hug.
-
-"You did it, Mister Magnus!" Tilda squealed.
-
-"Of course I did," he huffed. "I always believed I could."
-
-"But you didn't *do* it until you actually did it," said Willa, smiling up at him. "Believing is wonderful. But belief that just stays on the shore -- well, it never gets to see what's on the other side."
-
-They all looked back at the ice bridge, shimmering in the late morning sun, and then ahead at the trail to Powderhorn Peak, which wound through a forest of snow-dusted pines and opened onto the most spectacular view in Frostpeak Valley.
-
-"You know what the difference is?" Piper said, settling her snowboard onto her back. "Talk is like snow that falls on a warm roof -- it melts before it matters. But when you actually step out and *do* something? That's the snow that sticks."
-
-"That's surprisingly poetic for someone who once face-planted into a cocoa cart," Finnegan said.
-
-"That cocoa cart was in a weird spot and you know it."
-
-They reached Powderhorn Peak just as the sun broke through the clouds, and the entire valley below turned into a glittering bowl of diamonds. Herschel had somehow beaten them there -- nobody could ever figure out how the walrus moved so fast -- and had set up a cocoa station with marshmallows the size of tennis balls.
-
-As they sat together, warming their paws and flippers around steaming mugs, Magnus cleared his throat.
-
-"I want to say something," he announced gruffly.
-
-Everyone looked at him.
-
-"Willa was right. I stood on that bank saying I believed the bridge was safe, but my feet weren't moving. That's not really faith. Faith is when your feet go where your words point." He paused, looking deeply uncomfortable with his own sincerity. "Also, these marshmallows are exceptional, Herschel."
-
-"Thank you, Magnus. I believe they're my best batch."
-
-"Don't just believe it. *Eat one.*"
-
-And Herschel did, with a walrus grin so wide his whiskers tickled his own ears.
-
-The sun sank lower, painting the snow in shades of peach and lavender. One by one, the friends yawned, tucked their scarves tighter, and began the gentle glide home. The ice bridge glowed behind them in the last light, a small and shining reminder that the bravest thing you can do is take the first step -- not just say you will.
-
-"Tomorrow," said Barnaby sleepily, "I'm going to believe in breakfast. And then I'm going to *eat* it."
-
-"Now that," said Willa, "is faith in action."
+Barnaby stuffed his snack pouch: emergency fish crackers, celebration fish crackers, and just-because fish crackers.
 
 ---
 
-## Cozy Landing
+Through the snowy pines they went, Finnegan bouncing ahead like a popcorn kernel.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Magnus Meltsworth clomped behind on his ancient wooden planks, grumbling into his patched scarf.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Someone must be the voice of reason," grumbled Magnus. "Certainly not the penguin who boarded down a chimney."
 
-- **Inspiration:** James 2
-- **Theme Check:** Faith in action
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Finnegan's eyebrow-feathers boinged straight up. He pretended very hard to admire a pinecone.
 
-## Snowy Giggle Check-In
+---
 
-- What made you giggle most in **Story 92: Faith and the Ice Bridge**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Then the pines opened, and there it was, curving over a frothing, rushing creek far below.
 
-## Fun Theme Checklist (Revision Pass 1)
+It was a **snow bridge** — a bridge of snow over a gap — glazed glassy-blue by the cold.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+"Magnificent!" cried Finnegan, flinging his flippers wide. "A marvel of frozen engineering!"
+
+"It's very narrow," said Willa quietly. "And I can see the water through it."
+
+Magnus squinted. He tapped the ledge with one huge paw. He leaned forward, then back.
+
+"I believe it is safe," declared Magnus. Then he stood there like a furry white boulder.
+
+"So, are you crossing?" asked Barnaby. Magnus folded his arms. "My believing should be enough."
+
+"That's like believing fish crackers are tasty," said Barnaby, "and never eating one."
+
+---
+
+TOOT-TOOOOT! Out of the pines zoomed a Shinkalion, a sleek white-and-blue bullet-train nose.
+
+"Express crossing!" chimed the Shinkalion. "Stand clear of the bridge, please!"
+
+It screeched to a stop at the edge and unfolded, clank-clank-clank, into a tall boxy robot.
+
+The Shinkalion lifted one enormous train-car foot and tiptoed onto the bridge. Creeeeak.
+
+Its headlight eyes went very wide. It tiptoed backward, very, very politely.
+
+The Shinkalion folded back into a train and gave one small, shy toot from the bank.
+
+---
+
+Willa looked at the bridge. Then at the creek. Then at her own tiny feet.
+
+Then, quietly, she took one small step onto the snow.
+
+It held. Another step. Another. Willa crossed like a whisper going through a library.
+
+Halfway over, she looked back, calm as cocoa. "Step where I step," said Willa.
+
+"There are thin patches on the left," called Willa. "Stay in my footprints."
+
+---
+
+Finnegan hopped across, boing, boing, while everyone held their breath. The bridge held too.
+
+Barnaby shuffled after, crunching a fish cracker for courage and sprinkling crumbs on the creek.
+
+Now Magnus stood alone on the far bank. "I believed it was safe the whole time," huffed Magnus.
+
+"Then come and show us," said Willa, with her small, steady smile.
+
+Magnus placed one paw. Creak. He winced. Then the second paw. Groan.
+
+Step by enormous step, he planted every paw in Willa's tiny footprints. His planks wobbled wildly.
+
+At the far side, Magnus wobbled, teetered, and sat down in a snowbank. Poof.
+
+---
+
+On Powderhorn Peak, the whole valley sparkled below like a bowl of diamonds.
+
+Herschel was already there with cocoa and marshmallows as big as snowballs. Nobody knew how.
+
+"Faith is when your feet go where your words point," said Magnus gruffly.
+
+"I believe these are my best marshmallows," rumbled Herschel.
+
+"Don't just believe it," grumbled Magnus. "Eat one."
+
+Herschel ate one whole. His mustache wiggled so happily it tickled his own tusks.
+
+---
+
+The sun sank low, painting the snow peach and lavender. The friends began the gentle glide home.
+
+"Tomorrow," yawned Barnaby, "I shall believe in breakfast. And then I shall eat it."
+
+Willa giggled into her scarf. Behind them, the little snow bridge glowed in the last light.
+
+---
 
 ## Goodnight Blessing
+May your feet go where your kind words point. May every small, brave step hold you up. Tuck in your toes, little one, and rest. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter morning: a tall boxy white-and-blue robot unfolded from a bullet train, tiptoeing very carefully onto a narrow glassy-blue snow bridge over a rushing creek in a snowy pine gorge, headlight eyes wide, a tiny blue penguin in a long lavender scarf, a rockhopper penguin with spiky yellow eyebrow-feathers and a grumpy old polar bear on wooden ski planks watching from the bank, palette of ice blue, pine green and sunny white.
+2. Character portrait — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with its tail trailing, standing calm halfway across a narrow glassy snow bridge, looking back over her shoulder with a small steady smile, soft storybook lighting.
+3. Closing scene — a snowy summit at sunset, the valley glittering below in peach and lavender light, a big walrus in a striped apron beside a steaming cocoa pot and giant marshmallows, a grumpy old polar bear holding a mug, a round chinstrap penguin yawning, a tiny blue penguin giggling into her scarf, a little snow bridge glowing far below, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Faith and the Ice Bridge at Bridge Creek, featuring Faye Ferret in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for bridge relay in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by James 2; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Bridge Creek as characters gather for bridge relay; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from James 2, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `HERSCHEL` — Herschel the Walrus: a big round walrus elder with long ivory tusks, a frosty white mustache and a striped cocoa apron; voice: slow, wise, rumbly.
+  - `SHINKALION` — a Shinkalion (Shinkalion): a sleek white-and-blue bullet-train nose that unfolds into a tall boxy robot with train-car limbs and headlight eyes; voice: a conductor's chime, formal, proud.
+- **Scenes:**
+  1. The Cocoa Warming Hut on a bright morning: Herschel's round log hut, a steaming copper cocoa pot, a low ceiling beam, sunlight through frosty windows.
+  2. A trail through snowy pines: deep snow, heavy branches, icicles, a pinecone on a stump.
+  3. The rim of Tumble Creek gorge: a narrow glassy-blue snow bridge arching over a rushing creek far below, rocky ledges on both sides, pines all around.
+  4. The rim of Tumble Creek gorge: the snow bridge, the pines where a bullet train bursts out, snow spray.
+  5. On the snow bridge: the narrow glassy span, the rushing creek far below, small footprints in the snow.
+  6. The snow bridge and the far bank: a line of tiny footprints, fish-cracker crumbs, a soft snowbank.
+  7. The top of Powderhorn Peak in bright sun: the valley glittering far below, a cocoa pot, giant marshmallows, mugs.
+  8. The trail down from Powderhorn Peak at sunset: peach and lavender snow, the little snow bridge glowing far below.
+- **Cameo shot:** beats 19–24, scene 4; speaks: yes
+- **Budget:** 655 narrated words · 45 beats · 8 scenes · est. 4:53

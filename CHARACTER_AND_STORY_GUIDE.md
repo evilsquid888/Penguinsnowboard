@@ -118,36 +118,12 @@ These stories are playful winter allegories inspired by Bible stories—**heart-
 
 ---
 
-## IMAGE + VIDEO PROMPT GUIDE (REQUIRED FOR EVERY STORY)
+## STORY FORMAT + QA
 
-Each story should end with:
-- **1 Cover prompt**
-- **3 Scene image prompts**
-- **3 Video prompts** (opening / challenge / triumphant close)
-
-### Prompt Formula
-1. Character + action
-2. Winter setting + weather
-3. Mood words (cozy, whimsical, cinematic, glowing)
-4. Art/animation style
-5. Camera framing (for video)
-
-### Prompt Quality Checklist
-- Include at least one **specific creature detail** (board color, scarf, skis)
-- Include one **playful motion cue** (snow spray, wobble, tumble, zoom)
-- Keep language visual and storybook-safe
-- No scary violence; wonder > threat
-
----
-
-## INTERIM QA CHECKS (USE DURING EDITING)
-
-After edits, verify:
-1. Story still reads out loud in ~8–12 minutes
-2. Tone stays fun, warm, and silly
-3. Allegory is clear but not preachy
-4. Each story has Goodnight Blessing + Image Prompts + Video Prompts
-5. Character behavior remains consistent
+Every story is in the five-minute animation format: see [FIVE_MINUTE_STORY_GUIDE.md](FIVE_MINUTE_STORY_GUIDE.md)
+(three AI image prompts and Animation Notes per story; no separate video prompts) and run
+`python3 check_five_minute.py --fix stories/story_NN_*.md` after every edit (0 FAIL, est. 4:15–5:00).
+Tone checks still apply: fun, warm and silly; allegory clear but not preachy; characters consistent.
 
 ---
 
@@ -172,3 +148,41 @@ The project now includes an expanded **100-story** collection.
 - For the full linked list of stories 1–100, see [FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md](FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md).
 - Each story exists as an individual file in [`stories/`](stories) and includes a Goodnight Blessing plus image/video prompts.
 
+
+---
+
+## ANIMATION DESIGN LINES (FIVE-MINUTE FORMAT)
+
+Copy these **word for word** into each story's `- **Cast:**` block (see FIVE_MINUTE_STORY_GUIDE.md) so the video
+pipeline draws every character the same way in every story. Pronouns are canonical and never change. Penguins have
+flippers and bears have paws, never hands. Boards and skis stay attached to the character's design.
+
+| Token | Pronouns | Design line | Voice |
+|---|---|---|---|
+| `PIPER` | she/her | Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes | bright, bold, breathless |
+| `BARNABY` | he/him | Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza | warm, dramatic, hungry |
+| `WILLA` | she/her | Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard | small, steady, brave |
+| `FINNEGAN` | he/him | Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers | loud, zippy, giggly |
+| `CLEO` | she/her | Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines | dreamy, artsy, curious |
+| `BJORN` | he/him | Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges | deep, dignified, sheepish |
+| `NORA` | she/her | Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns | gentle, low, soothing |
+| `TEDDY` | he/him | Teddy Powderpuff: a small round polar bear cub with a yellow pom-pom hat, on matching mini yellow skis | squeaky, quick, mischievous |
+| `TILDA` | she/her | Tilda Powderpuff: a small round polar bear cub with yellow ear-muffs, on matching mini yellow skis, always beside her twin Teddy | squeaky, quick, proud |
+| `MAGNUS` | he/him | Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks | gravelly, grumbly, soft |
+| `AURORA` | she/her | Aurora Frostholm: an athletic young polar bear with a swirl of shimmering fur on her brow, on iridescent skis that shift green, pink and violet like the northern lights | sparky, fast, laughing |
+| `HERSCHEL` | he/him | Herschel the Walrus: a big round walrus elder with long ivory tusks, a frosty white mustache and a striped cocoa apron | slow, wise, rumbly |
+| `PRISM` | he/him | Captain Prism: a pale silver-blue narwhal with a long spiral tusk that glints rainbow, popping up through ice holes | grand, dramatic, booming |
+| `WHISTLEWICK` | he/him | Whistlewick: a quick little white arctic fox with a fluffy tail, big black eyes and a tiny red neckerchief | quick, clever, chirpy |
+| `NIBBLES` | — (use the name) | Nibbles: a plump grey harbor seal pup with spots and long whiskers, clapping both flippers | giggly, splashy, silly |
+| `SPLASH` | she/her | Splash: a sleek speckled seal sister to Nibbles, with a pink nose, flipping in and out of ice holes | bubbly, quick, wise |
+
+### Guests from the Bible stories
+Each story's own guests (Noah's raft-builder, the giant snow creature Grumble, the stranger left on the slope...) are
+Frostpeak animals: penguins, polar bears, seals, walruses, foxes, hares, owls, puffins, moose, musk oxen, lemmings,
+reindeer, narwhals. Give each a one-line design (species, two colors, two identifying details) the first time and
+keep it if they come back. No humans except a declared cameo.
+
+### Places worth drawing
+Glitter Gully (frozen waterfalls, rainbow prisms) · the Cocoa Warming Hut (Herschel's round log hut, steaming kettle) ·
+the Peak of Plenty (the tallest summit) · Rink Ridge (a frozen lake rink on a ledge) · Deep Powder Forest (snowy pines)
+· the Glacier Lake (Captain Prism's ice holes) · the Halfpipe · the Chairlift · the Ski Lodge (warm windows, a big hearth).

@@ -1,132 +1,133 @@
 # Story 90: Cloud of Snowy Witnesses
-### *Inspired by Hebrews 12*
-**Characters:** Hebe Heron, Bjorn Bigpaws  
-**Setting:** Frostpeak Valley, Stadium Loop  
+
+**Main Character:** Hebe Heron
+**Guest Characters:** Bjorn Bigpaws; Barnaby Beaksworth; Finnegan Flipsworth
+**Bible Inspiration:** The great cloud of witnesses (Hebrews 12)
+**Setting:** The Stadium Loop, a race course through a stone amphitheater on Frostpeak's east slope, on a bright winter day
 **Theme:** Encouragement
+**Snow Spotlight:** **podium** — the little stepped stand where the top racers stand after a race
+**Cameo:** All Might (My Hero Academia) — bursts into the grandstand shouting "I AM HERE!" and cheers so loud the snow shakes off the stone walls
 
 ---
 
-## Opening Wink
+The Stadium Loop wound through an old stone amphitheater, where every sound bounced around like a ball.
 
-Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
+The grandstand was packed with seals, puffins and walruses, all hooting and clapping flippers.
 
-## The Story
+Up to the start line wobbled Hebe Heron, wearing the biggest backpack in the history of backpacks.
 
-**Hebe Heron** could not see the crowd during the Stadium Loop, but she could hear them.
+It leaned. She leaned. Both of them tipped over backward into the snow. Ploof.
 
-The Stadium Loop was an unusual race: the course wound through a natural stone amphitheater on the valley's east slope, where the stone walls caught sound and amplified it in every direction. When you were running the course, you could hear the crowd constantly but see them only at the start and finish — the middle sections ran through carved passages in the stone where the sound came from everywhere and nowhere at once.
+"I packed for every just-in-case," said Hebe, legs kicking in the air.
 
-Hebe was a tall grey heron with long legs and exceptional cross-country form, and she was running the Stadium Loop in the third most difficult thing she had done in her athletic life. The first was finishing her qualifying season after a bad knee. The second was returning to competition at all. The third was this race, which required things from her she wasn't sure she had.
-
-At kilometer four, in the stone passages where the sound carried from every direction, she began to hear individual voices.
-
-Not voices she could see. Just voices — people she'd trained with, creatures from the valley's history of racing that she'd studied, her old coach's specific way of saying *keep the hips forward* when she was flagging. She didn't know if they were real or memory or something the stone walls were doing with sound. She kept moving.
-
-**Bjorn Bigpaws** was at kilometer eight — the last visible section before the final stone passage — and he was one of the loudest things Hebe had ever heard.
-
-"HEBE," Bjorn announced to the entire valley, "YOU TRAINED FOR THIS. YOU HAVE BEEN TRAINING FOR SEVEN MONTHS. YOUR FORM IS EXCELLENT. THE LAST KILOMETER IS STRAIGHT AND YOU ARE VERY GOOD AT STRAIGHT."
-
-Hebe ran past him. She was grinning.
-
-At kilometer nine, in the second stone passage, the amplified voices were very loud — the whole crowd, somewhere above and behind, all their voices mixed together and bounced off ancient stone until they arrived from every direction at once, surrounding her.
-
-She did not feel alone.
-
-This was the unexpected part. She had expected the stadium loop to feel lonely — the stone passages isolated you from visual contact with anyone, and she had run the training circuits practicing what to do when it was just her and the course. But in the actual race, with the crowd above and around and the sound amplified and bounced, it felt the opposite of lonely. It felt like running surrounded.
-
-She thought about Bjorn at kilometer eight. She thought about her old coach's voice, which had stayed with her through seven months of training. She thought about every creature she'd run beside, trained with, learned from. They were all there somehow — not in person, but in her form, in her habit, in the muscle memory of seven months.
-
-A cloud of witnesses, she thought. Everyone who had ever run before her, and everyone who was watching now.
-
-She came out of the final passage into the stadium end, where the full crowd was visible at last — two hundred creatures lining the finish corridor, the Kingfisher Choir hitting something triumphant, Finnegan somewhere near the front making a spectacular amount of noise.
-
-She ran the last hundred meters with her whole heart.
-
-She crossed the finish line and stopped and stood and let the noise come over her. Bjorn arrived with a blanket. Barnaby arrived with soup. The crowd arrived with itself, warm and present and loud.
-
-"The stone passages," she said to Bjorn, when she'd caught her breath.
-
-"What about them?"
-
-"You can hear the crowd everywhere. The whole time. Even when you can't see anyone."
-
-"Good acoustics," said Bjorn.
-
-"It felt like—" she tried to find the right word "—like running surrounded. Like everyone who ever cheered for anyone was cheering for me."
-
-Bjorn thought about this. "Maybe they were," he said.
-
-Encouragement that has been given before doesn't disappear. It echoes. You can hear it when the walls are right.
+Her dream was the **podium** — the little stepped stand where the top racers stand after a race.
 
 ---
 
+Bjorn Bigpaws peered at the pack. "Leave the heavy stuff," said Bjorn. "Race light."
+
+Hebe unbuckled the pack. Out tumbled spare skis, a teapot, a hammock, and a rubber duck.
+
+Barnaby Beaksworth caught the teapot. "I'll mind it," said Barnaby. "And the duck. Especially the duck."
+
+Hebe stretched her long grey legs and fluffed her feathers. She felt light as a snowflake.
+
 ---
 
-## Cozy Landing
+BWOOMP went the horn. Off ran Hebe, long legs flicking up snow, into the stone passages.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+In the passages she could see nobody. But the cheers bounced off the stone from every side.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Cheers from today. Cheers she remembered. Every cheer she'd ever been given, echoing all around her.
 
-- **Inspiration:** Hebrews 12
-- **Theme Check:** Encouragement
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+---
 
-## Snowy Giggle Check-In
+Then the grandstand shook. A towering hero with two tall blond hair spikes leaped onto the top row.
 
-- What made you giggle most in **Story 90: Cloud of Snowy Witnesses**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"I AM HERE!" boomed All Might, with a grin as bright as a snowplow's headlight.
 
-## Fun Theme Checklist (Revision Pass 1)
+"GO, LITTLE HERON! GO! GO! GO!" His cheer was so loud it rattled the stone walls.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Snow shook off every ledge. Whump. Whump. WHUMP. Little drifts piled across the course.
+
+Hebe hopped over one drift, then another, then a really big one, flapping like a startled umbrella.
+
+All Might struck a mighty pose on the top row, chest puffed out, beaming like the sun.
+
+---
+
+At the last open stretch stood Bjorn, paws cupped around his snout like a megaphone.
+
+"HEBE!" bellowed Bjorn. "THE LAST STRETCH IS STRAIGHT! AND YOU ARE VERY GOOD AT STRAIGHT!"
+
+Hebe laughed so hard she hiccupped. She ran straight. Very straight. Extremely straight.
+
+---
+
+Into the final stone passage she ran. Her legs ached. Her breath puffed in little clouds.
+
+But the cheers came from everywhere, wrapping around her like a warm scarf.
+
+She felt the opposite of lonely. She felt like she was running surrounded.
+
+She fixed her eyes on the bright gap at the end of the passage, and ran.
+
+---
+
+Out she burst, across the finish line, and stood puffing while the grandstand roared.
+
+Third place! She hopped up onto the low step of the podium, wings wide, beak glowing pink.
+
+Barnaby handed her soup. Bjorn draped a blanket on her. Then Hebe heard something from the passage.
+
+"WOOOHOOO! Wait, how do I stop?!" Finnegan was coming last, and he was coming alone.
+
+Hebe hopped right down off the podium and ran back to the mouth of the passage.
+
+"FINNEGAN!" called Hebe. "YOU ARE VERY GOOD AT WOOHOO! KEEP GOING!"
+
+---
+
+Finnegan zoomed out, eyebrow-feathers boinging, and tumbled across the line into a pile of snow.
+
+"Cheers never disappear," said Hebe, helping him up. "They echo. So I'm passing mine on."
+
+Bjorn wiped one tiny happy tear and pretended it was snow.
+
+---
+
+The sun slid low and golden over the stone walls. The echoes grew soft and slow.
+
+The four friends sat together on the podium steps, sharing soup and one rubber duck.
+
+Hebe tucked her beak under her wing. All around, the last cheers hummed like a lullaby.
+
+---
 
 ## Goodnight Blessing
+May you know how many cheer for you, the ones you see and the ones who came before. Run light, rest well, and pass your cheers along. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter day in an old stone amphitheater race course: a tall grey heron leaping over little snowdrifts, wings flapping, as a towering muscular hero with two tall blond hair spikes and a huge white grin in a blue-red-gold suit cheers from the top of a grandstand packed with seals, puffins and walruses, snow shaking off the stone ledges, palette of stone grey, sky blue, snow white and bright gold.
+2. Character portrait — Hebe Heron: a tall slender grey heron with long legs, a white face, a sleek black crest feather and a bright yellow beak, wearing a little red race bib with no lettering, standing proudly on the low step of a snowy podium with wings wide. Soft storybook lighting, crisp winter palette.
+3. Closing scene — four friends sitting together on the steps of a snowy podium in low golden late-day light inside a stone amphitheater: a tall grey heron with her beak tucked under her wing, a huge polar bear with one bent ear, a round chinstrap penguin holding soup and a rubber duck, and a rockhopper penguin with spiky yellow eyebrows, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Cloud of Snowy Witnesses at Stadium Loop, featuring Hebe Heron in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for stadium lap in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Hebrews 12; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Stadium Loop as characters gather for stadium lap; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Hebrews 12, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `HEBE` — Hebe Heron: a tall slender grey heron with long legs, a white face, a sleek black crest feather, a bright yellow beak and a little red race bib with no lettering; voice: bright, earnest, breathy.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `ALLMIGHT` — All Might: a towering muscular hero with two tall blond hair spikes, a huge white grin, a blue-red-gold suit; voice: booming, laughing ("I AM HERE!").
+- **Scenes:**
+  1. The start line of the Stadium Loop on a bright winter morning: an old stone amphitheater, a grandstand packed with seals, puffins and walruses, a huge backpack.
+  2. The start line in daylight: a spilled backpack with spare skis, a teapot, a hammock and a rubber duck.
+  3. The carved stone passages of the course in daylight, snow on the floor, cheers echoing.
+  4. The grandstand and course in bright daylight: a towering hero on the top row, snow shaking off the stone ledges into little drifts.
+  5. The last open stretch of the course in daylight, a polar bear cheering beside the track.
+  6. The final stone passage in daylight, a bright gap of light at its end.
+  7. The finish line and a snowy podium in bright afternoon light, the grandstand roaring, the mouth of the stone passage.
+  8. The finish line in afternoon light, a rockhopper penguin tumbling into a pile of snow.
+  9. The podium steps in low golden late-day light, the stone walls glowing, the grandstand quiet.
+- **Cameo shot:** beats 14–19, scene 4; speaks: yes
+- **Budget:** 606 narrated words · 38 beats · 9 scenes · est. 4:28

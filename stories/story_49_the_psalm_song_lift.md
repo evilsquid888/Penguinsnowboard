@@ -1,182 +1,129 @@
 # Story 49: The Psalm-Song Lift
-### *Inspired by Psalms*
-**Characters:** Kingfisher Choir, Barnaby Beaksworth  
-**Setting:** Frostpeak Valley, Lift Line Ridge  
+
+**Main Character:** Barnaby Beaksworth
+**Guest Characters:** Magnus Meltsworth; Finnegan Flipsworth; the Kingfisher Choir, seven bright blue kingfishers
+**Bible Inspiration:** The Psalms (Psalms)
+**Setting:** Lift Line Ridge, where little red cable cars climb a long wire over snowy pines, from a grey morning to a golden late afternoon
 **Theme:** Praise in every mood
+**Snow Spotlight:** **gondola** — a little cable car up the mountain
+**Cameo:** Hatsune Miku — pops up on a cable-car roof and sings one high note so loudly that the whole lift stops between towers
 
 ---
 
-## Opening Wink
+On Lift Line Ridge, little round cable cars swayed up a long wire, high over the snowy pines.
 
-If moonbeams had mittens, this would be the night they came out to clap for the valley.
+Each one was a **gondola** — a little cable car up the mountain — bright red and bubble-shaped.
 
-## The Story
+"Welcome to the Gondola Singalong!" announced Barnaby, so excited a fish cracker shot out of his pouch.
 
-The Chairlift Singalong was **Barnaby Beaksworth's** idea, which meant it was simultaneously wonderful and slightly chaotic from the very beginning.
+It bonked off a tower. On every tower perched a bright blue kingfisher from the Kingfisher Choir.
 
-The concept was simple: as riders rode the chairlift up Lift Line Ridge, the Kingfisher Choir — seven brightly colored kingfishers who lived in the valley's spruce grove and had very strong opinions about harmony — would be stationed at intervals along the lift line, each perched on a wooden platform installed specially for the event. As your chair passed each platform, the kingfisher there would start a different song, and you were encouraged — not required, *encouraged* — to sing along.
+"As you ride, they sing to you," said Barnaby. "A song for every single mood!"
 
-"It will be a moving musical experience," said Barnaby. "Literally moving. Because of the chairs."
-
-"What if people don't want to sing?" said Nora.
-
-"Then they hum," said Barnaby. "Or they listen. The point is the music meets you wherever you are."
+"I want everyone to reach the top singing," said Barnaby, "even the grumpiest bear in the valley."
 
 ---
 
-The first rider up the lift on the morning of the Singalong was **Magnus Meltsworth**, the large polar bear, and he was in a mood.
+The first rider was Magnus Meltsworth, and he was in a grey mood, heavy as wet snow.
 
-Not a bad mood exactly — more of a grey mood. The kind that sits on your shoulders like wet snow. He'd been inside for three days during the storm, he'd run out of reading material, and the cabin had felt very small.
+He squeezed into a gondola. It sank a little. Barnaby squeezed in beside him. It sank more.
 
-He settled into his chair. The lift began to move.
+At the first tower, a kingfisher sang a low, slow song, like a river moving under ice.
 
-At the first platform, **Twill** the kingfisher — bright cerulean blue, tiny, with an expression of extreme professionalism — opened her beak and sang something in a minor key. Low and patient, like a river under ice. A song for the grey days.
+"A song for grey days," said Barnaby softly.
 
-Magnus's eyebrows, which had been doing their furrowed thing, shifted slightly.
-
-He did not sing. But he listened.
-
-At the second platform, **Crispin** was singing something completely different — quick and bright and silly, with a verse about a goose who fell into a snowbank and came out wearing the snowbank as a hat. Three riders in the chairs ahead of Magnus were already laughing.
-
-At the third platform, **Melodia** sang something that sounded like the feeling of the first warm day in spring — hopeful and reaching upward, the musical equivalent of a crocus pushing through frozen ground.
-
-By the fourth platform, Magnus had stopped frowning.
-
-By the fifth, he was humming. Quietly, to himself, barely audible. But humming.
+Magnus's bushy eyebrows unknotted, just a little. He listened, with one ear.
 
 ---
 
-The chaos started — predictably — with **Finnegan Flipsworth**.
+In the gondola behind them, Finnegan Flipsworth pressed his beak to the window, bursting.
 
-Finnegan arrived at the lift line bursting with energy, as Finnegan always did, and he was loaded for sound: he had learned all seven of the Kingfisher Choir's songs in advance (he'd asked them to teach him, and they had, regretfully, agreed) and he was planning to sing every single one simultaneously, or at least as simultaneously as one creature could manage.
+"I learned ALL seven songs!" shouted Finnegan. "I'll sing them all at once!"
 
-"I'll blend them," he explained to his chairlift seatmate, an elderly narwhal named Beryl who had simply wanted a quiet ride.
+Out came a slow, sad song about a goose who fell into a snowbank. Sad AND silly.
 
-"That's not how harmony works," said Beryl.
+Magnus snorted. Then he snorted again. It was very nearly a laugh.
 
-"I've reinvented harmony," said Finnegan.
-
-What happened next was that Finnegan, upon passing the first platform, began singing Twill's minor-key song but also trying to remember the silly goose verse from Crispin's song at the same time, which resulted in a minor-key song about a goose falling into a snowbank in a way that seemed somehow both sad and hilarious.
-
-"That's actually good," said Beryl, despite herself.
-
-Finnegan immediately fell off his side of the chair trying to bow.
-
-The chair lurched. The safety bar held. Beryl held the safety bar with both flippers.
-
-"SORRY, BERYL. I'M FINE. THE MUSIC LIVES ON."
+Finnegan bowed so low he bonked the door. "THE MUSIC LIVES ON!" hollered Finnegan.
 
 ---
 
-Midway through the morning, **Barnaby** rode up himself.
+Then Hatsune Miku popped up on the roof of the next gondola, long teal twin-tails streaming.
 
-He had been too busy organizing to take a turn earlier, and now he sat in the slowly moving chair with his feet dangling and his ears open, and the valley spread below him in its full winter magnificence — white bowls and dark pines and the smoke from the Warming Hut and the ribbon of the lift line climbing toward the ridge — and the Kingfisher Choir's songs came to him one by one as he moved through them.
+Her sleeves glowed. Her headphones lit up. "Let's sing!" sang Miku, clear and bright.
 
-The grey song. The silly song. The hopeful song. A fourth one he hadn't heard yet, which turned out to be almost wordless, just pure sound, the musical shape of gratitude. A fifth that was quick and brave. A sixth that was tender. And at the very top, where **Sable** the oldest kingfisher sat on the highest platform, a song that seemed to hold all the others inside it somehow — the grey and the silly and the hopeful and the grateful — all at once.
+She hit one high note so loud and long the whole wire hummed like a giant guitar string.
 
-Barnaby got off at the top and stood in the snow for a moment.
+Snow shook off the wire in a sparkly shower. The gondolas jiggled, wobbled, and stopped. Clunk.
 
-A praise, he thought, for every mood. Not just the happy ones. All of them. The grey ones too. The silly ones especially.
-
-He thought of Magnus humming on the lift.
-
-He thought of Finnegan nearly falling off the chair.
-
-He thought of Beryl, who had come for a quiet ride and gotten quite a different experience and had nonetheless been seen humming the goose verse on her second trip up.
-
-A song for wherever you are.
-
-That, thought Barnaby, was the whole point.
-
-He had his cocoa thermos ready. He poured a cup, watched the chairlift carry creatures up through the music, and felt — quietly, simply — that this had been exactly the right idea.
+The cars hung swaying between two towers. Miku held her final pose on the roof, twin-tails fluttering, delighted.
 
 ---
 
-"Slide into it!" shouted someone from the crowd, and that was all the invitation anybody needed.
+Way down below, the pines looked like tiny green paintbrushes. Magnus gulped.
 
-But just as the event began, a surprise problem showed up. A marker flag vanished, a route felt confusing, and Finnegan announced three different plans at once. The valley got noisy in the way only excited animals can—half cheering, half panicking, and fully dramatic.
+"We're stuck," grumbled Magnus. "Of course we're stuck. It's a grey day."
 
-That was when the old story came to mind: **Psalms**.
+Barnaby slid open the little window. "Choir!" called Barnaby. "We need every song you've got!"
 
-Instead of forcing a quick fix, the crew slowed down and chose the heart of the story. They listened. They shared. They told the truth. They helped the smallest riders first. Bjorn steadied the line, Willa checked details, Barnaby passed emergency fish crackers, and Cleo spotted beauty even in the mess.
+Seven kingfishers swooped over and lined up along the wire like bright blue beads.
 
-Soon the mood changed. What felt like chaos became teamwork. Skis carved clean arcs, snowboards sprayed sparkling powder, and even the seals kept rhythm with their flippers like tiny Olympic judges.
+They sang the grey song, then the silly goose song, then one like the first warm spring morning.
 
-By sundown, the challenge was solved and everyone learned the same cozy lesson: **Praise in every mood**.
+Magnus began to hum, low and deep. The whole gondola hummed along with him.
 
-Under the aurora, the friends sat in a circle of warm lantern light. Somebody yawned. Somebody else yawned louder. Then they all laughed, tucked scarves around their necks, and promised to keep practicing kindness on and off the slopes.
-
-"Tomorrow," said Barnaby, lifting a cocoa mug, "we do it again—only with fewer accidental faceplants."
-
-No one promised that part.
+"There's a song for every mood," said Barnaby. "The grey ones too. Especially the silly ones."
 
 ---
 
-## Cozy Landing
+Magnus took a deep breath and sang out, a huge rumbly bass that shook the whole wire.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Up on the tower, a chunk of ice cracked off the big wheel and dropped. Plop.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Clunk-whirr! The gondolas lurched, swayed, and began gliding up the mountain again.
 
-- **Inspiration:** Psalms
-- **Theme Check:** Praise in every mood
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+In the gondola behind, Finnegan cheered so hard his eyebrow-feathers boinged against the ceiling.
 
-## Snowy Giggle Check-In
+---
 
-- What made you giggle most in **Story 49: The Psalm-Song Lift**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+At the top of the ridge, the grey clouds parted, and the sun spilled out pink and gold.
 
-## Fun Theme Checklist (Revision Pass 1)
+Barnaby hopped off and poured three cups of cocoa from his thermos, steam curling up.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+"I sang," said Magnus, sounding amazed. "On a gondola. In front of birds."
+
+"And you were wonderful," said Barnaby. "There's always enough song for one more!"
+
+Finnegan flopped into the snow beside them, still humming, his beak covered in cocoa foam.
+
+Below them, the gondola line swayed gently on, carrying riders up through the music.
+
+Magnus leaned back in the snow and hummed the goose song, very softly, all the way through.
+
+---
 
 ## Goodnight Blessing
+Whether your day was grey or silly or bright, there is a thank-you song for it. Hum it softly now, little one, and let it carry you up into dreams. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a mountain cable-car line on a grey morning: a row of little red bubble-shaped gondolas hanging still between two towers high over snowy pines, an anime idol with very long teal twin-tails, headphones and glowing sleeves striking a pose on top of one car, a round chinstrap penguin and a grumpy old polar bear with bushy white eyebrows squeezed inside the next car, seven bright blue kingfishers lined up on the wire like beads, palette of red, teal, snow white and soft grey.
+2. Character portrait — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak and a fish-shaped snack pouch on a strap, beaming inside a little red gondola window, a fish cracker flying out of his pouch, his orange pizza-painted snowboard propped beside him. Soft storybook lighting.
+3. Closing scene — the top of a snowy ridge in golden late-afternoon light: a grumpy-turned-happy polar bear leaning back in the snow humming, a round chinstrap penguin pouring cocoa from a thermos, a rockhopper penguin with cocoa foam on his beak, little red gondolas swaying up the wire below with blue kingfishers on the towers. Cozy, peaceful mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Psalm-Song Lift at Lift Line Ridge, featuring Kingfisher Choir in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for chairlift singalong in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Psalms; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Lift Line Ridge as characters gather for chairlift singalong; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Psalms, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `CHOIR` — the Kingfisher Choir: seven small bright blue kingfishers with orange chests and long dark beaks, perched one per lift tower or lined up on the wire; voice: sweet, trilling, together.
+  - `MIKU` — Hatsune Miku: an anime idol with very long teal twin-tails, a grey sleeveless top and teal tie, headphones, glowing sleeves; sings; voice: clear, bright, synthetic.
+- **Scenes:**
+  1. The base of Lift Line Ridge on a grey morning: a long wire of little red bubble-shaped gondolas rising over snowy pines, a kingfisher on every tower.
+  2. Inside a little red gondola on the grey morning, gliding past the first tower with a kingfisher singing on it.
+  3. The gondola behind on the grey morning, a rockhopper penguin pressed to its window.
+  4. The gondola wire between two towers in grey light: an idol on a gondola roof, a sparkly shower of snow off the wire.
+  5. Inside the stopped gondola swaying between towers, tiny pines far below, kingfishers lined up on the wire.
+  6. The lift tower and its big wheel in brightening grey light, a chunk of ice dropping, the gondolas moving again.
+  7. The top of Lift Line Ridge in golden late-afternoon light: clouds parting, a thermos of cocoa, gondolas swaying up below.
+- **Cameo shot:** beats 17–21, scene 4; speaks: yes
+- **Budget:** 619 narrated words · 39 beats · 7 scenes · est. 4:34

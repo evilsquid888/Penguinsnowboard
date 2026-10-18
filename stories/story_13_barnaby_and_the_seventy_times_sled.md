@@ -1,210 +1,138 @@
 # Story 13: Barnaby and the Seventy-Times Sled
-### *Inspired by Forgive Seventy Times Seven — Matthew 18:21–22*
-**Characters:** Barnaby Beaksworth, Teddy & Tilda Powderpuff, Piper Paddlefoot  
-**Setting:** Glitter Gully  
+
+**Main Character:** Barnaby Beaksworth
+**Guest Characters:** Teddy Powderpuff; Tilda Powderpuff; Piper Paddlefoot
+**Bible Inspiration:** Forgive Seventy Times Seven (Matthew 18:21–22)
+**Setting:** Glitter Gully, a sparkling ravine of frozen waterfalls, and the workshop behind the Cocoa Warming Hut, over two bright days
 **Theme:** Forgiveness that keeps choosing love
-**Tone:** Fun, whimsical, cozy bedtime adventure
+**Snow Spotlight:** **bail** — a fall on the snow
+**Cameo:** Mario (Mario Kart) — roars into the gully in a go-kart, bumps the freshly fixed sled kart-style three times, and apologizes every single time
 
 ---
 
-> *Tonight's story is soft and honest. Sometimes hearts get bumped, just like sleds do.*
+In Glitter Gully, the frozen waterfalls sparkled, and Barnaby Beaksworth polished his favorite thing in the world.
 
-## Opening Wink
+It was an old red sled with a silver bell. It squeaked on turns and dinged on straights.
 
+"You and me, Red," said Barnaby. "Classic pair." The sled squeaked. He took that as yes.
 
-*Revision Pass 3 Spark:* Finnegan apologized so fast he accidentally invented a new tongue-twister about sleds and sincerity.
+Teddy and Tilda Powderpuff peeked around a frozen waterfall, eyes huge, little yellow skis twitching.
 
-Barnaby says forgiveness is like hot cocoa: best served often, and with extra marshmallows.
+"Can we borrow Red?" begged Teddy. "Just one run?"
 
-## The Story
-
-Barnaby Beaksworth owned many wonderful things: a snack backpack with twelve hidden pockets, a soup ladle engraved with tiny fish, and a laugh that could warm a snowstorm.
-
-But his favorite thing in the whole valley was an old red sled.
-
-It squeaked on left turns.
-It rattled on right turns.
-And on straight runs, it made a happy little *ding ding* because of a silver bell tied to the handle.
-
-Barnaby's grandmother had carved it by paw when he was small. He polished it every Saturday and spoke to it like it was a dear friend.
-
-"You and me, Red," he'd say. "Classic pair."
-
-Now, Teddy and Tilda Powderpuff had been told — repeatedly, clearly, and with hand-drawn diagrams — not to borrow Red without asking.
-
-So naturally, they borrowed Red without asking.
-
-"Just one run," Teddy said.
-
-"Two max," Tilda said.
-
-By run three, they hit a glitter drift in Glitter Gully, spun sideways, and *crack* — the sled split clean down the middle.
-
-The twins stared.
-
-"We didn't mean to—" Teddy whispered.
-
-"—and this is very, very bad," Tilda finished.
-
-When Barnaby saw the broken sled, he stopped walking. His beak opened. Closed. Opened again.
-
-"My grandmother gave me that," he said quietly.
-
-Piper, who had arrived just in time to witness the entire disaster, moved closer. "Barnaby?"
-
-Barnaby's eyes filled. "I am currently experiencing ten thousand feelings."
-
-He wanted to shout. He wanted to stomp. He wanted to say, *No one touches anything ever again.*
-
-Instead, he sat in the snow.
-
-He took one breath in.
-
-One breath out.
-
-Then another.
-
-Then another.
-
-The twins shuffled near him, shaking.
-
-"Are we... kicked out forever?" Teddy asked.
-
-Barnaby looked at their tiny faces, wet with worried tears.
-
-"No," he said. "I'm hurt. And upset. But no forever-kicking." 
-
-That evening, they carried Red to the Cocoa Warming Hut workshop.
-
-Barnaby laid out pine glue, cedar splints, twine, and clamps. Piper held the lamp. Teddy held nails. Tilda held hope.
-
-They worked slowly.
-
-The first repair looked excellent.
-
-The next morning, it broke on the first bump.
-
-They repaired again.
-
-On day two, the twine slipped.
-
-On day three, Teddy sneezed glue onto Barnaby's scarf.
-
-On day four, Tilda sat directly on fresh paint and left one very artistic bear-bottom print.
-
-Barnaby groaned. The twins froze.
-
-Then Barnaby sighed, closed his eyes, and laughed.
-
-"Okay," he said. "Again. We rebuild again."
-
-By day five, the joints held.
-By day six, the bell was back on.
-By day seven, Red squeaked left, rattled right, and dinged on straightaways.
-
-Stronger than before.
-
-At sunset, Barnaby stood at the top of Glitter Gully with Teddy and Tilda beside him.
-
-"I need you both to hear me," he said gently. "Forgiveness is not pretending nothing broke. It is choosing love while we fix what broke — sometimes many times."
-
-"Like... seventy times seven?" Tilda asked.
-
-Barnaby smiled. "Exactly like that."
-
-Then he handed Teddy the steering rope.
-
-"What? Really?" Teddy gasped.
-
-"Really."
-
-He handed Tilda the bell cord.
-
-"Ring proud," he said.
-
-They launched.
-
-Halfway down, they hit a bump and all three flew into the same snowbank.
-
-The bell rang wildly.
-
-Barnaby popped up first, snow on his head, laughing so hard he couldn't breathe.
-
-Teddy and Tilda joined in, laughing until stars came out and the whole valley sounded like joy.
+"Not today. Red is getting waxed," said Barnaby, and waddled off to fetch the wax.
 
 ---
 
-## Cozy Landing
+The twins looked at Red. Red looked at the twins. Ding, said the bell.
 
-Forgiveness is not pretending the crash never happened. It’s choosing to ride together anyway.
+"Just one run," whispered Teddy.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Two, maximum," whispered Tilda.
 
-- **Inspiration:** Forgive 70x7
-- **Theme Check:** Forgiveness is a repeated practice.
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (penguin wipeout save, seal applause, narwhal cameo, etc.).
+On run three they hit a glitter drift and did a giant **bail** — a fall on the snow.
 
-## Snowy Giggle Check-In
+Red skidded on alone, bonked a frozen waterfall, and split, CRACK, right down the middle.
 
-- What was the silliest moment in **13: Barnaby and the Seventy-Times Sled**?
-- Which character would you want beside you on a snowy adventure tonight?
-- If you could add one funny winter creature to this story (narwhal, seal, puffin, arctic fox, etc.), who would it be and what chaos would they cause?
+"We didn't mean to—" squeaked Teddy.
 
-## Fun Theme Checklist (Revision Pass 1)
+"—and this is very, very bad," finished Tilda.
 
-- ✅ Theme core: **Forgiveness again and again**
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
+
+Barnaby came back with the wax. His beak opened. Closed. Opened again.
+
+"I am currently experiencing ten thousand feelings," said Barnaby.
+
+Piper Paddlefoot slid up on her glittery board and leaned in close. "Barnaby? Breathe."
+
+He sat down in the snow. One breath in. One breath out. His chinstrap wobbled.
+
+"Are we kicked out forever?" asked Teddy, tears freezing into tiny beads on his cheeks.
+
+"I'm hurt," said Barnaby. "But no forever-kicking. Come on. We fix Red together."
+
+---
+
+In the workshop behind the Cocoa Warming Hut, they glued and tied and clamped all afternoon.
+
+Teddy sneezed. Glue splattered across Barnaby's face. He looked like a very surprised doughnut.
+
+Tilda sat right down on the fresh red paint, then stood up with one very red bottom.
+
+She had left a perfect bear-bottom print on the bench. Everyone stared at it.
+
+Then Barnaby laughed so hard he tipped off his stool. "Again," he wheezed. "We go again."
+
+---
+
+Next morning, glued and freshly dinging, Red sat at the top of the gully for a test run.
+
+VROOOM. Around a frozen waterfall roared a red go-kart with snow chains, and Mario at the wheel.
+
+BUMP. The kart knocked Red sideways. "Wahoo! Oh, so sorry!" called Mario.
+
+He swung around. BUMP again. Red's bell went ding-ding-ding. "Mamma mia! Sorry, sorry!" cried Mario.
+
+The third BUMP popped Red's shiny new runner clean off. Mario clutched his moustache. "SO sorry!"
+
+"I forgive you," said Barnaby, only a little wobbly.
+
+Mario honked twice and waved from the top of the gully, moustache fluttering, snow chains jingling.
+
+---
+
+So back to the workshop they went. Glue. Twine. Clamps. Fewer sneezes.
+
+Tilda held the nails. Teddy held the bell. Piper held the lamp. Barnaby held his patience.
+
+"How many times do you forgive somebody?" asked Tilda. "Seven?"
+
+"Seventy times seven," said Barnaby. "Forgiving is choosing love while we fix what broke. Again and again."
+
+Tilda counted on her claws, got to eleven, and flopped over. "That's a LOT of glue."
+
+---
+
+At sunset, Red squeaked left, rattled right and dinged on the straight bits, stronger than ever.
+
+Barnaby handed Teddy the steering rope. "Really?" gasped Teddy.
+
+He handed Tilda the bell cord. "Ring proud," said Barnaby.
+
+Down they flew, all three. Halfway, a bump sent them into the same snowbank in one enormous bail.
+
+Barnaby popped up first, snow on his head, laughing until he hiccuped.
+
+"Again?" asked Teddy hopefully, still upside down.
+
+"Always," said Barnaby, and from the snowbank, the little silver bell went ding.
+
+---
 
 ## Goodnight Blessing
+May your heart stay soft when things get bumped and broken. May you forgive, and be forgiven, again and again, like a bell that keeps on ringing. Snuggle down, little one. Goodnight.
 
-*If something hurt your heart today,*  
-*may love keep it soft.*  
-*If something broke,*  
-*may you have patient hands to mend.*  
-*May you forgive bravely,*  
-*and be forgiven gently.*  
-*Goodnight, tender heart.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of Glitter Gully on a bright morning, frozen waterfalls throwing rainbow prisms: a short plump cartoon racer in a red cap and blue overalls in a red go-kart with snow chains bumping an old red wooden sled with a silver bell, a round chinstrap penguin with a fish-shaped snack pouch gasping with both flippers up, two small polar bear cubs on yellow mini skis (one in a yellow pom-pom hat, one in yellow ear-muffs) covering their eyes, snow spraying. Red, sky-blue and sparkly white palette, funny and kind.
+2. Character portrait — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak and a fish-shaped snack pouch on a strap, sitting in the snow with a splat of glue on his face, hugging an old red sled with a silver bell, laughing. Soft storybook lighting, warm cozy palette.
+3. Closing scene — a snowy gully glowing pink and gold at sunset: a round chinstrap penguin and two polar bear cubs tumbled in one big snowbank, laughing, an old patched red sled with a silver bell poking out beside them, a tall emperor penguin on a glittery blue snowboard watching and smiling from the top of the slope. Gentle, warm, sleepy bedtime glow.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Barnaby, Teddy, and Tilda in a warm wooden snow workshop repairing a cracked red sled under golden lantern light, pine tools and twine on table, cozy children's watercolor style.
-
-**Scene 1 — The Crash:**  
-> Two polar bear cubs on a red sled flipping in sparkling Glitter Gully, snow flying, expression of "uh-oh," bright and playful family-friendly art.
-
-**Scene 2 — Repair Montage:**  
-> Multi-moment style image of mending attempts: glue spill, twine knot, painted paw print, laughter returning.
-
-**Scene 3 — The Final Ride:**  
-> Sunset run with Barnaby and cubs on restored sled, little silver bell ringing, glowing snow and joyful faces.
-
----
-
-## Video Prompts
-
-**Crash to Repair Arc:**  
-> Quick comedic crash sequence, then emotional workshop repair montage with gentle music, ending in successful test ride.
-
-**Forgiveness Moment:**  
-> Intimate close-up scene where Barnaby kneels to talk with cubs about forgiveness, warm lantern tones, soft orchestral underscore.
-
-**Joyful Finish:**  
-> Final sunset sled run through Glitter Gully, laughter, bell ringing, slow fade to starlit sky.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-Use these add-ons with every image/video prompt in this story to keep visuals consistent and lively.
-
-- **Character Lock:** Keep **Barnaby + Finnegan** visually consistent across shots (same outfit colors, board/ski design, and size relationships).
-- **Style Lock:** cozy storybook fantasy, soft volumetric snowfall, aurora glow, warm rim-light, expressive faces, playful motion arcs.
-- **Camera Mix:** include at least one **wide establishing shot**, one **medium character performance shot**, and one **low-angle action shot**.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, joyful group reactions.
-- **Kid-Safe Tone:** wonder + comedy, never frightening; challenges feel adventurous, not scary.
-- **Negative Prompt (optional):** no horror, no photoreal harshness, no gloomy desaturated palette, no weapons, no realistic peril.
-
+## Animation Notes
+- **Cast:**
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `TEDDY` — Teddy Powderpuff: a small round polar bear cub with a yellow pom-pom hat, on matching mini yellow skis; voice: squeaky, quick, mischievous.
+  - `TILDA` — Tilda Powderpuff: a small round polar bear cub with yellow ear-muffs, on matching mini yellow skis, always beside her twin Teddy; voice: squeaky, quick, proud.
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `RED` — Red: an old wooden red sled with curled runners and a little silver bell tied to the front; no lines (it squeaks and dings).
+  - `MARIO` — Mario: a short plump man in a red cap, red shirt, blue overalls and a big moustache in a red go-kart with snow chains; voice: "Wahoo!", warm, bouncy.
+- **Scenes:**
+  1. Glitter Gully on a bright morning: frozen waterfalls, rainbow prisms, an old red sled with a silver bell on the snow, a polishing cloth.
+  2. The gully slope on the same bright morning: a sparkly glitter drift, a frozen waterfall at the bottom, the red sled split in two.
+  3. The bottom of the gully on the same morning: the broken sled, soft snow, Barnaby sitting down with the twins and Piper close by.
+  4. The workshop behind the Cocoa Warming Hut in the afternoon: a wooden bench, glue pots, twine, clamps, a tin of red paint, a bear-bottom print on the bench.
+  5. The top of Glitter Gully the next bright morning: the mended red sled, frozen waterfalls, a red go-kart with snow chains zooming around them.
+  6. The workshop again in daylight: the sled on the bench, glue, twine, clamps, a lamp, a loose runner.
+  7. Glitter Gully at sunset: the slope glowing pink and gold, a big snowbank halfway down, the sled poking out of it.
+- **Cameo shot:** beats 26–31, scene 5; speaks: yes
+- **Budget:** 606 narrated words · 43 beats · 7 scenes · est. 4:32

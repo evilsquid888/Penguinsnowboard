@@ -1,146 +1,133 @@
 # Story 95: Wedding Feast on White Mountain
-### *Inspired by Wedding Banquet — Matthew 22*
-**Characters:** Wendy Weasel, Barnaby Beaksworth  
-**Setting:** Frostpeak Valley, White Mountain Hall  
+
+**Main Character:** Barnaby Beaksworth
+**Guest Characters:** Wendy Weasel, a quick little planner; Wida Wren, a tiny shy wren; Matty Mink, the checkpoint keeper; two snow hares getting married
+**Bible Inspiration:** The Wedding Banquet (Matthew 22)
+**Setting:** White Mountain Hall, a glittering hall of ice at the top of White Mountain, on a bright winter day
 **Theme:** Everyone invited
+**Snow Spotlight:** **ice palace** — a castle built of ice blocks
+**Cameo:** Grogu (The Mandalorian) — floats over in his pod and eats the wedding cookies one by one
 
 ---
 
-## Opening Wink
+On top of White Mountain sparkled a tall **ice palace** — a castle built of ice blocks.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+Inside, Barnaby Beaksworth zoomed around a table set for sixty, tasting everything twice.
 
-## The Story
+He belly-slid the whole length of the polished floor, wheee, and caught a falling cookie in his beak.
 
-**Barnaby Beaksworth** had been planning the White Mountain Hall banquet for three weeks, and things were not going according to plan.
+Behind him stood the wedding cookie tower, taller than a polar bear, frosted like fresh snow.
 
-The banquet was the valley's midwinter celebration — a lavish feast at the Hall, the most beautiful venue in Frostpeak, with a long table that could seat sixty and an open invitation to the whole community. Every year the guest list was drawn up, invitations sent, preparations made.
-
-This year, half the invited guests had sent regrets.
-
-Not with bad reason — the year had been a busy one and several families had other commitments, and some creatures had travel conflicts, and one notable family had sent a very apologetic note explaining that their sled had broken down. But by three days before the event, Barnaby was looking at a full feast prepared for sixty and a confirmed guest list of thirty.
-
-**Wendy Weasel** had been helping him organize. She was a small, quick weasel with excellent logistics instincts and the ability to pivot faster than almost anyone in the valley.
-
-"We have sixty places set," said Barnaby. He said it as a fact, not a complaint, because Barnaby did not complain.
-
-"We have thirty confirmed," said Wendy.
-
-"Yes."
-
-"And thirty empty seats."
-
-"Yes."
-
-"And soup for sixty."
-
-"And soup for sixty," said Barnaby. "Also the bread. And the roasted vegetables. And the three desserts."
-
-Wendy looked at him. "What do you want to do?"
-
-Barnaby thought for about five seconds, which was longer than he usually needed.
-
-"Fill the seats," he said.
+"Today two snow hares get married," announced Barnaby, "and this feast will be LEGENDARY!"
 
 ---
 
-They went out with invitations.
+Wendy Weasel scurried in, quick as a whisker, clutching a pawful of acorn-cap replies.
 
-Not written invitations — there wasn't time. They went in person, through the valley, and they invited everyone they could find. Creatures who hadn't been included in the original guest list because they were newer to the valley or hadn't been thought of or had been considered perhaps unlikely to come. The Valley East community. Wida Wren, who never expected to be invited to the big events. The young narwhal's family, who had just arrived and didn't yet know many creatures. The Nestling Flock, all seventeen of them. Matty Mink from the checkpoint booth, who almost said no until Wendy said *Barnaby specifically wants you there*.
+"Bad news," said Wendy. "Half the guests can't come."
 
-By the time the Hall opened that evening, fifty-eight seats were filled.
+"One is waxing his skis," said Wendy. "One is washing his tusks. One has a squeaky sled."
 
-The table was extraordinary. Barnaby's soup was the best version he'd ever made, which happened when he was cooking for creatures he genuinely wanted to feed. The bread was warm. The desserts were distributed generously. The Kingfisher Choir sang, and the Valley East musicians joined them, and the result was considerably better than last year.
+Barnaby looked down the long table. Thirty empty seats glittered back at him.
 
-Wendy Weasel sat at the far end of the table between Wida Wren and Matty Mink, and at some point she looked down the length of the table at sixty creatures eating together — old residents, new arrivals, the formal guest list and the additions, all of them present and fed and warm — and felt the specific satisfaction of a plan that went wrong in a way that ended up being better.
+His chinstrap wobbled. He thought for five whole seconds, which was very long for Barnaby.
 
-"Was this the plan?" Matty Mink asked her, somewhere between the soup and the bread.
-
-"The plan was different," said Wendy. "This is better."
-
-"Better how?"
-
-Wendy thought about the empty seats, and the going out, and the filling of them with everyone they could find.
-
-"More real," she said. "The first guest list was the expected people. This is the whole valley."
-
-Matty looked at the table. He looked at Wida beside him, who was laughing at something Pip Starling had said. He looked at Barnaby, moving through the room with quiet joy, making sure every cup was full.
-
-"Someone wanted all of us here," he said.
-
-"Yes," said Wendy. "He always did."
-
-The feast was abundant, and everyone was there, and the warm glow of the Hall lasted until very late. Everyone invited. Everyone fed.
+"Then we fill the seats," said Barnaby. "Every single one."
 
 ---
 
+Down the mountain they slid, Barnaby on his pizza board, Wendy riding on his snack pouch.
+
+Over a bump they flew. Wendy bounced off into a snowdrift, popped back up, and kept planning.
+
+Under a bush sat Wida Wren, so small she was mostly fluff. "Me?" squeaked Wida. "Invited?"
+
+On a branch hopped the Nestling Flock, seventeen fuzzy chicks, all cheeping YES at once.
+
+At the checkpoint booth, Matty Mink crossed his arms. "Big feasts aren't for minks," said Matty.
+
+"Barnaby wants YOU there," said Wendy. "Specifically you." Matty's whiskers twitched into a smile.
+
 ---
 
-## Cozy Landing
+Back at the palace, a soft hum floated through the doorway.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+In drifted Grogu, a tiny green big-eared baby in a floating silver pod, eyes enormous.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Grogu squinted at the cookie tower. One cookie floated off the top, straight into his mouth. Nom.
 
-- **Inspiration:** Wedding Banquet — Matthew 22
-- **Theme Check:** Everyone invited
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Another cookie floated. Nom. Another. Nom-nom. Barnaby's eyes grew wide as soup bowls.
 
-## Snowy Giggle Check-In
+"Those are for the GUESTS!" wailed Barnaby. The little green baby cooed, crumbs all over his chin.
 
-- What made you giggle most in **Story 95: Wedding Feast on White Mountain**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+The little pod drifted up to the ice chandelier, and Grogu dozed there, round as a dumpling.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+The doors swung open. In came Wida, Matty, the whole Nestling Flock, moose and lemmings and seals.
+
+Fifty-eight guests. And the cookie tower was now about as tall as a teapot.
+
+Wendy counted the cookies and gulped. "Barnaby," whispered Wendy. "There aren't enough."
+
+Barnaby puffed out his chest. "There's always enough fish for one more!" declared Barnaby.
+
+Snap! He broke every cookie in half. Snap-snap! In quarters. Everyone got a piece.
+
+The chicks had brought snowberries. The moose had brought bread. The table grew fuller, not emptier.
+
+---
+
+The bride and groom hopped in, white as snow, flower crowns wobbling, and everyone cheered.
+
+The groom tried a grand bow and his long ears flopped right into the soup. Sploosh.
+
+Wida sat right up front, so close to the cake she got frosting on her beak.
+
+"Was this the plan?" asked Matty Mink, between the soup and the bread.
+
+"The plan was different," said Wendy, smiling down the long table. "This is better."
+
+Matty looked at all the happy faces. "Someone wanted every one of us here," said Matty.
+
+"Yes," said Wendy softly. "He always did."
+
+---
+
+As the sun dipped, the ice palace glowed pink and gold from every icy window.
+
+Seventeen fuzzy chicks dozed in one long row along the bench, cheeping tiny snores.
+
+Barnaby found one last crumb on the empty platter and ate it very slowly, eyes closed.
+
+"Legendary," sighed Barnaby, and slid gently down into his seat, full as a happy pumpkin.
+
+---
 
 ## Goodnight Blessing
+There is a seat at the table saved just for you, little one. You are wanted and welcome, crumbs and all. Snuggle in now, full and warm. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter day: inside a glittering ice palace hall, a tiny green big-eared baby alien in a brown robe floating in a round silver pod as frosted cookies float up off a tall cookie tower into his mouth, a round chinstrap penguin with a fish-shaped snack pouch gasping with wide eyes, a little brown weasel beside him, a long table set with sixty places, palette of icy blue, frosting white and warm gold.
+2. Character portrait — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak and a fish-shaped snack pouch on a strap, proudly snapping a frosted cookie in half to share, beaming, soft storybook lighting, ice palace sparkle behind him.
+3. Closing scene — an ice palace on a snowy mountaintop glowing pink and gold at sunset, inside a long feast table full of moose, lemmings, seals, fuzzy chicks, a tiny wren, a mink and two snow hares in flower crowns, a round penguin slumped happily in his seat with one crumb, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Wedding Feast on White Mountain at White Mountain Hall, featuring Wendy Weasel in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for banquet glide in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Wedding Banquet — Matthew 22; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to White Mountain Hall as characters gather for banquet glide; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Wedding Banquet — Matthew 22, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `WENDY` — Wendy Weasel: a small quick brown weasel with a cream belly, bright eyes and a little blue knitted vest; voice: brisk, clever, kind.
+  - `WIDA` — Wida Wren: a tiny round brown wren, mostly fluff, with a stubby upturned tail and a pink knitted bow; voice: tiny, shy, amazed.
+  - `MATTY` — Matty Mink: a sleek dark-brown mink with a white chin patch and long whiskers, in a little grey checkpoint cap; voice: dry, shy, warming.
+  - `HARES` — the bride and groom: two snow-white hares with long ears and tiny flower crowns; no lines.
+  - `FLOCK` — the Nestling Flock: seventeen fuzzy yellow chicks in a row; voice: cheepy, tiny, together.
+  - `GROGU` — Grogu: a tiny green big-eared baby alien with huge dark eyes in a brown cloth robe, sitting in a floating round silver pod; voice: coos and giggles.
+- **Scenes:**
+  1. Inside White Mountain Hall, an ice palace, on a bright morning: a long table set for sixty, a polished ice floor, a tall frosted cookie tower, an ice chandelier.
+  2. The ice palace hall: thirty empty seats glittering, a little pile of acorn-cap replies on the table.
+  3. The snowy slopes of White Mountain: a snowy bush, a branch of fuzzy chicks, a small wooden checkpoint booth.
+  4. The ice palace hall: the frosted cookie tower, the ice chandelier, sunlight through ice walls.
+  5. The ice palace hall filling up: open doors, a crowd of animals at the long table, a tiny cookie tower, berries and bread.
+  6. The ice palace feast in full swing: the long table full, a wedding cake, soup bowls, two snow hares in flower crowns.
+  7. The ice palace at sunset: pink and gold light through icy windows, an empty platter, full happy guests.
+- **Cameo shot:** beats 19–23, scene 4; speaks: no
+- **Budget:** 611 narrated words · 40 beats · 7 scenes · est. 4:32

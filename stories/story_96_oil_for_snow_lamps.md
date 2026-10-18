@@ -1,140 +1,138 @@
 # Story 96: Oil for the Snow Lamps
-### *Inspired by Ten Virgins — Matthew 25*
-**Characters:** Ollie Owl, Willa Wobble  
-**Setting:** Frostpeak Valley, Lamp Ridge  
+
+**Main Character:** Ollie Owl
+**Guest Characters:** Willa Wobble; Telo, a young fox racing for the first time
+**Bible Inspiration:** The Ten Bridesmaids (Matthew 25)
+**Setting:** Lamp Ridge, a steep slalom of ten lantern gates, from a bright afternoon into the night race
 **Theme:** Ready hearts
+**Snow Spotlight:** **lantern** — a light inside a little glass house
+**Cameo:** the Genie (Aladdin) — bursts out of a dusty old lamp when it is rubbed and turns every light on the ridge into a disco light
 
 ---
 
-## Opening Wink
+On Lamp Ridge, a small barn owl sat on a stump, polishing until it gleamed.
 
-Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
+It was his **lantern** — a light inside a little glass house — and Ollie Owl adored it.
 
-## The Story
+He polished so hard he saw his own huge eyes in the glass, and startled himself. "Hoo!"
 
-The Lamp Ridge Night Slalom was the valley's most dramatic event: ten gates descending the ridge, each marked by a hanging lantern, and a strict rule that each racer must carry their own oil lamp and keep it burning throughout the run. An unlit lamp at any gate meant disqualification. It was beautiful and it required preparation.
+Soon came the Lantern Slalom: ten gates down the ridge, each racer carrying a burning lantern.
 
-**Ollie Owl** had done it successfully for four consecutive winters.
+A dark lantern at any gate, and your race was over. Ollie had finished four winters clean.
 
-He was a small barn owl with enormous eyes well-suited to night skiing and an extremely organized approach to preparation. He filled his lamp before every session. He checked the wick. He kept a spare wick in his jacket pocket. He had, over four winters, never disqualified.
-
-His friend group that year included five other racers who were doing the Night Slalom for the first time. **Willa Wobble** was helping coach the preparation.
-
-Three of the five were extremely ready. Two were not.
-
-The two who were not ready were not careless creatures — they were just optimistic in the way that first-timers sometimes are. They had their lamps. They planned to fill them before the race. They had not quite gotten around to checking the wicks or acquiring the spare wicks or thinking through what would happen if the wind caught the flame at gate four, which happened to everyone at gate four because of how the ridge funneled the air.
-
-"Can I borrow some oil if I run low?" one of them, a young fox named Telo, asked Ollie on the day of the race.
-
-Ollie thought carefully about this.
-
-"No," he said.
-
-Telo looked surprised.
-
-"Not because I don't want to help you," said Ollie. "But because I measured my oil for my lamp. Not yours and mine. I don't have extra. And if I gave you some in the middle of the race, I'd run out before the end."
-
-He paused.
-
-"Fill your lamp now. Check the wick now. Get a spare wick now. There's still an hour."
-
-Telo went to fill his lamp.
+"Five winters," hooted Ollie, filling his oil to the brim. "Wick trimmed. Spare wick packed."
 
 ---
 
-**Willa** had watched the exchange. When the preparations were done and the six racers were at the starting line, she asked Ollie about it.
+Willa Wobble was coaching the first-timers, her scarf flapping like a little lavender flag.
 
-"Was that hard?" she said. "Not sharing?"
+A young fox named Telo was juggling snowballs. One bonked his nose.
 
-"Honestly, yes," said Ollie. "I don't like saying no to a friend." He looked at his lamp — full, wick trimmed, burning steadily. "But I couldn't give him what I'd prepared without underpreparing myself. And telling him to go fill his own was more useful than giving him my spare so he didn't have to."
+His lantern was empty. His wick was frayed like an old paintbrush.
 
-"Ready hearts," said Willa.
-
-"Is that what it's called?"
-
-"The kind of heart that has oil in the lamp," she said. "You can't borrow someone else's ready heart. It doesn't work that way. You have to fill your own."
-
-The Night Slalom began at sundown. Ollie went down clean — lamp burning at every gate, the ridge's wind gusted at gate four and his flame dipped but held, because he'd trimmed the wick correctly and there was enough oil.
-
-Telo went down clean too. He had filled his lamp, checked the wick, gotten a spare. His preparation had been late, but it had been his own, and his flame held.
-
-At the bottom, they collected their lamps and stood in the cold and looked back up at the ten lanterns still hanging on the ridge in the dark, marking where they'd been.
-
-"I should have prepped earlier," said Telo.
-
-"Yes," said Ollie. "But you prepped. That's the part that mattered."
-
-A ready heart isn't one that never needed reminding. It's one that, when reminded, actually goes and fills the lamp.
+"I'll fill it later," said Telo, grinning. "Later is my favorite time."
 
 ---
 
+Telo trotted over to Ollie, tail swishing. "Can I borrow some oil if I run low?" asked Telo.
+
+Ollie thought about it very carefully. His feathers ruffled. "No," said Ollie gently.
+
+Telo's ears flopped flat with surprise.
+
+"I measured my oil for one lantern," said Ollie. "If I share, we both go dark."
+
+"Fill yours now," said Ollie. "Trim your wick now. There's still an hour."
+
 ---
 
-## Cozy Landing
+Telo dashed into the old lamp shed, a jumble of dusty lamps and creaky shelves.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+He grabbed a little gold lamp and rubbed off the dust with his fluffy tail. Swish, swish.
 
-## Allegory Fun Alignment (Revision Pass 2)
+FWOOOSH! Out burst the Genie, huge and blue, his smoke-tail swirling from the little gold lamp.
 
-- **Inspiration:** Ten Virgins — Matthew 25
-- **Theme Check:** Ready hearts
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"Ten thousand years in a lamp, and NOBODY'S dancing?" boomed the Genie. "Let's fix that!"
 
-## Snowy Giggle Check-In
+The Genie clapped his gold cuffs together. Every light on the ridge turned into a spinning disco ball.
 
-- What made you giggle most in **Story 96: Oil for the Snow Lamps**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Pink! Green! Purple! The whole slope pulsed like a party. Telo's tail wagged to the beat.
 
-## Fun Theme Checklist (Revision Pass 1)
+"Gotta go, foxy, big show!" sang the Genie, swirling back into the lamp with a pop.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
+
+The disco sparkle faded. The ridge went back to plain warm lantern light.
+
+Telo looked down at his own lantern. Still empty. A disco party does nothing for a dry wick.
+
+So Telo filled his oil. He trimmed his wick. He tucked a spare behind his ear.
+
+"Done," panted Telo, fur sticking out in every direction. Willa gave him a proud little nod.
+
+---
+
+The sun slid away, and night came down on Lamp Ridge, deep blue and crowded with stars.
+
+Ollie pushed off. His lantern bobbed through gate one, two, three, glowing like a firefly.
+
+At gate four, the wind always came whooshing through the gap. WHOOSH! His flame dipped low.
+
+It flickered. It wobbled. Then it stood back up, because the wick was trimmed and full.
+
+---
+
+Telo went next, ears flat, lantern held high. Gate one. Gate two. Gate three.
+
+At gate four, the wind came whooshing. And Telo's own swishy tail fanned the flame too.
+
+The flame dipped very low. Telo squeezed his eyes shut. Then the little light stood back up.
+
+Through gates five to ten he zoomed, and slid to a stop in a spray of snow. Whump.
+
+---
+
+At the bottom, they looked back up. Ten gates glowed down the ridge like a string of pearls.
+
+"I should have filled it earlier," said Telo, a little sheepish.
+
+"Yes," said Ollie. "But you filled it. That was the part that mattered."
+
+"You can't borrow a ready heart," said Willa. "Everybody has to fill their own."
+
+---
+
+The racers sat in the snow, their little lanterns glowing in a warm, sleepy circle.
+
+Telo yawned so wide his spare wick fell out from behind his ear.
+
+Ollie tucked his head into his feathers, round as a pinecone, and hooted one soft goodnight.
+
+---
 
 ## Goodnight Blessing
+May your heart be filled and ready, little one, with a steady flame for whatever tomorrow brings. Let your light glow soft and warm as you drift off to sleep. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter afternoon: a dusty old lamp shed on a snowy ridge, a huge blue genie with a black goatee, a gold earring and gold wrist cuffs bursting from a little gold lamp in a swirl of blue smoke, every lantern on the slope behind him turned into spinning disco balls of pink, green and purple, a young red fox with his ears blown back, a tiny blue penguin's lavender scarf dancing by itself, palette of snow white, electric pink and sparkly gold.
+2. Character portrait — Ollie Owl: a small barn owl with a heart-shaped white face, enormous dark eyes and soft golden-brown wings, holding up a polished brass lantern with a glowing flame, a spare wick tucked under his wing, proud and calm, soft storybook lighting.
+3. Closing scene — the bottom of a steep snowy slope at night, ten lantern gates glowing down the ridge like a string of pearls under a deep blue sky full of stars, a small barn owl dozing round as a pinecone, a young fox yawning, a tiny blue penguin in a lavender scarf, little lanterns in a warm circle, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Oil for the Snow Lamps at Lamp Ridge, featuring Ollie Owl in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for lantern slalom in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Ten Virgins — Matthew 25; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Lamp Ridge as characters gather for lantern slalom; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Ten Virgins — Matthew 25, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `OLLIE` — Ollie Owl: a small barn owl with a heart-shaped white face, enormous dark eyes and soft golden-brown wings, carrying a polished brass lantern; voice: calm, careful, hooty.
+  - `TELO` — Telo: a young red fox with a white-tipped fluffy tail, big pointy ears and a little green scarf, carrying a brass lantern; voice: breezy, quick, cheeky.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `GENIE` — the Genie (Aladdin): a huge blue genie with a black goatee, a gold earring and gold wrist cuffs, his lower body a swirling blue smoke-tail rising from a small gold lamp; voice: fast, loud, showbiz.
+- **Scenes:**
+  1. The top of Lamp Ridge on a bright afternoon: a snowy stump, a polished brass lantern, a steep slope of ten unlit lantern gates.
+  2. The start area of Lamp Ridge on a bright afternoon: first-timer racers' lanterns lined up, a pile of snowballs.
+  3. The start area of Lamp Ridge: brass lanterns on a bench, the slope of gates behind.
+  4. The old lamp shed on Lamp Ridge on a bright afternoon: dusty lamps on creaky shelves, a little gold lamp, the slope's lights through the door turning into disco balls.
+  5. Outside the lamp shed: warm plain lantern light again, an oil can, a trimmed wick.
+  6. Lamp Ridge at night: deep blue sky and stars, ten glowing lantern gates down the slope, a windy gap at gate four.
+  7. Lamp Ridge at night: the lantern gates, snow spray, the windy gap at gate four.
+  8. The bottom of Lamp Ridge at night: ten glowing gates up the slope behind like a string of pearls.
+  9. The bottom of Lamp Ridge at night: little lanterns glowing in a circle in the snow, stars above.
+- **Cameo shot:** beats 18–22, scene 4; speaks: yes
+- **Budget:** 648 narrated words · 41 beats · 9 scenes · est. 4:47

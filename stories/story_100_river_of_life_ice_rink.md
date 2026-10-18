@@ -1,210 +1,150 @@
 # Story 100: River of Life Ice Rink
-### *Inspired by River of Life — Revelation 22*
-**Characters:** Riv Robin, Cleo Coldwater  
-**Setting:** Frostpeak Valley, Crystal River Rink  
+
+**Main Character:** Riv Robin, a small robin who has watched from the bank for three winters
+**Guest Characters:** Cleo Coldwater; Willa Wobble; Barnaby Beaksworth; Herschel the Walrus; Piper Paddlefoot; Finnegan Flipsworth; Bjorn Bigpaws; Nora Snowmane; Teddy and Tilda Powderpuff; the whole Frostpeak crew
+**Bible Inspiration:** The River of Life (Revelation 22)
+**Setting:** Crystal River Rink, a long clear frozen river flowing down from the glacier through snowy pines, from a bright morning into the night of the season's Last Skate
 **Theme:** Healing joy
+**Snow Spotlight:** **glacier** — a giant river of ice that moves very slowly
+**Cameo:** Olaf (Frozen) — skates in shouting about warm hugs, falls into three pieces, and keeps smiling the whole time
 
 ---
 
-## Opening Wink
+Crystal River Rink was so clear you could see right through it, down to the dark water below.
 
-Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
+A fish peered up at Cleo Coldwater, bonked its nose on the ice, and swam off, offended.
 
-## The Story
+Cleo laughed and dabbed her brush. A blob of blue paint landed on her own beak.
 
-**Cleo Coldwater** had been painting the Crystal River for three winters, and she still hadn't gotten it right.
-
-Not wrong, exactly — the paintings were good, creatures asked about them, Barnaby had one hung in the warming hut. But there was something about the Crystal River Rink that kept exceeding what she put on paper. The ice there formed differently than on the built rinks — slower, in the cold quiet of the natural river, and clearer. You could see four feet down through it on a still morning, the river suspended beneath, dark water and white silt and the occasional astonished fish peering up at the sky.
-
-On a Tuesday morning in late winter, she was setting up her paints at the river's edge when she heard footsteps in the snow behind her.
-
-She looked up.
-
-**Riv Robin** was standing at the bank, looking at the ice.
+High above, the river began at a **glacier** — a giant river of ice that moves very slowly.
 
 ---
 
-Riv Robin was a small, round-chested robin who had skated the Crystal River Rink every winter for as long as anyone could remember — until three winters ago, when a bad fall on the competition rink had cracked a wing bone. The bone had healed. But the wing had healed slightly differently, and balance was not what it had been, and the competition rink was loud and fast and required a kind of confidence Riv hadn't quite found her way back to.
+On the snowy bank stood a small round robin, one wing tilted a little low.
 
-She had watched from the sidelines for three winters. She watched others skate with something that was not quite envy — more like grief, the way you feel about something you loved and are not sure you can return to.
+Riv Robin had skated here every winter, until a tumble three winters ago hurt her wing.
 
-She had not come to the Crystal River Rink in all that time.
+Now she watched from the bank. Today was the Last Skate of the season, and she wanted in.
 
-Cleo said nothing. She watched Riv look at the ice.
+"The ice is safe," said Cleo. "Thick as a polar bear's paw."
 
-The ice was doing what it did on still mornings — holding everything still, reflecting the pale early light, showing the dark river beneath. A single track crossed it from the night before, some small creature who had gone over in the dark.
+"My balance is different now," said Riv, very quietly.
 
-"Is it safe?" Riv asked.
-
-"Bjorn checked it yesterday," said Cleo. "It's good. Twelve centimeters, no soft spots."
-
-Riv was quiet.
-
-"I haven't skated in three winters," she said.
-
-"I know," said Cleo.
-
-"My balance is different now."
-
-"Probably," said Cleo. "The ice doesn't know that."
+"Probably," said Cleo, smiling. "The ice doesn't know that."
 
 ---
 
-Riv sat on the bank and laced her skates. Her hands remembered the motion even when the rest of her felt uncertain. She had laced these skates hundreds of times.
+Down the bank came Herschel the Walrus, pulling a cocoa pot as big as a barrel.
 
-She stood at the edge of the ice and looked at it for a long moment.
+Barnaby belly-slid behind him, clutching two thermoses. "One for cocoa, one for MORE cocoa!"
 
-Then she stepped on.
+Piper carved in with a whoosh of glittery snow. "The whole crew's coming!" cried Piper. "Slide into it!"
 
-The first three seconds were very unsteady. Her left side — the side of the old injury — took a moment to find where it was. She put a wing out for balance. She did not fall.
-
-The fourth second was better.
-
-She took a push, cautious. Then another. The ice was smooth and slow in the early-morning cold, not like the competition rink's bright hard surface — softer, somehow, more patient. She went ten meters without urgency and found that her legs remembered what her mind had been worried about.
-
-Not the same as before. But not gone.
-
-She went further. The river stretched ahead of her, wide and quiet, bordered by snow-laden pines. The only sounds were her blades and the occasional creak of the ice contracting in the morning cold and, faintly, Cleo's brush moving somewhere behind her on the bank.
-
-She skated.
+Riv tucked herself behind a pine, tilted wing and all, and peeked out.
 
 ---
 
-An hour later, she came back to the bank and sat beside Cleo.
+Bjorn and Nora glided onto the ice together, waltzing slow, grand circles.
 
-Cleo was painting — not Riv, which Riv appreciated. She was painting the river itself: the dark water visible below the ice, the pine shadows, the single track from the night creature.
+Teddy and Tilda zipped between their legs on tiny yellow skis, giggling like popcorn.
 
-"It's different," said Riv. "Skating. It's different than it was."
+Bjorn's skis crossed into an X. He tumbled into a snowbank. Poof.
 
-"Yes," said Cleo.
-
-"But it's still there."
-
-"Yes," said Cleo. "The river's still there. The ice is still there. You're still a skater." She paused, considering the painting. "Just a different one than before."
-
-Riv looked at the river beneath the ice — the dark water, the suspended motion, the fish somewhere below in the cold. There was something about the Crystal River that had always felt like this: like something was moving underneath, even when the surface was still.
-
-"Why did you come here to paint?" Riv asked. "You've been here every Tuesday."
-
-"Because I can't get it right," said Cleo. "Every time I paint it, it's better than I got. So I come back."
-
-"What are you trying to get?"
-
-Cleo looked at the ice for a moment.
-
-"The thing under the surface," she said. "The way the river's still moving even when it's frozen. You can see it if you look." She tapped the paper. "But I haven't found the way to show it yet."
+"I did not fall," declared Bjorn from the snowbank. "I descended with style."
 
 ---
 
-They sat together in the quiet while Cleo painted and the morning warmed by degrees.
+"WARM HUGS!" Down the bank skated Olaf, a cheerful little snowman, twig arms wide open.
 
-Other creatures began to arrive — the Crystal River Rink was not a secret, but it was not crowded, the way the built rinks were crowded. Wida Wren came at mid-morning and skated her slow careful loops. An otter family arrived and slid rather than skated, which was their preferred method and looked extremely satisfying. Barnaby appeared at noon with a thermos, which he always did on Tuesdays, because Barnaby had determined that Tuesday mornings at the Crystal River Rink were the kind of thing that benefited from a thermos appearing at noon.
+"Who wants a warm hug?" sang Olaf, wobbling straight toward Riv's pine.
 
-Riv skated again in the afternoon — longer this time, and with less worry in it. Her balance was different but it was *hers*, and the river was patient and the ice was clear and she had been away for three winters and was back now.
+His skates hit a bump. Olaf burst into three snowballs: bottom, middle, and head.
 
-At some point she realized she was not grieving the old version of herself. She was just skating.
+The smiling head slid across the ice and stopped right at Riv's feet. "Hi!" said Olaf. "I'm fine!"
 
-Cleo, watching from the bank between brushstrokes, made a note in the margin of her sketchbook: *the river doesn't stop for the ice. it just waits.*
+His bottom half found his head and stacked it on upside down. "Perfect," giggled Olaf.
 
----
-
-At the end of the afternoon, when the light was going gold and the aurora was beginning its slow stir at the horizon, Riv sat beside Cleo and looked at the painting.
-
-Cleo had gotten closer today than she had before. The dark water under the ice was there, somehow — not painted as water exactly, but as a quality of depth, something moving beneath the still surface.
-
-"That's it," said Riv.
-
-"Almost," said Cleo.
-
-"What's missing?"
-
-Cleo considered. "I think you have to be here to see it," she said. "That's what I keep trying to put in. You have to be standing at the edge and then come on anyway."
-
-Riv looked at the river. She thought about three winters of watching from the sidelines, and the morning on the ice, and the way the balance was different but the skating was still there.
-
-"Healing joy," she said. Not to Cleo exactly — more to herself, or to the river.
-
-"Is that what it is?" said Cleo.
-
-"I think so. Not fixed. Not like before. Just — joy that's come through something." She paused. "The river kept going under the ice the whole time I wasn't skating."
-
-"It did," said Cleo. "It always does."
-
-The aurora was fully up now — the full spread of rose and green and that particular blue-white that only came at the height of the winter sky, when the light was doing everything it knew how to do. It reflected off the Crystal River ice in long wavering bands, and the dark water beneath the surface caught it too, dimly, as if the river remembered being open and was showing what it could reach of the light.
-
-Sixty creatures, and then eighty, came to the Crystal River Rink that evening — word had traveled that the ice was perfect and the aurora was extraordinary and Barnaby had a second thermos, and this was all anyone needed. They skated until the cold deepened and the stars appeared above the aurora and the river ice glowed with everything it was reflecting.
-
-Healing joy is the kind that doesn't erase what was hard. It holds what was hard inside it, the way the river holds its motion under the ice — still there, still moving, even when you couldn't see it. And one morning you come to the bank and lace your skates and step on anyway, and the river is glad you came, and the ice holds you, and the joy that was waiting is still waiting, patient as frozen water over a living river.
-
-It was always going to be here. It just needed you to come back.
+Olaf waved one twig arm from a snowbank and stayed there, beaming, happily lopsided.
 
 ---
 
-## Cozy Landing
+Riv blinked down at the ice. "That was the happiest falling-apart I've ever seen," said Riv.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Willa Wobble skated up, tiny and steady, scarf trailing. "The smallest step is still a step," said Willa.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Riv took a breath. Then she stepped onto the ice. Her tilted wing went out. Wobble.
 
-- **Inspiration:** River of Life — Revelation 22
-- **Theme Check:** Healing joy
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+One second, wobbly. Two seconds, wobblier. Three seconds, she leaned on Willa's scarf.
 
-## Snowy Giggle Check-In
+Four seconds, her feet remembered. Swish. Swish. She was skating.
 
-- What made you giggle most in **Story 100: River of Life Ice Rink**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+---
 
-## Fun Theme Checklist (Revision Pass 1)
+Down the long river Riv went, under snowy pines, past friends cheering from the banks.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Finnegan zoomed by backward. "WOOOHOOO! Wait, how do I stop?!" yelled Finnegan, into a drift.
+
+Under the clear ice, the dark water kept flowing, slow and patient, like the old glacier above.
+
+"It's different now," said Riv, gliding. "But it's still here. I'm still a skater."
+
+"Not fixed like before," said Riv. "Just joy that has come through something hard."
+
+---
+
+The sun went down, and the northern lights rippled green and rose across the night sky.
+
+They shone on the ice and down into the water, as if the river were glowing from inside.
+
+Cleo painted fast, and this time she painted everyone, with Riv right in the middle.
+
+"That's it," whispered Cleo, with paint on her beak. "That's the thing under the surface."
+
+---
+
+The whole crew gathered in one big circle on the ice, flippers and paws linked together.
+
+Herschel poured cocoa for everyone. "There's always enough for one more!" cried Barnaby.
+
+Riv nestled between two big warm polar bears, her tilted wing tucked in safe.
+
+One by one, the friends yawned, leaned close, and dozed, right there under the shimmering lights.
+
+The river flowed softly under the ice, and all of Frostpeak Valley slept, happy and home.
+
+---
 
 ## Goodnight Blessing
+Under the ice, the river is still flowing, and under your tired heart, joy is still waiting. Thank you for every snowy story, little one. Rest now, safe and loved. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter day: a long crystal-clear frozen river winding through snowy pines below a distant glacier, a cheerful little snowman with a carrot nose and twig arms bursting into three snowballs on the ice, his smiling head sliding up to a small round robin with a red chest who peeks from behind a pine, a macaroni penguin with golden-orange head plumes and paint on her beak laughing, polar bears waltzing in the background, palette of crystal blue, snow white and robin red.
+2. Character portrait — Riv Robin: a small round robin with a bright red chest, soft brown wings with one tilted a little low, bright brave eyes, on tiny silver skates, mid-glide on clear river ice with her wing out for balance, a glow of joy on her face, soft storybook lighting.
+3. Closing scene — a long frozen river at night under rippling green and rose northern lights, the whole Frostpeak crew of penguins, polar bears, a big walrus with a cocoa pot and two little bear cubs gathered in one circle on the ice, a small robin nestled between two polar bears, the ice glowing from the light below, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**
-> Riv Robin (small round robin) first steps onto Crystal River Rink ice, wings slightly spread for balance; below the ice the dark river is faintly visible; Cleo Coldwater watching from the snowy bank with paintbrush; early-morning pale gold light, cozy storybook warmth.
-
-**Scene 1 — The River Bank:**
-> Cleo Coldwater painting at the edge of Crystal River Rink on a quiet Tuesday morning; Riv Robin arriving and standing at the ice's edge, looking down at the transparent ice with dark river visible below; wonder and hesitation, soft winter light, intimate medium shot.
-
-**Scene 2 — First Steps Back:**
-> Riv Robin on the ice — cautious first push, left wing out for balance, uncertainty turning to steadiness; the transparent ice reflecting pale sky; pine trees banking the river; quiet joy beginning to arrive, medium close shot.
-
-**Scene 3 — Aurora Evening on Crystal River:**
-> Eighty creatures skating the Crystal River Rink under full aurora — rose and green light reflected in the clear ice, dark river movement faintly visible below; Wida Wren in slow loops, otter family sliding, Barnaby with thermos, Riv Robin skating freely; aurora-lit warmth and wonder, wide children's book illustration style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**
-> Slow aerial descent over Crystal River in early morning — ice surface catching pale light, dark river faintly visible below; push-in on Cleo Coldwater painting at the bank; then footsteps in the snow, and Riv Robin arrives at the edge; quiet orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**
-> Close-up on Riv Robin's skate blade at the edge of the ice; her face — three winters of watching, the healed wing, the uncertainty; then the step onto the ice; shaky first seconds, wing out, the slow finding of balance; close-up of her face when she realizes the skating is still there; gentle, emotional, snow particles drifting.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `RIV` — Riv Robin: a small round robin with a bright red chest, soft brown wings with one tilted a little low, and tiny silver skates; voice: soft, careful, brightening.
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `HERSCHEL` — Herschel the Walrus: a big round walrus elder with long ivory tusks, a frosty white mustache and a striped cocoa apron; voice: slow, wise, rumbly.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+  - `TEDDY` — Teddy Powderpuff: a small round polar bear cub with a yellow pom-pom hat, on matching mini yellow skis; voice: squeaky, quick, mischievous.
+  - `TILDA` — Tilda Powderpuff: a small round polar bear cub with yellow ear-muffs, on matching mini yellow skis, always beside her twin Teddy; voice: squeaky, quick, proud.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `OLAF` — Olaf (Frozen): a cheerful small snowman of three snowballs with a carrot nose, twig arms, three coal buttons and a single tuft of twig hair; voice: sunny, giddy, "I like warm hugs!".
+- **Scenes:**
+  1. Crystal River Rink on a bright morning: a long crystal-clear frozen river through snowy pines, dark water and fish visible below the ice, an easel on the bank, a distant glacier high above.
+  2. The snowy bank of the river: a tall pine, clear ice beyond, bright morning light.
+  3. The riverbank as the crew arrives: a sled with a huge cocoa pot, thermoses, glittery snow spray, a pine to hide behind.
+  4. The clear river ice: wide grand skating circles, a soft snowbank at the edge.
+  5. The riverbank and ice: a bump in the ice, three snowballs sliding, a snowbank, the robin's pine.
+  6. The edge of the clear ice: first wobbly skate tracks, a lavender scarf tail, bright sun.
+  7. The long frozen river winding through snowy pines: friends cheering on the banks, a soft drift, dark water flowing under clear ice, the glacier far above.
+  8. The river at night: green and rose northern lights over the pines, the ice glowing from below, an easel with a painting.
+  9. The middle of the river ice at night: one big circle of friends, a steaming cocoa pot, northern lights shimmering overhead.
+- **Cameo shot:** beats 19–24, scene 5; speaks: yes
+- **Budget:** 665 narrated words · 43 beats · 9 scenes · est. 4:55

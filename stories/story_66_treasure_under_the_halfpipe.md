@@ -1,146 +1,135 @@
 # Story 66: Treasure Under the Halfpipe
-### *Inspired by Treasure in the Field — Matthew 13:44*
-**Characters:** Trey Trout, Piper Paddlefoot  
-**Setting:** Frostpeak Valley, Halfpipe Hollow  
+
+**Main Character:** Trey Trout
+**Guest Characters:** Piper Paddlefoot; Bjorn Bigpaws
+**Bible Inspiration:** The Treasure Hidden in the Field (Matthew 13:44)
+**Setting:** Halfpipe Hollow, a deep snowy halfpipe in a bowl of pines, from a bright crisp morning to a lilac evening
 **Theme:** True treasure
+**Snow Spotlight:** **snow pit** — a hole dug to look at snow layers
+**Cameo:** Diglett (Pokémon) — pops up in the wrong hole every time the dig party tries, until the hollow is full of holes
 
 ---
 
-## Opening Wink
+Halfpipe Hollow lay deep and white in its bowl of pines, its walls curved like a giant smile.
 
-Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
+Down the middle slid a round glass fishbowl on a little sled. Inside swam Trey Trout.
 
-## The Story
+Piper Paddlefoot towed the sled, carving. The bowl sloshed. A splash smacked Piper's beak.
 
-They were digging out the old halfpipe at Halfpipe Hollow — the deep maintenance dig that happened every three years, clearing the packed layers of ice that built up in the walls — when **Trey Trout** found the box.
+"Sorry!" said Trey. "Riding in a bowl is very splashy work."
 
-Trey was a brook trout who had come to Frostpeak Valley from somewhere colder and smaller, with iridescent scales that caught the light and a talent for noticing things others missed. He'd volunteered for the dig crew because he liked the physical work and because he was curious about the halfpipe's structure, which was older than most creatures in the valley.
+"Dig day!" said Piper, stabbing her shovel into the snow. "There's TREASURE in these walls!"
 
-The box was buried in the right wall, about four feet down. Small, wooden, waterproofed with pine tar. He called Piper Paddlefoot over — she was digging nearby — and they pulled it out together.
-
-Inside: a rolled-up map, ink preserved in the cold, showing Halfpipe Hollow and the surrounding area in detail. And in the upper corner of the map, a notation that made Trey go very still.
-
-**Piper Paddlefoot** leaned over his shoulder. "What does it say?"
-
-"It says," said Trey carefully, "that there's a natural spring directly beneath the northwest slope of this hollow. Which, if it's still active, would mean—"
-
-"Warm water," said Piper. "In the ground. Under the snow."
-
-"Which would explain why the northwest section of the halfpipe always has better snow consistency even in hard cold. Why the wall there holds shape better."
-
-"Better pipe," said Piper. "For twenty meters in each direction from that wall."
-
-They looked at each other.
-
-"This map is from the original hollow survey," said Trey. "Before the current halfpipe was built. The survey found the spring. But the halfpipe was built centered on the hollow, not on the spring — probably because nobody from the survey was around anymore to explain why the northwest side was better."
-
-"So the best halfpipe surface in this valley has been right there for decades," said Piper, "and nobody knew why?"
-
-"Somebody knew," said Trey. "They put it in a box."
+"I want to know why the northwest wall is always perfect," said Trey, nose pressed to the glass.
 
 ---
 
-**Piper** wanted to announce it immediately. Put up a sign. Share the news with the committee.
+Bjorn Bigpaws glided in with three shovels, far too fast. His skis crossed into an X. Poof.
 
-Trey held the map and thought about it for a while.
+"First, a **snow pit** — a hole dug to look at snow layers," said Trey. "Layers tell stories."
 
-"If we announce it," he said, "the committee will use it for the competition pipe — the main event pipe. Which would be great. But they'll also extend the high-use area into the northwest section, and the spring area gets damaged from heavy compaction."
+They dug in the middle. White, blue, grey, white. Layer after layer, like a giant frosted cake.
 
-"So we protect the area?"
-
-"We could. But that means limiting use — restricting access to the best part of the hollow to preserve what makes it best." He looked at the map. "Or we find a way to build the permanent competition pipe *centered* on the spring like the survey originally recommended. Which means rebuilding, not just adjusting."
-
-"That costs money."
-
-"Yes."
-
-"And time."
-
-"Yes."
-
-Piper looked at the box, the map, the notation in the corner. She thought about all the seasons the northwest wall had been quietly better without anyone knowing why.
-
-"The true treasure," said Trey, "isn't the spring. It's knowing what you're actually standing on."
-
-"We rebuild," said Piper.
-
-"It's going to take three seasons to fundraise and plan."
-
-"Then it takes three seasons." She was already thinking about who to talk to — the committee, the maintenance crew, the valley fund. "This is worth doing right."
-
-They put the map back in its box — carefully, reverently, because things that have been waiting patiently in the cold deserve to be treated well — and they carried it out of the dig and started making a different kind of plan. Not the easy one. The true one.
-
-The kind of treasure that matters most is usually underneath everything else you thought was the point.
+At the bottom lay one frozen fish cracker. Bjorn sniffed it. Bjorn ate it. "Vintage," said Bjorn.
 
 ---
 
+Piper dug by the east wall. Up popped a small brown head with a big pink nose.
+
+"Dig dig!" said the Diglett, then sank and popped up in Bjorn's hole instead.
+
+Bjorn swung his shovel at it. Diglett popped up elsewhere. Bjorn scooped snow onto his own head.
+
+Piper dove at the Diglett's hole, beak first. It popped up right behind her tail feathers. "Dig dig!"
+
+Soon the hollow had forty holes, three puffing diggers, and one very happy Diglett.
+
+Diglett wiggled its little head from the last hole, then sank into the snow like a bath plug.
+
 ---
 
-## Cozy Landing
+Piper flopped down by the northwest wall. "Forty holes," sighed Piper. "Zero treasure."
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+"Look," said Trey, nose to the glass. "The snow here sparkles differently."
 
-## Allegory Fun Alignment (Revision Pass 2)
+Piper dug one last snow pit at the foot of the northwest wall. Clunk. Her shovel hit wood.
 
-- **Inspiration:** Treasure in the Field — Matthew 13:44
-- **Theme Check:** True treasure
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Out came a little wooden box, dark with pine tar. Piper's crest flared straight up.
 
-## Snowy Giggle Check-In
+Inside lay an old drawing-map: the halfpipe, a wiggly blue line, and one little swirl.
 
-- What made you giggle most in **Story 66: Treasure Under the Halfpipe**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"GOLD!" cried Piper, hugging the box. "A swirl means gold!"
 
-## Fun Theme Checklist (Revision Pass 1)
+"Or," said Trey slowly, "a swirl means steam."
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
+
+They dug deeper. Bjorn dug deepest, until only his bent ear poked out of the pit.
+
+The snow went soft. Then slushy. Then a puff of warm steam curled around Bjorn's ear.
+
+Bubble. Bubble. Up welled a warm spring, clear and blue, steaming in the cold air.
+
+"A bath!" cried Bjorn, sitting in it up to his tummy. "A lovely, lovely bath!"
+
+Trey's fins fluttered. "Warm water under the wall," said Trey. "That's why the snow is perfect."
+
+---
+
+Piper's crest drooped. "Just a puddle," sighed Piper. "Zero gold."
+
+"The true treasure isn't gold," said Trey. "It's knowing what you're standing on."
+
+Piper looked at the steaming spring. Then she looked at the old halfpipe, dug all morning.
+
+"Then we move the whole pipe," said Piper, grinning. "Right here. Around the treasure."
+
+"That's a LOT of digging," said Bjorn happily, blowing bubbles in the spring.
+
+---
+
+All afternoon they shoveled the old pipe flat and built a brand-new wall around the spring.
+
+Piper carved the first run. Her board sang across the new wall like a spoon through ice cream.
+
+Bjorn pushed Trey's sled down after her. Trey sloshed and cheered. "Wheeee!" said Trey.
+
+At the bottom, Piper tipped Trey's bowl gently into the spring. Splash. He swam a happy loop.
+
+---
+
+Evening came soft and lilac over the hollow, and steam rose from the spring like a little cloud.
+
+Bjorn soaked his paws. Piper leaned on the warm wall. Trey floated, eyes half-closed.
+
+Piper set the little wooden box beside the spring, the drawing-map tucked safely inside.
+
+"Best treasure ever," murmured Piper, and yawned so wide her crest wobbled.
+
+---
 
 ## Goodnight Blessing
+May you know the good ground you stand on. May the best treasures find you in the quiet places. Rest now, warm as a spring under the snow. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy halfpipe in a bowl of pines on a bright morning, the snow full of round holes: a small brown mole Pokémon with a big pink nose pops its head out of one hole right behind a tall emperor penguin with a golden neck patch who is diving beak-first into another, a huge polar bear with one bent ear scooping snow onto his own head, and a speckled brook trout watching wide-eyed from a round glass fishbowl on a little wooden sled. Palette of snow white, sky blue, pine green and rainbow shimmer, silly and bright.
+2. Character portrait — Trey Trout: a small speckled brook trout with shimmering rainbow scales and big curious eyes, swimming in a round glass fishbowl on a little wooden sled, nose pressed to the glass, fins fluttering. Soft storybook lighting, snowy pine background.
+3. Closing scene — Halfpipe Hollow on a lilac evening: steam rising from a clear blue warm spring at the foot of a new halfpipe wall, a polar bear soaking his paws, a tall penguin leaning sleepily on the wall, a trout floating peacefully in the spring, a little wooden box on the snow beside it. Gentle, cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Treasure Under the Halfpipe at Halfpipe Hollow, featuring Trey Trout in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for halfpipe dig race in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Treasure in the Field — Matthew 13:44; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Halfpipe Hollow as characters gather for halfpipe dig race; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Treasure in the Field — Matthew 13:44, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `TREY` — Trey Trout: a small speckled brook trout with shimmering rainbow scales and big curious eyes, swimming in a round glass fishbowl on a little wooden sled; voice: careful, curious, bubbly.
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `DIGLETT` — Diglett: a small brown mole Pokémon with a big pink nose and beady eyes, popping its head up out of the ground (only the head and top of the body show); voice: "Dig dig!".
+- **Scenes:**
+  1. Halfpipe Hollow on a bright crisp morning: a deep snowy halfpipe in a bowl of pines, a glass fishbowl on a little sled.
+  2. The middle of the halfpipe floor: three shovels, a fresh snow pit showing white, blue and grey layers.
+  3. The halfpipe floor and east wall, more and more round holes in the snow, until there are dozens.
+  4. The foot of the northwest wall, its snow sparkling, a last pit with a small wooden box and an old drawing-map.
+  5. The deep pit at the northwest wall, snow going slushy, then a warm clear spring bubbling up with steam.
+  6. The steaming spring at the foot of the northwest wall, the old halfpipe behind it.
+  7. A brand-new halfpipe wall built around the steaming spring, afternoon light, a long carving track.
+  8. Halfpipe Hollow on a lilac evening: steam rising from the spring, a wooden box on the snow, friends resting.
+- **Cameo shot:** beats 11–16, scene 3; speaks: yes
+- **Budget:** 645 narrated words · 41 beats · 8 scenes · est. 4:46

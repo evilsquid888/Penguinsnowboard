@@ -1,180 +1,140 @@
 # Story 62: The Picnic on Powder Hill
-### *Inspired by Sermon on the Mount — Matthew 5–7*
-**Characters:** Teacher Tern, Barnaby Beaksworth  
-**Setting:** Frostpeak Valley, Powder Hill  
+
+**Main Character:** Barnaby Beaksworth
+**Guest Characters:** Teacher Tern, a tall graceful Arctic tern; Magnus Meltsworth; Herschel the Walrus
+**Bible Inspiration:** The Sermon on the Mount (Matthew 5–7)
+**Setting:** Powder Hill, a broad snowy hilltop above the valley, from a bright morning to an aurora evening
 **Theme:** Blessed are the gentle
+**Snow Spotlight:** **cocoa** — a hot chocolate drink
+**Cameo:** Yogi Bear (The Yogi Bear Show) — sneaks toward Barnaby's picnic basket with a big grin and sends it sledding down the hill
 
 ---
 
-## Opening Wink
+On a bright morning at the Ski Lodge, Barnaby Beaksworth packed the biggest picnic basket in Frostpeak.
 
-Nobody planned the most important picnic in Frostpeak history. It just sort of happened -- the way all the best things do -- on a Tuesday, with leftover sandwiches and a walrus who forgot his reading glasses.
+Eleven sandwiches. Four pickles. One thermos of **cocoa** — a hot chocolate drink — wrapped in a sock.
 
-## The Story
+He hoisted the basket, peered around it, and marched straight into a pine tree. Thwump.
 
-The morning started with a rumor.
+The pine dumped its snow on his head. "Snow hat," said Barnaby. "Very fashionable."
 
-"Somebody," Finnegan Flipsworth announced, bursting through the door of Herschel's Cocoa Lodge with snow in his eyebrows and his scarf on backwards, "is setting up a *picnic* on top of Powder Hill."
-
-Barnaby Beaksworth looked up from his bowl of fish crackers. "A picnic? In winter? On a *hill*?"
-
-"That's what I said!" Finnegan slapped the table for emphasis, accidentally launching a cracker into Willa Wobble's cocoa. It landed with a tiny *plink*.
-
-Willa fished it out, inspected it, and ate it. "Who's setting it up?"
-
-"Teacher Tern," Finnegan said, eyes wide. "And he's got *blankets*."
-
-Now, Teacher Tern was a tall, graceful Arctic tern who had flown to every corner of the world and back again. He rarely raised his voice, but when he spoke, even the wind seemed to lean in and listen. He had arrived in Frostpeak Valley at the start of winter, and already half the valley adored him and the other half was deeply curious.
-
-So when word spread that Teacher Tern was laying out quilted blankets and thermoses on the broad, flat summit of Powder Hill, creatures came from every ridge and hollow. Piper Paddlefoot snowboarded up the south face, carving long swooping turns and shouting "Slide into it!" to anyone she passed. Cleo Coldwater hiked the east trail with her sketchbook tucked under one flipper, pausing twice to draw the way sunlight turned the snow to diamonds. Bjorn Bigpaws trudged up the north slope with Teddy and Tilda Powderpuff riding on his enormous shoulders, the cubs pelting each other with tiny snowballs the whole way.
-
-By the time the sun sat fat and golden above the peaks, Powder Hill was covered with animals. Penguins nestled in rows on the quilts. Polar bears sat in the back so everyone could see. A family of seals had flopped up the western slope and arranged themselves like glossy, whiskered bowling pins. Even Magnus Meltsworth showed up, grumbling that he was only there because someone mentioned free sandwiches.
-
-Teacher Tern stood on a small rocky outcrop at the very top, the wind ruffling his feathers. Below him, the valley spread out in every direction -- frosted pines, frozen streams, the winding ribbon of the toboggan run, and far away, the warm amber glow of the lodge.
-
-"I didn't bring a megaphone," he said, "so you'll have to scoot closer."
-
-Everyone scooted. Magnus pretended he didn't.
-
-Teacher Tern smiled. "I want to tell you who the happiest creatures in this valley really are."
-
-"Ooh!" Teddy Powderpuff bounced. "Is it the ones with the most fish crackers?"
-
-"Hush," Bjorn rumbled gently.
-
-Teacher Tern tilted his head. "Happy are the ones who know they don't have everything figured out -- because they're still open to learning wonderful things."
-
-Willa Wobble, small and steady in the second row, felt her heart glow like a lantern turned up.
-
-"Happy are the ones who feel sad sometimes," Teacher Tern continued, "because they'll find comfort they never expected."
-
-Cleo looked down at her sketchbook. She had drawn a picture of her grandmother that morning and cried a little. Now she felt a warm softness settle over that sadness, like a quilt laid gently on her shoulders.
-
-"Happy are the gentle ones." Teacher Tern looked right at Bjorn, who blinked his great brown eyes. "They don't need to be the loudest. The whole valley already belongs to them."
-
-"Ha!" Tilda whispered to Teddy. "He means Papa."
-
-Bjorn's ears turned pink.
-
-Teacher Tern went on. "Happy are those who get hungry and thirsty for what's *right* -- not just for lunch, Barnaby, though lunch is also important."
-
-Barnaby, who had been unwrapping a sandwich, froze mid-bite. Everyone laughed -- including Barnaby, who laughed the loudest.
-
-"Happy are the ones who show mercy," Teacher Tern said, his voice soft now, like snow falling on snow. "Because mercy will come back to them like an echo off the mountains."
-
-Nora Snowmane, sitting at the edge of the crowd with her silver-white fur catching the light, nodded slowly. She had spent the morning helping a young fox who had gotten tangled in a ski-lift rope, speaking to him so gently that he stopped crying before she even got the knot undone.
-
-"Happy are the peacemakers," Teacher Tern said. "Oh, the peacemakers. Do you know what they are?"
-
-"Tired?" Magnus muttered.
-
-Teacher Tern laughed -- a bright, clear sound like a bell over water. "They're family. The peacemakers are the ones who make the valley feel like home."
-
-Finnegan, who had been fidgeting the whole time, suddenly went very still. He thought about the argument he'd broken up between two fox kits yesterday, and how they'd both ended up sharing a sled. He hadn't thought it was a big deal. Maybe it was.
-
-The sun dropped lower. The sky turned the color of peach jam and lavender honey. Teacher Tern kept talking, and the animals kept listening, and something extraordinary happened that nobody could quite explain later: the hilltop felt *warm*. Not because of the thermoses or the quilts or even the sandwich Barnaby was generously passing around (he had brought eleven, which was generous even for Barnaby). The warmth came from the *listening*.
-
-"Be like salt," Teacher Tern said. "You know what happens to a hill of snow with no salt? It's slippery and nobody can walk on it. But sprinkle a little salt and suddenly everyone has their footing. Be the salt. Be the thing that helps others stand."
-
-"I want to be pepper," Teddy whispered.
-
-"Shh," said Tilda, who was actually listening now.
-
-"And be like a lantern," Teacher Tern continued. "Nobody lights a lantern and stuffs it under a toboggan. You set it up high so everyone can find their way home. Let your kindness *shine*."
-
-Piper Paddlefoot looked out over the valley. From up here she could see the paths that wound between the trees, the little lodges with smoke curling from their chimneys, the halfpipe where she practiced her tricks. She thought about how every morning she woke up and decided what kind of day to have. She could be a lantern. She could *absolutely* be a lantern.
-
-The stars came out one by one, like someone was poking tiny holes in a dark blue blanket. Herschel the Walrus, who had been quietly setting up a cocoa station behind a snowbank (because of course he had), began pouring steaming mugs and passing them forward, flipper over flipper, until every creature on Powder Hill held something warm.
-
-"One last thing," Teacher Tern said. "Don't worry so much. Look at the snowbirds -- do they fret about tomorrow's weather? They sing anyway. Look at the pine trees -- do they stress about whether their needles match? They grow anyway. You are more loved than you can possibly imagine. So rest. Be kind. And let tomorrow take care of tomorrow."
-
-Nobody spoke for a long moment.
-
-Then Magnus Meltsworth -- grumpy, gruff, sandpaper-voiced Magnus -- cleared his throat and said, very quietly, "That was... not terrible."
-
-From Magnus, that was a standing ovation.
-
-The creatures of Frostpeak Valley sat together on Powder Hill as the aurora began its slow green dance across the sky. Barnaby shared the last sandwich. Cleo sketched the scene by lantern light. Willa leaned against Piper, and Piper leaned against Finnegan, and Finnegan leaned against Bjorn, who was sturdy enough for all of them.
-
-"Teacher Tern?" Willa called softly.
-
-"Yes?"
-
-"Can we do this again next Tuesday?"
-
-Teacher Tern folded his wings and smiled. "I'll bring more blankets."
-
-And from somewhere in the back, Barnaby's voice drifted up: "I'll bring *twelve* sandwiches."
-
-The whole hill laughed, soft and warm, as the stars kept watch and the snow kept falling and every creature in the valley felt, for that one perfect evening, exactly where they belonged.
+"Teacher Tern is talking on Powder Hill today," said Barnaby, "and I want the FRONT row."
 
 ---
 
-## Cozy Landing
+Up the slope he hustled, basket bouncing, his pizza board strapped on his back.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+He bumped past a row of seal pups. He squeezed past a snowy hare. "Sandwiches coming through!"
 
-## Allegory Fun Alignment (Revision Pass 2)
+He barged past Magnus Meltsworth, whose old wooden planks shot out from under him. Poof.
 
-- **Inspiration:** Sermon on the Mount — Matthew 5–7
-- **Theme Check:** Blessed are the gentle
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"Rude," grumbled Magnus from the snowbank, his bushy eyebrows full of powder.
 
-## Snowy Giggle Check-In
+Barnaby flopped down at the very top, puffing, basket on his lap. Front row. Victory.
 
-- What made you giggle most in **Story 62: The Picnic on Powder Hill**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+---
 
-## Fun Theme Checklist (Revision Pass 1)
+On a rocky outcrop stood Teacher Tern, white and slim, wings folded, the wind ruffling his feathers.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+"Scoot closer," said Teacher Tern. "I brought no megaphone." Everyone scooted. Magnus scooted secretly.
+
+"Happy are the ones hungry for what is right," said Teacher Tern. "Not only for lunch, Barnaby."
+
+Barnaby froze mid-bite, sandwich halfway in. Then he laughed loudest of all, crumbs flying.
+
+"Be like salt on a slippery path," said Teacher Tern, "so everyone keeps their footing."
+
+"Can I be ketchup?" whispered Barnaby. Behind him, Magnus hid a smile in his patched scarf.
+
+---
+
+Behind a snowy pine, a brown bear in a little green hat peeked out, grinning at the basket.
+
+Yogi Bear tiptoed closer, nose twitching, eyebrows wiggling. "Hey hey hey!"
+
+He lifted the basket lid with one claw. "Smarter than the average basket," whispered Yogi.
+
+Barnaby leapt to guard it. Yogi tugged one way. Barnaby tugged the other. Tug. Tug. TUG.
+
+The basket flew up, flipped over, and landed on the pizza board. Whoosh, downhill it went.
+
+Yogi waved from behind the pine with a single pickle, beaming. "Pic-a-nic!"
+
+---
+
+"MY SANDWICHES!" cried Barnaby, and belly-slid down Powder Hill after his runaway board.
+
+Sandwiches bounced out, one, two, five, landing in snowbanks like little buttered sleds.
+
+The thermos popped its lid. A brown fountain sprayed across the snow. Fwoosh.
+
+Barnaby caught the board at the bottom, sitting in a sticky brown puddle. One sandwich left.
+
+He trudged back up, slow and sticky, the last sandwich held high like a trophy.
+
+---
+
+At the top, the whole hill was hungry. Tummies rumbled like a little thunderstorm.
+
+Magnus sat in his snowbank, still frosty, staring at the sandwich. His tummy rumbled loudest.
+
+Barnaby's own tummy rumbled back. He looked at the sandwich. He looked at Magnus.
+
+He sat beside Magnus, gently brushed the snow off his eyebrows, and broke the sandwich in half.
+
+"Sorry I bumped you," said Barnaby softly. "Here. You have the bigger half."
+
+Then he broke his own half into tiny bits, one for each seal pup and hare.
+
+"Happy are the gentle," said Teacher Tern, smiling. "The whole valley already belongs to them."
+
+---
+
+From behind a snowbank came a clink. Then a jolly whistle. Then a big puff of steam.
+
+There stood Herschel the Walrus beside a steaming copper pot, ladle raised. Of course he was.
+
+"Cocoa for everyone," rumbled Herschel, "and an extra mug for the sticky penguin."
+
+Mug after mug went flipper to paw, until every creature on the hilltop held something warm.
+
+---
+
+The sky went peach, then lavender, then deep evening blue, and green aurora rippled overhead.
+
+Magnus sipped his cocoa, cleared his throat, and said, "That was... not terrible."
+
+From Magnus, that was a standing ovation. Teacher Tern folded his wings and chuckled.
+
+Barnaby leaned on Magnus, warm and sticky and happy, his eyes drifting closed.
+
+"Next time," mumbled Barnaby, "I'll bring twelve sandwiches. And a lid that stays on."
+
+---
 
 ## Goodnight Blessing
+May you be gentle with the ones beside you. May you always have a half to share. Rest now, warm as a mug of cocoa, under the soft green lights. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy hilltop on a bright winter day: a picnic basket riding an orange pizza-painted snowboard down the slope, sandwiches bouncing into snowbanks and a brown fountain of cocoa spraying from a thermos, a round chinstrap penguin belly-sliding after it with a gasp, while behind a pine a brown bear in a small green pork-pie hat and green tie waves with a single pickle. Palette of snow white, sky blue, warm brown and orange, joyful and silly.
+2. Character portrait — Teacher Tern: a tall graceful white Arctic tern with a black cap of feathers, a bright red beak and long swept-back wings, standing on a snowy rocky outcrop with the wind ruffling his feathers, a calm kind smile. Soft storybook lighting, pale gold sky.
+3. Closing scene — Powder Hill at deep evening blue under rippling green aurora: a round chinstrap penguin leaning sleepily on a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, both holding steaming mugs, a walrus with a frosty mustache and striped apron beside a copper cocoa pot, a white tern on the outcrop above. Cozy, gentle bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Picnic on Powder Hill at Powder Hill, featuring Teacher Tern in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for snow picnic games in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Sermon on the Mount — Matthew 5–7; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Powder Hill as characters gather for snow picnic games; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Sermon on the Mount — Matthew 5–7, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `TERN` — Teacher Tern: a tall graceful white Arctic tern with a black cap of feathers, a bright red beak and long swept-back wings; voice: calm, clear, kind.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `HERSCHEL` — Herschel the Walrus: a big round walrus elder with long ivory tusks, a frosty white mustache and a striped cocoa apron; voice: slow, wise, rumbly.
+  - `YOGI` — Yogi Bear: a brown bear in a small green pork-pie hat, a white collar and a green tie, eyeing a picnic basket; voice: jolly, sly, "Hey hey hey!".
+- **Scenes:**
+  1. The porch of the Ski Lodge on a bright morning: warm windows, a huge picnic basket, a snowy pine tree beside the steps.
+  2. The snowy slope of Powder Hill on a bright morning, seal pups and a hare on the trail, a soft snowbank.
+  3. The broad flat summit of Powder Hill: a rocky outcrop, quilts spread on the snow, the valley far below.
+  4. A snowy pine at the edge of the summit, the picnic basket and the pizza board beside it.
+  5. The long slope of Powder Hill: sandwiches in snowbanks, a cocoa spray across the snow, a sticky puddle at the bottom.
+  6. The summit of Powder Hill in late afternoon light, a grumpy bear in a snowbank, small seal pups and a hare waiting.
+  7. A snowbank on the summit with a steaming copper cocoa pot and a row of mugs, late afternoon gold.
+  8. Powder Hill in deep evening blue, green aurora rippling overhead, friends with mugs leaning together.
+- **Cameo shot:** beats 17–22, scene 4; speaks: yes
+- **Budget:** 668 narrated words · 43 beats · 8 scenes · est. 4:56

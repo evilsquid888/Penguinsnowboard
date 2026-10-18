@@ -1,160 +1,134 @@
 # Story 84: Armor on Ice
-### *Inspired by Armor of God — Ephesians 6*
-**Characters:** Arma Arctic-Hare, Magnus Meltsworth  
-**Setting:** Frostpeak Valley, Defense Dome  
+
+**Main Character:** Arma Arctic-Hare
+**Guest Characters:** Magnus Meltsworth; Teddy Powderpuff; Tilda Powderpuff
+**Bible Inspiration:** The Armor of God (Ephesians 6)
+**Setting:** The Defense Dome, a big snow-domed hockey rink, over two bright winter days
 **Theme:** Inner strength
+**Snow Spotlight:** **helmet** — a hard, padded hat that keeps your head safe when you tumble
+**Cameo:** Alphonse Elric (Fullmetal Alchemist) — clanks onto the ice to show off his mighty armor, and a kitten pops out of his chest plate
 
 ---
 
-## Opening Wink
+Under the great snowy roof of the Defense Dome, a white hare was practicing hockey shots.
 
-Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
+Arma Arctic-Hare wound up, thwacked the puck, and missed the net by a whole rink.
 
-## The Story
+The puck bounced off the boards and bonked Magnus Meltsworth right on his scuffed wooden skis.
 
-**Arma Arctic-Hare** came to **Magnus Meltsworth** with a question, and it was the best kind of question: a real one.
+"Fine," grumbled Magnus. "But that is my one forgiven bonk for the week."
 
-She was preparing for the Defense Dome ice hockey trials — the annual tryouts for the valley's competitive team — and she was scared. Not of failing the drills, which she'd practiced until she could do them without thinking. Not of the ice or the speed or the physical demands, which she was ready for. She was scared of the voices.
+"Tryouts are tomorrow," said Arma, ears twitching. "I want to make the team so badly my whiskers ache."
 
-Not real voices. The inner ones. The ones that said *you're not good enough* and *you'll choke at the key moment* and *everyone is watching* and *you don't belong here* in the particular tone that has nothing to do with reality and everything to do with fear.
-
-Magnus had been Arma's coach for two winters. He had also, famously, spent a hard season when his own inner voices had gotten very loud — the one documented in Ari Arctic-Fox's lake concerts, which most of the valley knew about because most of the valley had eventually heard the story. He had come through it. He was known for coming through it.
-
-"The voices aren't going away," he told her, in the direct way he told all things. "They don't. You're going to have them during the tryouts. That's just true."
-
-"That's not very reassuring," said Arma.
-
-"I'm getting there," said Magnus. "The voices aren't going away. But you can be armored against them. Not by silencing them — by being more prepared than they are."
-
-He showed her what he meant.
+Then a small cold thought tiptoed into her head. You'll wobble. Everyone will watch you wobble.
 
 ---
 
-Over the next two weeks, they worked on what Magnus called the **armor**: not gear, not drills, but habits of mind that held firm when the voices got loud.
+"Those worry-thoughts," said Magnus, "will come to tryouts too. So we get you some armor."
 
-Truth first. Every morning, Arma said three things out loud that were true: *I have worked hard. I know these drills. I have earned my place in this tryout.* Not because they made the doubt disappear, but because truth spoken aloud is sturdier than truth only thought.
+"ARMOR!" cried Arma. She grabbed every pad in the gear bin. Knee pads. Elbow pads. Pillow pads.
 
-Steadiness under pressure. They practiced the drills at the Defense Dome under every condition Magnus could create — noise, distraction, deliberately timed bad moments when he would make a loud noise just as she was executing a technique. She learned to keep her form when she was rattled, which is different from never being rattled.
+She strapped on so many that she looked like a snowman wearing a sofa.
 
-Knowing what she stood for. "Why do you play?" Magnus asked her once, two days before the tryouts.
-
-"Because I love it," said Arma.
-
-"Not to be on the team?"
-
-"That too. But underneath that — I love it. The ice, the movement, the team around me, the way a good play feels when everything connects." She paused. "The voices never talk about that. They talk about failing. They don't mention that I love the thing."
-
-"Remember that," said Magnus. "When they start — remember why you're there."
+She took one step and tipped over. Flump. She lay there, round and puffy, like a stuck marshmallow.
 
 ---
 
-The tryouts at Defense Dome were loud, cold, and highly observed.
+CLANK. CLANK. CLANK. Across the ice came a tall hollow suit of grey armor with a horned helmet.
 
-Arma's inner voices were present. They were exactly as she'd expected: loud, specific, personal. *Your turn is late. That pass was weak. Everyone saw.*
+"Hello!" said Alphonse, his eye slits glowing softly. "I heard someone needed armor. I'm all armor!"
 
-She heard them. She kept moving.
+Arma gasped from inside her pile of pads. "THAT," said Arma. "I need armor exactly like THAT."
 
-Truth: I have worked hard. I know these drills.
+Alphonse bowed politely. His chest plate creaked open, and out popped a tiny fluffy kitten. Mew.
 
-Steadiness: Keep the form. Don't react to the noise.
+The kitten pounced on the puck and chased it in wobbly circles across the ice.
 
-Purpose: I love this. I am here because I love this.
-
-The voices were present through the whole tryout. They did not prevent her from doing anything. She was posted to the team that evening.
+"Oh dear," said Alphonse, scooping the kitten up and sitting on the bench to cuddle it. "Sorry, everyone."
 
 ---
 
-Magnus met her after, with the quiet satisfaction of someone who had known she was ready and was glad to be right.
+Magnus helped Arma wriggle out of her pads, one squeaky strap at a time.
 
-"The voices?" he said.
+"Real armor is on the inside," said Magnus. "Three pieces. First, say true things out loud."
 
-"Loud," said Arma. "The whole time."
+Arma stood tall. "I have worked hard," said Arma. "I know these drills. I love this game."
 
-"But?"
+"Second, steady feet," said Magnus. "And third, this."
 
-"I was armored," she said. It sounded simple. It had not been simple. But there it was.
+He set a **helmet** — a hard, padded hat that keeps your head safe — on her ears.
 
-Magnus nodded. "Keep the armor on even when it's not tryout season," he said. "The voices don't take breaks."
-
-"Do they get quieter?"
-
-He thought about it honestly. "Some of them. The ones that are just about inexperience go quieter as you get more experience. The ones that are about fear—" he paused "—those stay around. But you get better at being armored."
-
-Arma pulled on her jacket. "Thank you," she said.
-
-"Good season," said Magnus. "You're ready for it."
-
-She was. Inner strength isn't the absence of difficult voices. It's being more prepared than they are.
+"Your helmet guards your head," said Magnus. "Remembering why you play guards your thoughts."
 
 ---
 
+"Now," said Magnus, "we practice with noise." Teddy and Tilda burst in, banging pots with wooden spoons.
+
+BANG! CLANG! Tilda tooted a kazoo. Teddy hollered like a moose with hiccups.
+
+Arma kept her steady feet. Stride, stride, glide. Thwack. The puck zipped straight into the net.
+
+Teddy's pot flew up, flipped over, and landed upside down on Magnus's head. Clonk.
+
+"It's a perfect fit," said Magnus, peering out from under it. "I'll allow it."
+
 ---
 
-## Cozy Landing
+The next morning, the grandstand was packed with seals, puffins and walruses, all hooting and stomping.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+The worry-thoughts came back, loud as a marching band. Too slow. Too small. Everyone saw.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Arma heard them. She said her true things. "I have worked hard. I know these drills."
 
-- **Inspiration:** Armor of God — Ephesians 6
-- **Theme Check:** Inner strength
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+On the last drill her skate caught a bump. She tumbled, bonk, helmet first, into the boards.
 
-## Snowy Giggle Check-In
+She hopped up. Steady feet. Stride, stride, glide. THWACK. The puck sailed into the top of the net.
 
-- What made you giggle most in **Story 84: Armor on Ice**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+The grandstand roared. The twins banged their pots so hard they both fell off the bench.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Magnus waited by the gate with a mug of cocoa and the tiniest proud smile.
+
+"The worry-thoughts?" asked Magnus.
+
+"Loud," said Arma. "The whole time. But I was armored."
+
+"Strong isn't when it's quiet inside," said Magnus. "Strong is being ready when it's loud."
+
+---
+
+The Dome's snowy roof glowed soft gold, and the ice hummed as it cooled.
+
+Arma sat on the bench with her helmet in her lap and her cocoa in both paws.
+
+Magnus sat beside her, still wearing the pot. It was, they agreed, a very good pot.
+
+---
 
 ## Goodnight Blessing
+May truth be your belt and peace be your steady feet. When worries get loud, remember what you love and Who loves you. Lay your helmet down now, little one, and rest. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration in a big snow-domed hockey rink on a bright winter day: a white arctic hare buried in a huge puffy pile of hockey pads, a tall hollow suit of grey plate armor with a horned helmet bowing politely while a tiny fluffy kitten pops out of its chest plate, a grumpy old polar bear on scuffed wooden skis watching with bushy eyebrows raised, palette of ice blue, snow white, steel grey and hockey red.
+2. Character portrait — Arma Arctic-Hare: a slim white arctic hare with long black-tipped ears, big amber eyes and a bright red hockey jersey with no lettering, a little round blue helmet, gripping a hockey stick in both paws, standing tall and determined. Soft storybook lighting, crisp winter palette.
+3. Closing scene — the inside of a snow-domed hockey rink glowing soft gold, a white hare in a red jersey sitting on a wooden bench with a blue helmet in her lap and a cocoa mug in both paws, a grumpy old polar bear beside her wearing an upside-down cooking pot on his head, quiet glowing ice, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Armor on Ice at Defense Dome, featuring Arma Arctic-Hare in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for hockey defense drills in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Armor of God — Ephesians 6; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Defense Dome as characters gather for hockey defense drills; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Armor of God — Ephesians 6, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `ARMA` — Arma Arctic-Hare: a slim white arctic hare with long black-tipped ears, big amber eyes, a red hockey jersey with no lettering and a round blue helmet; voice: eager, nervous, brave.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `TEDDY` — Teddy Powderpuff: a small round polar bear cub with a yellow pom-pom hat, on matching mini yellow skis; voice: squeaky, quick, mischievous.
+  - `TILDA` — Tilda Powderpuff: a small round polar bear cub with yellow ear-muffs, on matching mini yellow skis, always beside her twin Teddy; voice: squeaky, quick, proud.
+  - `ALPHONSE` — Alphonse Elric: a tall hollow suit of grey plate armor with a horned helmet, glowing white eye slits and a soft voice, a kitten peeking out of the chest plate; voice: gentle, boyish, polite.
+- **Scenes:**
+  1. Inside the Defense Dome on a bright winter morning: a big snow-domed hockey rink, a net, wooden boards, a gear bin of pads.
+  2. The rink by the gear bin in daylight: a heap of hockey pads, a hare buried in them on the ice.
+  3. The rink in daylight: a tall suit of grey armor clanking across the ice, a kitten chasing a puck, a wooden bench.
+  4. The rink side by the bench in daylight: a pile of unbuckled pads, a round blue helmet.
+  5. The rink in daylight during noisy practice: two cubs banging pots with wooden spoons, a puck in the net.
+  6. The Defense Dome on tryout morning: a grandstand packed with seals, puffins and walruses, a hare skating the drills.
+  7. The rink gate after the tryouts, warm daylight, a steaming cocoa mug.
+  8. The inside of the Dome glowing soft gold late in the day, quiet ice, a wooden bench with two friends.
+- **Cameo shot:** beats 11–16, scene 3; speaks: yes
+- **Budget:** 639 narrated words · 40 beats · 8 scenes · est. 4:43

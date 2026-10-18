@@ -1,158 +1,139 @@
 # Story 75: Rooster at the Rink Gate
-### *Inspired by Peter Denies Jesus — Luke 22*
-**Characters:** Petra Puffin, Pete Penguin  
-**Setting:** Frostpeak Valley, Rink Gate  
+
+**Main Character:** Pete Penguin, a small young Adélie penguin in a green beanie
+**Guest Characters:** Petra Puffin, his team captain; Sverre, a big snow leopard
+**Bible Inspiration:** Peter Denies Jesus (Luke 22)
+**Setting:** Rink Ridge and the Rink Gate, from a bright afternoon race to a firelit evening, a starry night and the next morning
 **Theme:** Honesty after mistakes
+**Snow Spotlight:** **ice skate** — a boot with a blade for gliding
+**Cameo:** Heihei (Moana) — crows at completely the wrong things, pecks the gate, then crows at exactly the right moment
 
 ---
 
-## Opening Wink
+Up on Rink Ridge, the frozen lake shone like a giant blue plate in the afternoon sun.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+Pete Penguin laced on one brand-new **ice skate** — a boot with a blade for gliding — then the other.
 
-## The Story
+He stood up. His feet went left. His beanie went right. He sat down. Bump.
 
-**Pete Penguin** made a mistake on a Tuesday, and he spent the next three days wishing he could unhappen it.
+Petra Puffin glided over, her captain's whistle bouncing. "Up you get, teammate," she said.
 
-The mistake was this: he had been standing at the Rink Gate in the middle of a crowd — a large, chaotic crowd of creatures pushing through after a big event — and **Petra Puffin** had come through needing gate support. Petra was Pete's team captain, the one who had taken a chance on him when he'd first arrived in Frostpeak Valley, the one who had put him on the competition roster and trained with him twice a week through the worst of the cold months.
+"I'm on your team FOREVER, Captain," said Pete, wobbling up. "No matter what! I promise!"
 
-The crowd had been heated. The event had gone badly for several groups and tempers were short. A large snow leopard had looked at Pete and said: "Aren't you on Petra Puffin's team?"
-
-And Pete — surprised, surrounded by noise, tired, uncomfortable, wanting the whole scene to be over — had said:
-
-"No."
-
-He didn't know why he said it. The word was out before the thought fully formed. It was easier, in that moment, to not be associated with Petra and the controversy and the crowd's frustration. Just: *no, not me, I'm separate from this.*
-
-Petra was five feet away. She didn't look over. But Pete saw, in his peripheral vision, that she had heard.
-
-He said nothing else. He let the crowd move past. He went home.
+Petra smiled a small puffin smile. "Big promises are slippery as ice," she said. "Hold on tight."
 
 ---
 
-At three in the morning, **a rooster crowed somewhere on the valley's eastern farms** — a clear, carrying sound through the quiet cold.
+Then came the Ridge Relay, the biggest race of the season, five teams lined up across the ice.
 
-Pete woke up. He lay in the dark and thought about what he'd said.
+Pete zoomed off, flippers flapping like windmills, faster than he had ever gone. Whoosh!
 
-*No.*
+He wobbled. He wibbled. He hit a bump and shot into the air like a startled fish.
 
-One small word. The wrong word. The coward word.
+He landed on the next team's racer, who toppled onto the next racer, who toppled onto the next.
 
-He hadn't been in danger. He hadn't been protecting anyone. He'd just been uncomfortable, and he'd taken the easy exit, and the price of that exit was Petra, five feet away, hearing herself erased.
+Like dominoes, every racer on the ridge tipped into one big snowbank. FLUMPH.
 
-He got up and made tea. He sat with it in the dark and felt the full weight of the thing he'd done.
+Only Pete's skates stuck out the top, blades twinkling. "Did we win?" he called.
 
-He could tell himself reasons. He could explain it to himself kindly. But the reasons didn't make the word different. *No* was still the word he'd said.
-
----
-
-It took him two days to go see Petra.
-
-Not because he was deciding whether to — he knew he needed to. But because he had to find the right version of himself to do it: not the defensive one, not the excuse-making one. The honest one.
-
-She was at the Rink Gate when he found her, doing the morning equipment check. She didn't look up when he arrived.
-
-"Petra," he said.
-
-She kept her clipboard.
-
-"I said no," he said. "When they asked if I was on your team. I said no and you were right there and I — that was wrong. I was wrong. I'm sorry."
-
-A pause.
-
-She looked up.
-
-"Why?" she said. "Not accusatory. Actually asking."
-
-Pete thought about it. "Because it was easier in that moment. Because I was tired and the crowd was angry and I didn't want to be part of it. And I know that's not a good reason."
-
-Petra looked at him for a long moment.
-
-"I know," she said. "I heard you."
-
-"I know you heard me."
-
-Another pause. The morning wind moved through the gate.
-
-"You came back," said Petra.
-
-"Yes."
-
-"That's something," she said. She made a mark on her clipboard. "The gate needs resetting on the south side. Can you help me?"
-
-It wasn't forgiveness announced — it was forgiveness in action, which is the better kind. They worked the morning check together, side by side, and Pete said nothing more about Tuesday because nothing more needed saying, and Petra let the work speak for what words couldn't carry.
-
-The rooster crows and you hear it and you know what you did. The question is what you do next.
+Every racer climbed out grumbling, shaking off snow, and they all glared at Petra's team.
 
 ---
 
+That evening, everyone huddled by the firepit at the Rink Gate, still grumpy and damp.
+
+Sverre the snow leopard shook snow from his long tail and squinted at Pete.
+
+"Aren't you on Petra's team?" asked Sverre. "The one who flattened the whole relay?"
+
+Pete's beanie slid down over his eyes. "No," he mumbled. "Not me."
+
+Sverre squinted harder, tail swishing. "I'm sure I saw you skating with her," he said.
+
+"Nope," squeaked Pete, scooting behind a log. "Never met her."
+
 ---
 
-## Cozy Landing
+On the gate post stood a scrawny grey-and-teal rooster with a red wattle and blank, wide eyes.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Heihei crowed at a pebble, then at a snowflake, then pecked the gate. Tok, tok. BAWK-a-doodle!
 
-## Allegory Fun Alignment (Revision Pass 2)
+Sverre leaned close. "Your beanie's her team's green," said Sverre. "Same as hers."
 
-- **Inspiration:** Peter Denies Jesus — Luke 22
-- **Theme Check:** Honesty after mistakes
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"I don't even know her!" blurted Pete, so loudly that everyone turned around.
 
-## Snowy Giggle Check-In
+And just then, at exactly the right time for once, Heihei crowed. Cock-a-doodle-doo.
 
-- What made you giggle most in **Story 75: Rooster at the Rink Gate**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Heihei stood very still on the post, blinking at nothing, as the crow echoed away over the ice.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Across the firepit, Petra Puffin turned and looked at Pete.
+
+Her eyes were sad and soft, and her captain's whistle hung very still.
+
+Pete's heart went thump. His flippers drooped. He remembered his big slippery promise.
+
+He waddled home through the snow, all alone, each ice skate clinking behind him.
+
+---
+
+In his little igloo, Pete lay awake while the stars blinked overhead.
+
+He counted fish to get to sleep. Every single fish looked like Petra.
+
+"I was wrong," Pete whispered to the ceiling. "Tomorrow the honest me tells her."
+
+---
+
+In the pink morning, Petra was checking the Rink Gate hinges, all by herself.
+
+Pete took a deep breath, then another, then one more for luck.
+
+"I said I didn't know you," said Pete. "Three times. It was wrong. I'm so sorry."
+
+Petra looked at him a long moment. "I heard you," she said. "And you came back."
+
+"Saying sorry is braver than any jump," said Petra softly.
+
+Then she held out a little wooden mallet. "The south side needs resetting," said Petra. "Help me?"
+
+So they worked side by side, tap, tap, tap, and Pete hit his own foot only twice.
+
+---
+
+By evening the gate stood straight, and the frozen lake glowed gold and pink.
+
+Petra blew one soft toot on her whistle. "Still on my team, teammate?" she asked.
+
+"Forever," said Pete, and this time he held on tight.
+
+They skated one slow, sleepy lap together, blades whispering on the ice.
+
+---
 
 ## Goodnight Blessing
+When you make a mistake, may you be brave enough to come back and tell the truth. Sorry opens the gate again. Rest now, little one, wrapped in a friendship that holds. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — gentle storybook illustration of a wooden rink gate beside a firepit on a frozen ridge lake in the evening: a small young penguin in a green beanie half-hidden behind a log, a big silver-white snow leopard squinting at him, a scrawny grey-and-teal rooster with a red wattle crowing on the gate post, and across the fire a stout puffin captain with a striped orange beak turning to look, warm firelight against blue snow, palette of green, orange, silver and amber.
+2. Character portrait — Pete Penguin: a small young Adélie penguin with a white ring around each eye and a green knitted beanie, wobbling on brand-new ice skates, flippers out for balance, a hopeful sheepish smile, soft storybook lighting on a pale icy-blue background.
+3. Closing scene — a frozen lake rink on a mountain ledge glowing gold and pink in the evening, a small penguin in a green beanie and a puffin with a captain's whistle skating a slow lap side by side, a freshly mended wooden rink gate behind them, snow sparkling, calm sleepy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Rooster at the Rink Gate at Rink Gate, featuring Petra Puffin in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for late gate duty in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Peter Denies Jesus — Luke 22; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Rink Gate as characters gather for late gate duty; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Peter Denies Jesus — Luke 22, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `PETE` — Pete Penguin: a small young Adélie penguin with a white ring around each eye and a green knitted beanie, riding a little green snowboard; voice: eager, shy, squeaky.
+  - `PETRA` — Petra Puffin: a stout black-and-white puffin with a big orange-and-grey striped beak, bright orange feet and a silver captain's whistle on a cord; voice: firm, warm, steady.
+  - `SVERRE` — Sverre: a big silver-white snow leopard with grey rosettes, pale green eyes and a long fluffy tail; voice: purring, suspicious, slow.
+  - `HEIHEI` — Heihei (Moana): a scrawny grey-and-teal rooster with a red wattle, blank wide eyes, pecking at rocks; voice: a flat "bawk".
+- **Scenes:**
+  1. Rink Ridge on a bright afternoon: a frozen lake rink on a ledge shining blue, a small penguin wobbling on new ice skates, a puffin with a whistle.
+  2. The rink during the relay race on a bright afternoon: five teams on the ice, racers toppling like dominoes into a big snowbank.
+  3. The Rink Gate firepit in the evening: a wooden gate, a crackling firepit, damp grumpy creatures, a snow leopard and a penguin behind a log.
+  4. The Rink Gate in the evening: a scrawny rooster on the gate post, firelight, the snow leopard leaning close to the penguin.
+  5. Across the firepit in the evening: a puffin captain turning to look, a small penguin walking home alone through the snow.
+  6. Inside a small igloo at night: stars through the ice, a small penguin lying awake.
+  7. The Rink Gate in the pink morning: a puffin checking hinges, a small penguin arriving, a wooden mallet.
+  8. Rink Ridge in the evening: the mended gate standing straight, the frozen lake glowing gold and pink, two skaters on a slow lap.
+- **Cameo shot:** beats 20–25, scene 4; speaks: yes
+- **Budget:** 650 narrated words · 43 beats · 8 scenes · est. 4:49

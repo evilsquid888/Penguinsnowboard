@@ -1,219 +1,139 @@
 # Story 11: The Night the Wind Stopped
-### *Inspired by Jesus Calms the Storm — Mark 4:35–41*
-**Characters:** Piper Paddlefoot, Finnegan Flipsworth, Nora Snowmane, Magnus Meltsworth  
-**Setting:** Frozen Mirror Lake, Starwatch Cliff  
+
+**Main Character:** Piper Paddlefoot
+**Guest Characters:** Finnegan Flipsworth; Magnus Meltsworth; Nora Snowmane
+**Bible Inspiration:** Jesus Calms the Storm (Mark 4:35–41)
+**Setting:** Frozen Mirror Lake, a wide glassy lake below the peaks, on a starry night
 **Theme:** Peace in fear, trust in the middle of the storm
-**Tone:** Fun, whimsical, cozy bedtime adventure
+**Snow Spotlight:** **gale** — a very strong wind
+**Cameo:** Totoro (My Neighbor Totoro) — lands on the stormy ice, roars a friendly roar that only makes the gale bigger, then holds a giant leaf over the iceboat like an umbrella
 
 ---
 
-## Opening Wink
+On calm nights, Frozen Mirror Lake shone like a silver plate polished by a very fussy seal.
 
+Piper Paddlefoot carved one long loop across it, crest up, board humming under the stars.
 
-*Revision Pass 3 Spark:* Snow swirled in little spirals that looked almost like the mountain exhaling with them.
+"Slide into it!" she cried, and slid straight into a snowbank, beak first. Poof.
 
-The wind arrived loud, dramatic, and very convinced it was the main character.
+Finnegan Flipsworth hopped up beside her, yellow eyebrow-feathers boinging. "Ten out of ten! Do it again!"
 
-## The Story
+Over the far shore, faint green northern lights were starting to wiggle.
 
-On the calmest nights in Frostpeak Valley, the surface of Frozen Mirror Lake looked like polished silver.
-
-On this night, it looked like trouble.
-
-Piper and Finnegan had talked Magnus into one "tiny" moonlight ride on the lake — just a quick glide from one shore to the other under the northern lights.
-
-"It'll be peaceful," Piper said.
-
-"It'll be educational," Finnegan said.
-
-"It'll be short," both said.
-
-Magnus squinted at both of them. "When you two say short, it means long. When you two say peaceful, it means loud."
-
-Still, he came.
-
-They pushed off, skimming over wind-dusted snow on top of the ice. For a while, it was perfect. Stars overhead. Frosty breath in little clouds. Their boards and skis whispering over the surface.
-
-Then the wind changed.
-
-It came down from the ridge in a hard, sudden burst — sharp and wild. Snow spiraled across the lake. The lights in the sky vanished behind thick cloud. The quiet became a howl.
-
-Finnegan yelled, "WOOOHOOOO—" then swallowed a mouthful of snow. "I MEAN AAAAAAH!"
-
-Piper crouched lower on her board. She could barely see the tip of it. Magnus planted his poles, trying to steady all three of them.
-
-The wind shoved them sideways.
-
-The ice groaned underneath.
-
-Piper's heart began to race. She hated how fast fear made everything feel small and loud at the same time.
-
-"We're going to crash into the east rocks!" she shouted.
-
-"No," Magnus barked. "We're not. Stay low. Stay near me."
-
-Another blast hit and spun Finnegan in a full accidental circle. "I AM A BEAUTIFUL DISASTER!"
-
-"Not helping!" Piper shouted.
-
-Then, through the flying snow, a steady shape appeared.
-
-A white figure. Strong, calm, unhurried.
-
-Nora Snowmane.
-
-She moved toward them like the storm had simply forgotten to trouble her. Rope looped over one shoulder. Lantern in one paw. Eyes warm and certain.
-
-"Nora!" Piper cried.
-
-"There you are," said Nora, as if meeting them at cocoa hour. "I thought you'd be out here."
-
-"The wind is insane!" Finnegan shouted.
-
-Nora nodded once. "Yes. So let's not be." She set the lantern between them, low and shielded. "Listen to me."
-
-Her voice was not loud, but it cut through everything.
-
-"One breath in," she said. "One breath out."
-
-Piper did it.
-
-Finnegan did it.
-
-Magnus did it, pretending he was not doing it.
-
-"Again," Nora said.
-
-The wind still roared. The lake still shook. But inside the circle of lantern-light, their breathing slowed.
-
-"Storms are loud," Nora said. "That doesn't mean they are in charge."
-
-She tied the rope around Magnus's waist, then around Piper, then around Finnegan.
-
-"Now," she said, "we move together. No hero moves. No panic moves. Just one steady move at a time."
-
-They began crossing toward the safer west bank, leaning into the wind as one line.
-
-When Finnegan slipped, Magnus caught him.
-
-When Piper wobbled, Nora steadied her shoulder.
-
-When Magnus lost footing on a drift, Piper anchored the rope and shouted, "Got you!"
-
-They moved slowly, but they moved.
-
-At last, their boards scraped snow on the shore.
-
-They collapsed in a heap beside a low ridge, panting and shivering and very, very relieved.
-
-Nora planted the lantern in the snow and looked at all three.
-
-"Well done," she said.
-
-"I was terrified," Piper whispered.
-
-"So was I," Finnegan said. "I was brave for exactly three seconds and then mostly screaming."
-
-Magnus stared out at the lake. "I didn't like hearing the ice groan."
-
-Nora sat beside them.
-
-"Courage is not the absence of fear," she said. "Courage is choosing peace *while* fear is shouting."
-
-Piper looked at the storm still whipping across the lake and then at the warm lantern light beside her.
-
-"It still feels big," she said.
-
-"Some things are big," Nora said kindly. "But fear does not get the final word."
-
-They waited together until the clouds thinned and stars returned, one by one.
-
-The wind softened.
-
-The lake grew quiet again.
-
-Finnegan looked up and sighed. "Okay. Next time we do moonlight rides, we bring Nora first."
-
-"Next time," said Magnus, "we do cocoa. Indoors."
-
-"Both," Nora said, smiling.
-
-And they all agreed that both was excellent.
+"Let's sail the iceboat across and watch them up close," said Piper. "One tiny, peaceful trip."
 
 ---
 
-## Cozy Landing
+The iceboat was a wooden sled with a patched sail and runners like silver spoons.
 
-When your thoughts feel stormy, borrow a calm voice, breathe slowly, and let peace do the steering.
+Magnus Meltsworth was already in it, scarf tucked, eyebrows bristling. "When you two say tiny, it means long."
 
-## Allegory Fun Alignment (Revision Pass 2)
+"And when you say peaceful," grumbled Magnus, "it means loud."
 
-- **Inspiration:** Calming the storm
-- **Theme Check:** Peace can steady a panicked crew.
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (penguin wipeout save, seal applause, narwhal cameo, etc.).
+At the back, on a fat plaid cushion, Nora Snowmane curled up with her cocoa.
 
-## Snowy Giggle Check-In
+"Wake me at the far shore," murmured Nora, and was snoring in a blink.
 
-- What was the silliest moment in **11: The Night the Wind Stopped**?
-- Which character would you want beside you on a snowy adventure tonight?
-- If you could add one funny winter creature to this story (narwhal, seal, puffin, arctic fox, etc.), who would it be and what chaos would they cause?
+Finnegan shoved off. The sail puffed. Whoosh, the iceboat skated out across the silver lake.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core: **Peace in fear**
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Halfway over, the pines on the ridge bowed all at once, like a polite audience.
+
+Then the wind came down with a HOWL, sure it was the star of the show.
+
+This was a **gale** — a very strong wind — and it grabbed the sail like a greedy gull.
+
+The iceboat skidded sideways. Snow whirled in spirals. Clouds gobbled the northern lights.
+
+"WOOOHOOOO—" yelled Finnegan, and swallowed a beakful of snow. "I MEAN AAAAAH!"
+
+Piper flattened on the deck, crest blown straight back like a feathery arrow.
+
+Magnus hugged the mast with both paws, his patched scarf snapping like a flag. "Stay LOW!"
+
+At the back, Nora snored softly. Her cocoa sat perfectly still, steaming in the storm.
+
+---
+
+Then the clouds burst open, fwoomp, and something enormous and grey landed beside them.
+
+It was Totoro, a huge fluffy forest spirit, grinning a grin as wide as the lake.
+
+Totoro puffed up his cream belly and let out a big, friendly roar.
+
+The roar was pure wind. The storm doubled. The iceboat shot backwards, everyone squawking.
+
+Totoro blinked, plucked a giant leaf, and held it over the iceboat like an umbrella.
+
+Then he plopped down on the ice, leaf on his head, and gave one slow, happy wave.
+
+---
+
+"I AM A BEAUTIFUL DISASTER!" cried Finnegan, sliding past the mast on his belly.
+
+"Not helping!" shouted Piper, and grabbed him by the tail feathers.
+
+Under them, the ice gave a long, deep groan, like a bear waking up hungry.
+
+Piper wriggled to the back and shook the cushion. "Nora! Wake UP! Don't you care?"
+
+Nora opened one eye, then the other, and yawned the slowest yawn in Frostpeak history.
+
+She stood, raised one big soft paw, and said, "Hush now, wind. Be still."
+
+---
+
+And the wind stopped. Just like that, like a sneeze that changed its mind.
+
+The snow spirals settled. The sail sagged, and Finnegan's eyebrow-feathers boinged back into place.
+
+The clouds slid apart, and the northern lights poured out, green and pink and violet.
+
+"There now," said Nora, sipping her cocoa. "I was right here the whole time."
+
+Magnus let go of the mast. "I was breathing calmly," he said. "Very calmly. Loudly calm."
+
+---
+
+They drifted to the far shore and sat in a heap under the dancing lights.
+
+"I was so scared," whispered Piper, leaning into Nora's warm side.
+
+"Storms are loud," said Nora, "but they are not in charge. And you were never alone."
+
+The last puff of the gale tiptoed off over the ice, soft as a cat in socks.
+
+"Next time," yawned Finnegan, "we bring Nora first."
+
+"Next time," grumbled Magnus, "we do cocoa. Indoors."
+
+"Both," said Nora. And everyone agreed that both was excellent.
+
+---
 
 ## Goodnight Blessing
+When your heart feels windy and your thoughts feel loud, may a calm voice sit beside you like a lantern in the snow. You are not alone on the ice. You are held. Goodnight.
 
-*If your heart feels windy tonight,*  
-*and your thoughts feel loud,*  
-*may peace sit beside you like a lantern in snow.*  
-*May your breathing slow.*  
-*May your fear grow smaller than love.*  
-*You are not alone on the ice.*  
-*You are held.*  
-*Goodnight, brave one.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration at night: a long wooden iceboat with a patched sail skidding sideways across a frozen lake in a swirling snowstorm, a tall sleek emperor penguin with a golden-orange neck patch flattened on the deck, a scrappy rockhopper penguin with spiky yellow eyebrow-feathers sliding past the mast on his belly, a grumpy old polar bear with bushy white eyebrows and a patched brown scarf hugging the mast, a calm cream polar bear in a knitted blue shawl peacefully asleep on a plaid cushion at the back with her cocoa steaming, and a huge round grey fluffy forest spirit holding a giant leaf over them like an umbrella. Silver, slate-blue and cream palette with soft snow spirals, funny and cozy, never scary.
+2. Character portrait — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, standing tall on a still frozen lake with one big soft paw raised, eyes kind and sleepy, northern lights pouring out green, pink and violet behind her. Soft storybook lighting, gentle and serene.
+3. Closing scene — four friends in a cozy heap on a snowy far shore under dancing green and violet northern lights: an emperor penguin leaning against a cream polar bear in a blue shawl, a rockhopper penguin yawning, a grumpy old polar bear with a patched scarf pretending not to smile, a wooden iceboat resting on the smooth silver ice behind them, stars glittering. Deeply cozy, sleepy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Three snowboarders/skiers in a snowstorm on a frozen lake at night, lit by one warm lantern held by a calm polar bear. Northern lights faintly behind clouds. Cozy dramatic children's watercolor style.
-
-**Scene 1 — Storm on the Lake:**  
-> Penguin and polar bear friends battling blowing snow on mirror-like ice, scarves whipping, snow spirals everywhere, dynamic but child-friendly atmosphere.
-
-**Scene 2 — Lantern Circle:**  
-> Close warm scene: Nora Snowmane with lantern, rope linking all friends, everyone breathing calmly while storm rages outside their light circle.
-
-**Scene 3 — Quiet After Storm:**  
-> Friends resting on snowy shore under returning stars, storm fading in background, relief and gratitude on faces.
-
----
-
-## Video Prompts
-
-**Storm Sequence:**  
-> Night lake turns from calm to violent with sudden wind. Characters struggle but stay close. Family-friendly cinematic animation.
-
-**Lantern and Breathing Moment:**  
-> Camera tight on faces as Nora guides breathing. Sound design shifts from chaos to softer heartbeat-like calm.
-
-**Ending Peace:**  
-> Wide pullback: storm fades, stars return, friends sit together in silence beside warm lantern. Soft lullaby strings.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-Use these add-ons with every image/video prompt in this story to keep visuals consistent and lively.
-
-- **Character Lock:** Keep **Piper + friends** visually consistent across shots (same outfit colors, board/ski design, and size relationships).
-- **Style Lock:** cozy storybook fantasy, soft volumetric snowfall, aurora glow, warm rim-light, expressive faces, playful motion arcs.
-- **Camera Mix:** include at least one **wide establishing shot**, one **medium character performance shot**, and one **low-angle action shot**.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, joyful group reactions.
-- **Kid-Safe Tone:** wonder + comedy, never frightening; challenges feel adventurous, not scary.
-- **Negative Prompt (optional):** no horror, no photoreal harshness, no gloomy desaturated palette, no weapons, no realistic peril.
-
+## Animation Notes
+- **Cast:**
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+  - `TOTORO` — Totoro: a huge round grey forest spirit, fluffy, with a wide toothy grin, pointed ears, chevron marks on a cream belly, often holding a leaf on his head; voice: a yawning rumble, no words.
+- **Scenes:**
+  1. The shore of Frozen Mirror Lake at night: glassy silver ice under stars, a soft snowbank, faint green northern lights wiggling over the far shore.
+  2. The lake shore at night: a long wooden iceboat with a patched sail and three silver runners, a fat plaid cushion at the back, the lake stretching away.
+  3. The middle of the frozen lake at night: dark clouds over the stars, pines bowing on the ridge, snow spirals whipping, the iceboat skidding with its sail full.
+  4. The same stormy lake at night with a huge grey fluffy forest spirit standing on the ice beside the iceboat, a giant leaf held over it, snow whirling.
+  5. The deck of the iceboat in the storm at night: cracked-looking ice under it, Nora asleep on her plaid cushion at the back, friends clinging on.
+  6. The lake at night as the wind stops: smooth silver ice, a sagging sail, clouds sliding apart, northern lights pouring out green, pink and violet.
+  7. The far shore at night: a snowy bank under dancing northern lights and stars, the iceboat resting on still ice, the friends in a cozy heap.
+- **Cameo shot:** beats 21–26, scene 4; speaks: no
+- **Budget:** 659 narrated words · 44 beats · 7 scenes · est. 4:54

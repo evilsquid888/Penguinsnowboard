@@ -1,158 +1,142 @@
 # Story 52: The Writing on the Ice Wall
-### *Inspired by Writing on the Wall — Daniel 5*
-**Characters:** Bela Bear, Bjorn Bigpaws  
-**Setting:** Frostpeak Valley, Ice Palace  
+
+**Main Character:** Bela Bear
+**Guest Characters:** Bjorn Bigpaws; the Nestling Flock, six fluffy puffin chicks; Barnaby Beaksworth
+**Bible Inspiration:** The Writing on the Wall (Daniel 5)
+**Setting:** The Ice Palace, a grand domed hall of carved ice on the north side of Frostpeak Valley, on Gala Skating Night
 **Theme:** Pride has limits
+**Snow Spotlight:** **glaze ice** — a smooth shiny coat of clear ice
+**Cameo:** Smeargle (Pokémon) — pops out from behind a trophy and paints doodles all over the glowing ice wall, making the mystery much messier
 
 ---
 
-## Opening Wink
+The Ice Palace glittered on Gala Skating Night, its dome full of lantern light.
 
-Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
+Every shelf was crammed with shining trophies. Every wall had a giant portrait of Bela Bear mid-leap.
 
-## The Story
+Bjorn Bigpaws squeezed through the door. A trophy wobbled off its shelf and landed on his head. Clonk.
 
-**Bela Bear** had won the Ice Palace Gala Championship four years in a row, and she wanted everyone to know.
+"Oh, that one's my favorite," said Bela, admiring it on Bjorn like a hat. "It suits you."
 
-This was not subtle. The Ice Palace — a grand domed structure of carved ice on the north side of Frostpeak Valley, used for official skating events and very impressive parties — had, over the past month, been decorated with Bela's trophies, Bela's portraits, Bela's personal coat-of-arms (which she had designed herself and which featured two skating blades crossed over a large letter B), and seven banners depicting Bela's finest championship moments, ordered chronologically.
+Bela smoothed her sparkly purple skating skirt and fluffed her cream ruff.
 
-"Is that a new portrait?" Bjorn Bigpaws asked, arriving at the Gala and looking at a particularly large painting near the entrance.
-
-"My third this season," said Bela, with the casual pride of someone who had spent considerable time deciding it wasn't too many.
-
-The Gala Skating Night was the premiere social event of the Ice Palace calendar — a celebration of the season, with music and lights and spectacular figure skating and soup from Barnaby and cocoa in the fancy cups that only came out for special occasions. Everyone was invited. Everyone came. It was genuinely wonderful.
-
-Or it had been, in previous years.
-
-This year, the trophies and banners had taken up so much space that three of the Warming Corner tables had been removed to fit them, and the Nestling Flock had nowhere to sit during the soup portion. The music was also exclusively songs about Bela's championships. (The Kingfisher Choir had been handed a specific setlist.) By the third verse of the second trophy-themed anthem, Beryl the narwhal's orange scarf had begun twitching in the way it did when she was being very patient about something.
-
-Then the ice wrote something.
-
-It happened mid-event, during Bela's triumphant solo skate. She was in the center of the rink, completing a very impressive sequence of turns, when a collective gasp went around the room. Everyone was looking not at Bela, but at the far ice wall.
-
-Letters had appeared there. Large, careful letters, carved into the ice by what looked like no tool anyone could see — as if the cold itself had decided to leave a note.
-
-The letters were in Old Valley Runic, which almost nobody in Frostpeak could read anymore.
-
-Almost nobody, except **Bjorn Bigpaws**.
-
-Bjorn could read Old Valley Runic because his grandmother had taught him one winter when he was young and they'd been snowed in together for eleven days with nothing else to do. He hadn't used it in years. It was not a skill that came up often.
-
-He walked to the ice wall and read the letters carefully, his nose very close to the surface.
-
-"Well?" said Bela, who had stopped skating and whose magnificent expression had gone somewhat uncertain. "What does it say?"
-
-Bjorn straightened up. He was quiet for a moment, which was not like him.
-
-"It says," he said carefully, "that pride is a wonderful guest but a terrible landlord. That trophies are for remembering what you did, not for filling all the space so there's no room for anyone else. And—" he checked one more time to make sure he had it right "—that your guests have nowhere to sit, and the soup is getting cold."
-
-A silence.
-
-Bela looked at the banners. She looked at the seven portraits. She looked at the Nestling Flock, who were indeed standing in a clump near the entrance looking uncertain.
-
-She looked at Bjorn.
-
-"Is that *exactly* what it says?"
-
-"The Old Valley Runic is quite specific about the soup," said Bjorn.
-
-Another silence. Bela's expression did several things in quick succession that were difficult to catalog. Pride. Defensiveness. Embarrassment. And then, slowly, something more honest.
-
-"The tables," she said finally. "We should put the tables back."
-
-"Yes," said Bjorn. "And perhaps — a few of the banners could go in storage."
-
-"Perhaps," said Bela. Her voice was careful. "Not all of them."
-
-"Of course not all of them. Just—"
-
-"Perhaps four."
-
-"Four seems right," said Bjorn.
-
-The tables went back. The banners came down from the Nestling Flock's corner of the room. The soup was reheated and served, and the Kingfisher Choir, liberated from the trophy-anthem setlist, played something actually enjoyable, and the evening became what it was supposed to be: a genuine celebration, with room in it for everyone.
-
-Bela skated brilliantly, as she always did. When the crowd applauded her at the end, it felt different — warmer, somehow — than the applause for the championship banners had.
-
-She was quiet on the way home, and when she passed the ice wall, the writing was gone. Just smooth, clear ice, reflecting the torchlight.
-
-"Was it real?" she asked Bjorn.
-
-"The tables were empty and now they're full," said Bjorn. "The Nestling Flock is finishing their soup. That seems real enough to me."
-
-Bela pulled her scarf tighter. "Four banners," she said quietly, as if reminding herself.
-
-"Four banners," agreed Bjorn. "Entirely enough."
+"Tonight I skate for my fifth championship," said Bela, "and everyone will see every single trophy."
 
 ---
 
+The trophies took up so much room that the soup tables had been carried out.
+
+The Nestling Flock, six fluffy puffin chicks, had nowhere to sit. So they sat in a trophy cup.
+
+"Like a bathtub," peeped the littlest chick, "but cold."
+
+Barnaby Beaksworth held up his giant soup pot, watching the steam curl get smaller and smaller.
+
+"My soup is going lukewarm," said Barnaby. "Lukewarm soup is just a sad drink."
+
 ---
 
-## Cozy Landing
+Bela glided to the middle of the rink and swooped into her grand finale.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Then everyone gasped, because nobody was looking at Bela anymore.
 
-## Allegory Fun Alignment (Revision Pass 2)
+The far wall was **glaze ice** — a smooth shiny coat of clear ice — and pictures glowed on it.
 
-- **Inspiration:** Writing on the Wall — Daniel 5
-- **Theme Check:** Pride has limits
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+First a giant blue trophy appeared, shining bright, all by itself.
 
-## Snowy Giggle Check-In
+Then six tiny glowing birds appeared, squished underneath it.
 
-- What made you giggle most in **Story 52: The Writing on the Ice Wall**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Then a glowing soup bowl, with one very droopy steam curl.
 
-## Fun Theme Checklist (Revision Pass 1)
+"What does it MEAN?" cried Bela, her skates skittering.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
+
+Bjorn pressed his nose to the wall. His bent ear twitched. He knew all about old ice-pictures.
+
+Then a cream-colored pup with a beret-shaped head popped out from behind a trophy. "Smeargle!"
+
+Smeargle swished its paintbrush tail and painted a big green mustache on the glowing trophy.
+
+Smeargle painted daisies, a fish, a wobbly snowman, and then a proud little picture of itself.
+
+Green drips ran everywhere. The mystery was now a very messy mystery.
+
+Smeargle sat on top of the tallest shelf, beaming at its masterpiece, tail dripping. "Smeargle!"
+
+---
+
+"Hmm," said Bjorn, peeling a green daisy off his nose. "The glowing ones are the real ones."
+
+He studied the trophy, the squished birds, and the bowl. Everyone held their breath.
+
+"Trophies are for remembering what you did," said Bjorn gently. "Not for crowding out your friends."
+
+Bela's ears drooped. She looked at the six chicks shivering in their cup.
+
+"Is that EXACTLY what it says?" whispered Bela.
+
+"The pictures are very specific about the soup," said Bjorn.
+
+---
+
+"Put the tables back!" said Bela, and she grabbed the biggest trophy in both paws.
+
+Bjorn hoisted two more. His forest-green skis crossed into an X, and he tumbled into a snowbank. Poof.
+
+The tallest trophy tipped, and tipped, and tipped toward the soup pot.
+
+Bela swooped under it in one long glide and caught it on her nose, wobbling.
+
+The chicks cheered and carried the tables back in, tiny wings flapping, peeping all the way.
+
+"Perhaps a few banners could go into storage," said Bjorn.
+
+"Perhaps four," said Bela. "Four seems right."
+
+---
+
+Barnaby's soup bubbled hot again, and the Nestling Flock slurped it at their very own table.
+
+Bela skated once more, this time with six fluffy chicks gliding behind her in a wobbly line.
+
+The applause was smaller than for a championship. Somehow, it was much warmer.
+
+---
+
+Late that night, Bela passed the far wall. The pictures were gone. Just smooth glaze ice, gleaming.
+
+"Was it real?" asked Bela, pulling her ruff close.
+
+"The tables were empty, and now they're full," said Bjorn, yawning. "That seems real enough."
+
+"Four banners," said Bela softly, smiling at the sleepy chicks. "Entirely enough."
+
+---
 
 ## Goodnight Blessing
+May you make room at your table for everyone. Your best treasures are the friends beside you, warm soup in their bowls. Rest now, little skater, and let your heart stay roomy. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a grand domed ice palace hall at night, lantern light on crowded shelves of shining trophies, a tall clear ice wall glowing with soft blue pictures of a giant trophy, six tiny squished birds and a soup bowl with a droopy steam curl, a cream beret-headed painter pup with a dripping green brush tail adding a mustache to the glowing trophy, a proud polar bear skater in a sparkly purple skirt gasping on the rink, a huge polar bear with a bent ear pressing his nose to the wall. Ice blue, lantern gold, purple and green palette, silly and wondering.
+2. Character portrait — Bela Bear: a tall proud polar bear with a fluffy cream ruff around her neck, a sparkly purple skating skirt and white skates with golden blades, balancing a giant shining trophy on her nose mid-glide, a surprised and slightly embarrassed smile. Soft storybook lighting, purple, cream and gold palette.
+3. Closing scene — the ice palace late at night, lanterns low, a long table where six fluffy puffin chicks doze over empty soup bowls, a proud polar bear skater and a huge polar bear with a bent ear and red thermos standing before a smooth gleaming clear ice wall, just four banners left on the walls. Deep blue and amber palette, cozy and sleepy.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Writing on the Ice Wall at Ice Palace, featuring Bela Bear in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**
-> The Ice Palace Gala crammed with Bela Bear's trophies, banners, and portraits leaving no room for guests; the Nestling Flock clustered near the entrance with nowhere to sit, Beryl the narwhal's scarf twitching; cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**
-> Strange Old Valley Runic letters appearing on the far ice wall mid-gala while Bela freezes mid-skate; Bjorn Bigpaws pressing his nose to the ice to read the message about pride having limits, crowd gathered in hushed awe, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to the Ice Palace Gala dome crammed with Bela Bear's trophies, seven chronological championship banners, and three removed guest tables — the Nestling Flock crowded near the entrance with nowhere to sit; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**
-> Mid-gala, strange Old Valley Runic letters carve themselves into the far ice wall while Bela freezes mid-skate; Bjorn presses his nose to the ice to read the message that pride is a terrible landlord and the soup is getting cold; Bela's expression moves through pride to honesty, tables go back, four banners come down, the evening becomes what it was supposed to be.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `BELA` — Bela Bear: a tall proud polar bear with a fluffy cream ruff around her neck, a sparkly purple skating skirt and white skates with golden blades; voice: grand, proud, softening.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `CHICKS` — the Nestling Flock: six small fluffy grey puffin chicks with stubby orange beaks and round black eyes, always in a little huddle; voice: tiny, peeping, giggly.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `SMEARGLE` — Smeargle: a cream-colored dog-like Pokémon with a beret-shaped head and a long tail that ends in a dripping green paintbrush tip; voice: a proud "Smeargle!".
+- **Scenes:**
+  1. The Ice Palace entrance at night: a grand carved-ice dome, lanterns, shelves crammed with shining trophies, giant painted portraits of a skating polar bear.
+  2. Inside the crowded Ice Palace hall at night: trophies everywhere, an empty space where tables used to be, six puffin chicks sitting inside a big trophy cup, a steaming soup pot.
+  3. The Ice Palace rink at night, a tall clear ice wall at the far end, glowing blue pictures appearing on it: a trophy, six tiny birds, a soup bowl.
+  4. Close on the glowing ice wall at night, a bear's nose pressed to it, green paint doodles spreading over the glowing pictures, a tall trophy shelf.
+  5. The glowing ice wall with its blue pictures and green doodles, the bear skater and her guests gathered before it at night.
+  6. The Ice Palace hall at night, mid tidy-up: trophies being carried, a soft snowbank by the door, tables coming back in, banners coming down.
+  7. The Ice Palace at night with tables back, hot soup steaming, the puffin chicks at their own table, the rink beyond.
+  8. The far ice wall late at night, smooth and gleaming with no pictures, lanterns low, sleepy chicks at the table.
+- **Cameo shot:** beats 20–24, scene 4; speaks: yes
+- **Budget:** 641 narrated words · 44 beats · 8 scenes · est. 4:47

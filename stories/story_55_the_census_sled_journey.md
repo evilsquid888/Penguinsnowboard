@@ -1,178 +1,127 @@
 # Story 55: The Census Sled Journey
-### *Inspired by Journey to Bethlehem — Luke 2:1–5*
-**Characters:** Miri Marmot, Jo Moose, Mary Moose  
-**Setting:** Frostpeak Valley, Bethlehem Bend  
+
+**Main Character:** Miri Marmot
+**Guest Characters:** Maple Moose, who is expecting a calf very soon; Jasper Moose, her husband; Sylvester, an old lynx who keeps the midpoint hut
+**Bible Inspiration:** The Journey to Bethlehem (Luke 2:1–5)
+**Setting:** The two-day sled trail over the mountain passes to Hollyberry Bend, the little village below the Ski Lodge, in midwinter
 **Theme:** Faithful travel
+**Snow Spotlight:** **dogsled** — a sled pulled by a team
+**Cameo:** the Catbus (My Neighbor Totoro) — bounds out of the grey cold offering a lift, gets stuffed full of passengers, and purrs off to the wrong village
 
 ---
 
-## Opening Wink
+The whole valley was being counted this winter, and everyone had to travel to their family's village.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+Miri Marmot packed her sled with three of everything. Three blankets. Three soups. Three spare mittens.
 
-## The Story
+She added one more blanket. The sled tipped over sideways. Flump. Miri popped out of the pile.
 
-The Valley Census happened every five years, and it required every resident of Frostpeak to travel to their family's registered settlement to be counted.
+"It's a **dogsled** — a sled pulled by a team," said Miri proudly. "Today the team is one moose."
 
-For most creatures, this was a short trip — a day's ski, an overnight at a warming hut, back by the weekend.
+Jasper Moose stepped into the harness, antlers wide, and gave a small bow.
 
-For **Jo Moose** and **Mary Moose**, it was more complicated.
-
-Mary was expecting their first calf, due in approximately three weeks — which the valley's most experienced midwife, a round badger named Wren, had called "close enough to be watching carefully." Jo had looked at the census schedule, then at Mary, then at the census schedule again with the expression of a creature doing very difficult math.
-
-"Bethlehem Bend is a two-day sled journey," he said.
-
-"Yes," said Mary.
-
-"You're expecting in three weeks."
-
-"I know that."
-
-"Wren said close enough to be watching carefully."
-
-"Jo," said Mary, gently, "I'm a moose. We manage."
-
-The journey would not be comfortable. But they had a good sled, and the route to Bethlehem Bend was well-maintained, and there was one established warming hut at the midpoint. And **Miri Marmot** — who had been running the valley's sled-route guide service for twelve years and had an unbroken record of getting every client where they were going on time — had agreed to guide them.
-
-Miri was small, round, and extremely competent. She had three backup route maps, two emergency blankets, the good wax for the sled runners, and a flask of Barnaby's soup broth in a sealed container. She had guided pregnant creatures before. She had a plan for everything.
-
-"Ready?" she said, on the morning of departure.
-
-"Ready," said Jo.
-
-"Ready," said Mary, settling into the sled's passenger seat with the careful dignity of someone carrying something very important.
-
-"Good," said Miri. "I'll set a pace that's smooth, not fast. We'll reach the midpoint hut by afternoon."
+Maple Moose settled in the sled, one hoof on her round belly. "Hollyberry Bend, before our calf comes."
 
 ---
 
-The first day was beautiful and hard.
+The first day was beautiful. The pines were draped in crystal, and the light lay low and gold.
 
-Beautiful because Frostpeak in midwinter was always beautiful — the snow deep and white, the trees draped in crystal, the light coming low and gold across the ridges. Hard because the census route was long and some of the passes were narrow, and the sled was heavy, and Jo pulled steadily through all of it without complaint, his great moose strength turning the difficult parts into merely effortful ones.
+"The east ridge looks warm," said Maple, "like the whole mountain is made of honey."
 
-Mary watched the landscape and told Jo what she saw, which was her way of traveling — narrating the beauty as they moved through it, so the journey became a kind of story.
+"It looks like hard work from here," puffed Jasper. But he was smiling.
 
-"The light is hitting the east ridge," she said. "It looks like the whole mountain is made of something warm."
+His antlers caught a snowy branch. Whumf. A whole branch of snow landed on his head.
 
-"It looks like hard work from here," said Jo. But he was smiling.
-
-Miri checked her maps and her pace and her route markers, and at one point detoured around a patch of icy crust that looked fine but felt wrong underfoot — ten years of instinct telling her to take the longer way — and it was right, because when they returned to the main path the ice patch had a crack in it that would have been bad news for the sled runners.
-
-They reached the midpoint hut by mid-afternoon.
-
-The hut keeper, an ancient lynx named Sylvester, took one look at Mary and produced extra blankets from somewhere in the back and put the largest kettle on the fire.
-
-"How far along?" he said.
-
-"Three weeks, approximately," said Mary.
-
-Sylvester made a sound that was not quite worry and not quite calm. "We'll see you're well rested."
-
-He fed them soup and showed them the warmest corner of the hut and turned the fire up higher than it usually went, and said nothing else about it, which was the correct amount of fuss.
+Miri led them the long way round a shiny patch. Behind them, it cracked. Crick-crack. Good choice.
 
 ---
 
-The second day was harder.
+That evening they reached the midpoint hut, where Sylvester the old lynx kept a kettle singing.
 
-A front had moved in overnight — not a storm, just a cold that made everything stiffer and the snow harder and the sky a deep flat grey. Miri was up at dawn checking the route and adjusting her plan: slower pace, more rest stops, a different line through the upper pass that was longer but kinder on the sled.
+He took one look at Maple and pulled out blankets. Then more blankets. Then even more.
 
-Jo pulled. Mary rested and watched and narrated the grey beauty of the cloud-sky. Miri checked her maps every half hour.
+Soon all that showed of Maple were two soft ears and a happy sigh.
 
-They came down into Bethlehem Bend in the early afternoon, the grey sky breaking just enough to let in a long shaft of gold light that lay across the settlement like a welcome.
+"Rest," said Sylvester, and turned the fire up. That was exactly the right amount of fuss.
 
-The census office was small and warm and run by a cheerful hedgehog named Toll who stamped their names in the ledger with great satisfaction.
-
-"You made it," said Toll. "Just the two of you?"
-
-"Three, soon," said Mary, and Toll's expression did something very warm.
-
-"Well then," said Toll. "We'd better make sure you're well looked after until you can safely travel back."
-
-The settlement of Bethlehem Bend was not large, but it was the kind of place that took care of those who arrived in need. A family gave them a warm room — the best room, the one with the low stone hearth and the good, thick walls. Sylvester's brother, who lived in Bethlehem Bend, arrived the next morning with extra firewood, unbidden.
-
-Miri Marmot stayed for two days to make sure the return journey would be possible. She sat in the evenings with the fire and her maps and her flask of broth, quiet and thorough, planning the way home.
-
-"Will it be safe?" said Jo, on the second evening, meaning the return.
-
-"I've gotten every client home," said Miri. "All of them. I don't plan to change that now."
-
-"It might be three of us instead of two."
-
-Miri looked at the fire. "I brought extra blankets," she said. "Just in case."
-
-She had, of course. She'd packed them at the start.
-
-Some journeys ask more than you expect. But when you go step by step, with good companions, in the direction of something important — you find you can take the steps.
+Jasper dozed off sitting up, his antlers propped against the wall like a coat rack.
 
 ---
 
+The next morning, a cold grey front rolled over the passes. The snow went hard and squeaky.
+
+Jasper pulled and pulled. His breath puffed out in big clouds. Step. Step. Step.
+
+Out of the cold bounded the Catbus, a long grinning orange cat with twelve furry legs.
+
+A furry door opened in the Catbus's side. Purrrr. "A lift!" cried Miri. "Hop in!"
+
+In hopped Miri, Maple and Jasper. Then a dozen lemmings. Then three hares and a puffin family.
+
+The Catbus was stuffed so full its cheeks puffed out, whiskers squished against the windows.
+
+It bounded over the treetops, purring like an engine, and landed in a completely different village.
+
+The Catbus sat down in the wrong village square, grinning, tail curled, purring very pleased with itself.
+
 ---
 
-## Cozy Landing
+"This," said Miri, brushing lemmings off her hat, "is the wrong village."
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Maple sighed a long, tired sigh. Jasper's ears drooped. Hollyberry Bend was now farther than ever.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Miri dug into her sled. Out came her spare harness, the tiny one. Three of everything.
 
-- **Inspiration:** Journey to Bethlehem — Luke 2:1–5
-- **Theme Check:** Faithful travel
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"Team of TWO!" cried Miri, buckling in beside Jasper, her little legs pedaling like mad.
 
-## Snowy Giggle Check-In
+---
 
-- What made you giggle most in **Story 55: The Census Sled Journey**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Up the long pass they went, a moose and a marmot pulling side by side.
 
-## Fun Theme Checklist (Revision Pass 1)
+Then the grey sky cracked open, and one long shaft of gold light poured down the mountain.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+"Step by step," said Maple softly, "with good friends, toward something important. That's how you get there."
+
+Jasper pulled a little straighter. Miri pedaled a little faster. Squeak, squeak went the snow.
+
+Miri's hat flaps bounced up and down with every step, like two tiny wings.
+
+---
+
+At sunset they came down into Hollyberry Bend, all glowing windows below the Ski Lodge.
+
+The village bell rang once for each traveler as they slid in. Ding. Ding. Ding.
+
+"And one more soon," whispered Maple, patting her round belly.
+
+Miri tucked a blanket over her. "I brought extra," said Miri. "Just in case."
+
+Above the lodge, one bright first star blinked on, as if it had been waiting for them.
+
+---
 
 ## Goodnight Blessing
+May you have good friends on every long road, and a warm place waiting at the end. Step by step, you will get there. Snuggle in now, little traveler, and rest. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy mountain pass on a grey cold day as one long shaft of golden light breaks through the clouds, a tall dark-brown moose with wide antlers and a small round brown marmot in a striped ear-flap hat pulling a wooden sled side by side in matching harnesses, a gentle moose with a round belly wrapped in a green blanket riding in the sled, pines draped in crystal frost. Gold, slate grey, brown and green palette, tender and hopeful.
+2. Character portrait — Miri Marmot: a small round brown marmot with a cream belly, a striped wool hat with ear flaps and a bulging red trail pack, buckled into a tiny sled harness, grinning with determination, little legs mid-step in the snow. Soft storybook lighting, warm brown, red and cream palette, brave and cheerful.
+3. Closing scene — a little snowy village at sunset below a big wooden ski lodge with warm glowing windows, a moose couple and a marmot arriving on a sled, a small village bell on a post, one bright first star above the lodge in a peach and violet sky. Warm amber and violet palette, peaceful and full of wonder.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Census Sled Journey at Bethlehem Bend, featuring Miri Marmot in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for family sled caravan in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Journey to Bethlehem — Luke 2:1–5; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Bethlehem Bend as characters gather for family sled caravan; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Journey to Bethlehem — Luke 2:1–5, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `MIRI` — Miri Marmot: a small round brown marmot with a cream belly, a striped wool hat with ear flaps and a bulging red trail pack; voice: brisk, cheerful, capable.
+  - `MAPLE` — Maple Moose: a gentle brown moose with soft long ears, no antlers, a round expecting belly and a woven green blanket over her back; voice: soft, warm, wondering.
+  - `JASPER` — Jasper Moose: a tall sturdy dark-brown moose with wide flat antlers and a leather sled harness over his shoulders; voice: low, steady, wry.
+  - `SYLVESTER` — Sylvester: an old silver lynx with tufted ears, long white whiskers and a patched brown cardigan; voice: creaky, kind, brief.
+  - `CATBUS` — the Catbus: a long grinning orange tabby cat shaped like a bus with headlight eyes, twelve furry legs, window openings along its sides and a fluffy tail; voice: a purring engine, no words.
+- **Scenes:**
+  1. Miri's snowy sled yard on a bright winter morning: a wooden sled piled high with blankets and bundles, a moose harness, pines.
+  2. The mountain trail on the first day: pines draped in crystal frost, low golden light, a shiny ice patch beside the path.
+  3. The midpoint hut in the evening: a small log hut, a singing kettle on the fire, piles and piles of blankets.
+  4. The high pass on a cold grey morning: hard squeaky snow, low flat clouds, then the orange twelve-legged Catbus bounding over the treetops, stuffed with passengers, into a different little village square.
+  5. The wrong village square on a grey day, the sled beside the trail out, a tiny spare harness.
+  6. The long upper pass as the grey sky breaks and one shaft of gold light pours down the mountain.
+  7. Hollyberry Bend at sunset: a little snowy village of glowing windows below the big Ski Lodge, a bell on a post, one bright first star.
+- **Cameo shot:** beats 19–24, scene 4; speaks: no
+- **Budget:** 622 narrated words · 38 beats · 7 scenes · est. 4:34

@@ -1,132 +1,131 @@
 # Story 76: The Cross on Calvary Hill
-### *Inspired by Crucifixion — Luke 23*
-**Characters:** Cal Caribou, Cleo Coldwater  
-**Setting:** Frostpeak Valley, Calvary Hill  
+
+**Main Character:** Cal Caribou, a tall gentle caribou with great branching antlers and a red woolly blanket
+**Guest Characters:** Cleo Coldwater; Willa Wobble; Nora Snowmane
+**Bible Inspiration:** Crucifixion (Luke 23)
+**Setting:** Calvary Hill, a quiet slope with one tall evergreen at the top, on a golden late afternoon into a lantern-lit evening
 **Theme:** Self-giving love
+**Snow Spotlight:** **evergreen** — a tree that stays green all winter
 
 ---
 
-## Opening Wink
+On top of Calvary Hill stood one tall **evergreen** — a tree that stays green all winter.
 
-Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
+Its two longest branches stretched out wide, like arms held open for a hug.
 
-## The Story
+Cal Caribou stood beneath it, tall and gentle, with great branching antlers and a red woolly blanket.
 
-There is a run in Frostpeak Valley called the Calvary Hill descent, and every year on the last Saturday before the big thaw, the valley holds a quiet ski.
+A clump of snow slid off a branch and plopped onto his antlers, like a tall white hat.
 
-No competition. No racing. No banners. Just a slow, careful descent of the hill together, in the late afternoon, when the light comes in low and gold and everything is very still. At the bottom, there are lanterns lit. At the bottom, there is cocoa, already warm. At the bottom, there is a pause — a minute, maybe two — when the whole valley stands together in silence before the celebration of spring begins.
-
-**Cal Caribou** had started it.
-
-This was six winters ago now. Not everyone in Frostpeak Valley knew the full story; some had arrived since, some were young. But **Cleo Coldwater** knew, because she had been there, and she had written it down.
+Cleo Coldwater giggled and sketched it quickly. "Hold still, Cal," she said. "That's a good look."
 
 ---
 
-Six winters ago, the valley's winter season had ended badly.
+Every year, just before spring, the whole valley skied down this hill together, slow and quiet.
 
-Not a storm — something harder than that. A failure of the community's warming program for the long-cold months, which meant three families in the north settlement had gone without enough fuel through the worst weeks. They had survived, but it had been close, and when spring came there was a heaviness in the valley that did not lift easily.
+"No racing," said Cal. "Just together. And I'll come last, so everyone gets down safely."
 
-Cal Caribou had been head of the fuel distribution committee.
+Willa Wobble stood at the edge, scarf trembling. It was her very first quiet ski.
 
-He had not failed intentionally. He had made a calculation error — a simple one, the kind that any creature makes — and had not caught it in time, and three families had paid the price of that uncaught error. He had stood before the valley and said this plainly. He had not explained it away or softened it. He had said: *I made a mistake. I am sorry. I should have caught it. I didn't.*
+"It's steep," whispered Willa. "What if I get stuck?"
 
-He had then spent the remaining weeks of that season making it right: redistributing from his own supply, coordinating with the valley fund, working seventeen-hour days through the worst of the cold to ensure no family went without again.
-
-It cost him the season's competition. It cost him the chairmanship, which he resigned. It cost him some friendships that couldn't bear the weight of what had happened.
-
-What it gave to others was survival, and safety, and the knowledge that someone had taken full account of what they owed.
+Cal bent his long neck down to her. "Then I'll come back for you," he said. "Always."
 
 ---
 
-**Cleo Coldwater** had sketched him through that season. Not the dramatic moments — not the public admission, not the resignation. The quiet ones. Cal in the fuel yard at five in the morning. Cal walking the north settlement path for the fourth time that week to check the deliveries himself. Cal sitting alone on the bench outside the Warming Hut at the end of a long day, looking at the mountain.
+Down they went, one by one, carving slow curves through the golden afternoon light.
 
-She had not intended to show the sketches to anyone.
+Then a big soft snow cloud settled on the hill, like a hen on her nest.
 
-But at the end of that spring, when Cal had suggested the quiet hill descent as a way to mark what the season had cost and what had been found through it — the valley's capacity to hold each other through hard things — she had given the sketches to the community archive, because she thought they should exist somewhere. A record of what self-giving love actually looks like from the outside. Not grand. Not easy. Just present, and continuing, and costing something real.
+The snow fell thick and white. Everything turned the color of milk.
 
----
+Halfway down, at the steepest part, Willa stopped. Her board sank deep. Her scarf drooped.
 
-The quiet ski on Calvary Hill happened every year now.
-
-It was slow and unhurried. You could cry if you needed to, and sometimes creatures did. You could be glad to be there, and most creatures were. At the bottom, the lanterns were always already lit by the time the last skier arrived, and Barnaby always had the cocoa ready, and there was always a minute of silence that felt — even to creatures who hadn't been there six winters ago — like standing in the presence of something worth honoring.
-
-Cal himself always went last. Unhurried, careful, all the way down.
-
-"Why last?" Cleo had asked him once.
-
-"To make sure everyone else got down safely," he said.
-
-She wrote that down too.
+"Cal?" called Willa, very small. "I'm stuck."
 
 ---
 
+At the top, Cal heard her. He pushed down into the deep snow, toward her voice.
+
+The snow came up to his chest. He leaned into it and kept pushing, step after heavy step.
+
+He found Willa and wrapped his own red blanket around her, snug as a burrito.
+
+"Now you're warm," said Cal, though his own fur was frosty white.
+
+He knelt down low. Willa climbed onto his back and held on to his antlers.
+
+"You look like a snowy bush," giggled Willa. "A walking one."
+
 ---
 
-## Cozy Landing
+Farther down, Cleo's teal board was stuck in a drift, and her little lantern had gone out.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Cal held out his own lantern. "Take mine," he said. "Light the way for the others."
 
-## Allegory Fun Alignment (Revision Pass 2)
+Cleo carried it ahead, and its glow made a little golden path through the white.
 
-- **Inspiration:** Crucifixion — Luke 23
-- **Theme Check:** Self-giving love
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+One by one, the others followed the glow down the hill.
 
-## Snowy Giggle Check-In
+Cal came last, slow, through the cold and the dim, carrying Willa all the way.
 
-- What made you giggle most in **Story 76: The Cross on Calvary Hill**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+---
 
-## Fun Theme Checklist (Revision Pass 1)
+At the bottom, Nora Snowmane had the lanterns lit and the cocoa already warm.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Everyone arrived, safe and snowy. Then, at last, out of the white came Cal.
+
+He was frosted from nose to hooves, his antlers heaped with snow, and very tired.
+
+He set Willa down, gentle as a snowflake. Then he smiled.
+
+The whole valley stood together in the lantern light, very still, for one long quiet minute.
+
+---
+
+Cleo looked up from her sketch. "Cal, why do you always go last?" she asked.
+
+"To make sure everyone else gets down safely," said Cal.
+
+"That's love," said Nora softly. "The kind that gives itself away."
+
+Willa unwrapped the red blanket and tucked it back around Cal. It only reached his knees.
+
+---
+
+So everyone added a scarf, until Cal was wrapped up like a stripy present.
+
+Nora handed him the biggest cocoa. He drank it and wore a frothy cocoa mustache.
+
+The snow cloud drifted away, and the last light touched the top of the hill.
+
+Up there, the evergreen stood green and steady, its branches still open wide.
+
+Willa leaned against Cal's warm legs and yawned. "Spring's coming," she whispered.
+
+---
 
 ## Goodnight Blessing
+May you know a love that goes last so you can get home safe, a love that gives itself away. Like the evergreen, it stays all winter long. Rest now, little one, wrapped warm. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — gentle storybook illustration of a quiet snowy hill in a soft white snowfall on a late afternoon: a tall caribou with great branching antlers, frosted white with snow, pushing chest-deep through soft powder with a tiny blue penguin bundled in a red woolly blanket riding on his back, a macaroni penguin ahead carrying a glowing lantern that makes a little golden path, one tall evergreen at the top of the hill with two long branches spread wide, palette of soft white, gold, red and deep green.
+2. Character portrait — Cal Caribou: a tall gentle caribou with warm brown fur, a creamy white neck ruff, great branching antlers and kind dark eyes, a red woolly blanket over his back, a clump of snow sitting on his antlers like a tall white hat, a soft patient smile, warm golden light.
+3. Closing scene — the bottom of a snowy hill in the lantern-lit evening: a tall caribou wrapped in a pile of colorful stripy scarves with a frothy cocoa mustache, a tiny blue penguin leaning sleepily against his legs, a calm polar bear in a blue shawl and a macaroni penguin with a sketch satchel beside him, lanterns glowing, one tall evergreen on the hilltop catching the last light, peaceful hopeful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Cross on Calvary Hill at Calvary Hill, featuring Cal Caribou in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for quiet memorial ski in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Crucifixion — Luke 23; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Calvary Hill as characters gather for quiet memorial ski; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Crucifixion — Luke 23, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `CAL` — Cal Caribou: a tall gentle caribou with warm brown fur, a creamy white neck ruff, great branching antlers and a red woolly blanket over his back; voice: low, patient, kind.
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+- **Scenes:**
+  1. The top of Calvary Hill on a golden late afternoon: one tall evergreen with two long branches spread wide, a caribou with a red blanket beneath it, a penguin sketching.
+  2. The hilltop edge in golden afternoon light: the valley lined up with skis and boards, a tiny blue penguin peering down the steep slope.
+  3. The hillside on a late afternoon: riders carving slow curves, then a big soft snow cloud settling and thick white snow falling.
+  4. The steep middle of the hill in thick soft snowfall: a caribou pushing chest-deep through snow, a tiny penguin wrapped in a red blanket.
+  5. Lower on the hill in the snowfall: a macaroni penguin carrying a glowing lantern, a little golden path through the white, a caribou coming last.
+  6. The bottom of the hill in the lantern-lit evening: lanterns glowing, a cocoa pot, a polar bear in a blue shawl, a snow-frosted caribou arriving.
+  7. The bottom of the hill in the evening: lantern light, a sketch satchel, a red blanket reaching only to the caribou's knees.
+  8. The bottom of the hill in the evening as the snow cloud drifts away: a caribou wrapped in stripy scarves, the evergreen on the hilltop catching the last light.
+- **Budget:** 604 narrated words · 40 beats · 8 scenes · est. 4:29

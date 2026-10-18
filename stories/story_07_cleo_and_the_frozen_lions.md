@@ -1,207 +1,136 @@
 # Story 7: Cleo and the Frozen Lions
-### *Inspired by Daniel in the Lions' Den — Daniel 6*
-**Characters:** Cleo Coldwater, Magnus Meltsworth, the Valley Council
-**Setting:** The Glacier Den, Starwatch Cliff
+
+**Main Character:** Cleo Coldwater
+**Guest Characters:** Vole, a tiny bossy rule-keeper; Magnus Meltsworth; the ice-lions, two huge fluffy snow leopards
+**Bible Inspiration:** Daniel in the Lions' Den (Daniel 6)
+**Setting:** Starwatch Cliff at sunset and the Glacier Den, a blue ice cave behind an icefall
 **Theme:** Courage to stay true to who you are; integrity when it costs something
+**Snow Spotlight:** **icefall** — a frozen waterfall of ice blocks
+**Cameo:** Po (Kung Fu Panda) — crashes through the icefall to calm the ice-lions with kung fu, and ends up squished in their cuddle pile
 
 ---
 
-> *Settle in, little one. This is a story about a penguin who wouldn't stop being herself — and why that mattered more than anything.*
+Every sunset, Cleo Coldwater climbed Starwatch Cliff with her sketch satchel, to draw and say thank you.
+
+Thank you for the pink peaks. Thank you for the purple shadows. Thank you for the... ACHOO!
+
+Her drawing blew away and slapped flat across the face of Magnus Meltsworth, climbing up behind her.
+
+"Lovely," said Magnus, through the paper. "Very detailed. I can see right through it."
+
+"Sunset is my favorite part of every day," said Cleo, giggling. "I'll come here forever."
 
 ---
 
-## Opening Wink
+The next morning, a very small vole hopped onto a snowy stump and rang a tiny bell. Ding!
 
+"I am Vole, Keeper of Rules," said Vole, puffing himself up to the size of a muffin.
 
-*Revision Pass 3 Spark:* A sleepy arctic fox blinked twice, decided everyone was brave, and curled back into a snowball nap.
+"New rule! No more cliff-sitting. No more doodling. And absolutely NO more sunset-watching!"
 
-Cleo brought courage, a sketchbook, and exactly zero interest in pretending to be someone she isn’t.
+Magnus raised one bushy eyebrow. "Sunset-watching? Who does that bother?" said Magnus.
 
-## The Story
+"Rule-breakers go to the Glacier Den," said Vole, glaring right at Cleo. "The deep, dark one."
 
-Cleo Coldwater had a habit.
-
-Every evening, exactly at sunset, she would climb to Starwatch Cliff, open her sketchbook, and spend one quiet hour drawing what she had seen and giving thanks for the beauty of it. She had done this every day for as long as she could remember. It was her most important habit. It was the center of who she was.
-
-She didn't make a fuss about it. She didn't announce it. She just went.
+Cleo's golden plumes drooped, and her little blue paint smudge suddenly looked very small.
 
 ---
 
-The trouble started with the Valley Council.
+That sunset, Cleo stood at the bottom of Starwatch Cliff for a long, long moment.
 
-The Valley Council was made up of five animals who made decisions about valley life: Bjorn Bigpaws (who took it very seriously), two glacier foxes (who were mainly there for the snacks), a snow owl named Reginald (who was asleep for approximately 40% of every meeting), and Vole — a very small, very ambitious vole who had recently decided he was extremely important.
+Then she climbed it, sat in her usual spot, opened her satchel, and began to draw.
 
-Vole did not like Cleo.
+Behind a snowy rock, a tiny pair of ears popped up. Then a tiny bell. Ding.
 
-Specifically, Vole did not like the way Cleo was so clearly loved by everyone in the valley. Every time she passed through, animals stopped to look at her sketches and say warm things. Children wanted to sit beside her. Even Bjorn — who admired very few things besides his own skiing form — had been heard to say she was "extraordinary."
+"CAUGHT YOU!" squeaked Vole, bouncing so hard he sank into the snow up to his whiskers.
 
-Vole did not like being next to extraordinary.
-
-So Vole proposed a new rule.
-
-"The Valley Efficiency Proclamation," he called it, reading from a scroll he had written himself, "states that all personal habits which are *not* officially approved activities shall be ceased immediately, including but not limited to: unauthorized cliff-sitting, unauthorized sketchbook usage during designated productive hours, and — " a tiny pause — "unauthorized sunset observance."
-
-Bjorn raised one large eyebrow. "Unauthorized sunset observance?"
-
-"*Very* disruptive," said Vole firmly.
-
-"To whom?"
-
-"To *order*," said Vole.
-
-Bjorn looked at the glaciers foxes. The glacier foxes shrugged and ate a fish cracker. Reginald snored. And the proclamation, somehow, passed.
-
-The word came to Cleo like a pebble into a still pond: *You must stop.*
-
-She held the message for a long time. She read it. She thought about it.
-
-Then, at sunset, she climbed to Starwatch Cliff, opened her sketchbook, and began to draw.
+"I know," said Cleo gently. "But this is who I am." And she finished her drawing first.
 
 ---
 
-It did not take long for Vole to find out.
+That night, Cleo went into the Glacier Den, behind an **icefall** — a frozen waterfall of ice blocks.
 
-He had, he was very pleased to report to the full Council, been conducting *monitoring activities*. He had personally witnessed Cleo at the cliff. He demanded consequences.
+In the shadows, two enormous furry shapes lifted their heads. Four golden eyes blinked.
 
-The consequences, as determined by the Proclamation, were three days in the Glacier Den.
+The ice-lions padded closer, tails swishing. A deep rumble filled the cave. Then a bigger rumble.
 
-The Glacier Den was a deep natural cave in the ice on the north side of the mountain, and it was not dangerous, exactly, but it was cold and dark and not very fun. More relevantly: it was home to the Ice Lions — two large, old, sleepy snow leopards who were called "lions" because they were the largest cats in the valley and had impressively fluffy fur and made everyone slightly nervous.
+Cleo's flippers trembled. Then she opened her satchel, and took out her brush.
 
-Their names were Rebus and Clementine, and they were mostly interested in napping.
+"Hello," whispered Cleo. "May I draw you? You have truly magnificent whiskers."
 
-Cleo walked into the Glacier Den with her sketchbook under her wing.
-
----
-
-Magnus Meltsworth watched all of this from the slope above with the expression of a bear who has seen everything go wrong and is personally offended on behalf of rightness.
-
-*Fine,* he thought. *But I'm only doing this once.*
-
-He spent the night at the entrance of the Glacier Den. He didn't go in — the rules said nobody could enter — but he sat on his battered old wooden skis in the dark with his arms crossed and his grumpy face pointed at the cave entrance in case anything went wrong.
-
-Nothing went wrong.
-
-In the morning, when the cave entrance was unsealed, Magnus was the first one there.
-
-"Cleo," he called into the dark.
-
-A beat of silence.
-
-Then: *"Every slope tells a story."*
-
-And out came Cleo Coldwater, golden feathers bright, lavender scarf — wait, that was Willa; Cleo's sketchbook, held up — open to a new page.
-
-She had spent the night drawing the Ice Lions.
-
-Rebus was asleep in the background, enormous and rumpled. Clementine was curled in the foreground, one paw over her nose. They were both rendered in extraordinary precise loving detail, every whisker, every fold of thick fur.
-
-"They're beautiful," Cleo said simply. "I've never drawn a snow leopard before. I didn't want to waste the opportunity."
-
-Magnus looked at the drawing for a long moment.
-
-"Extraordinary," he said, in a voice very much like Bjorn's voice when Bjorn said it, and he would deny this forever.
+The ice-lions looked at each other, astonished. Their whiskers twitched with pride.
 
 ---
 
-The Valley Council reconvened.
+CRASH! Through the icefall tumbled a big round giant panda in kung-fu shorts. It was Po!
 
-Bjorn had spent the night not sleeping and had arrived to the meeting with his thermos and a very specific expression.
+"Fear not, tiny bird! I shall calm the beasts with kung fu!" cried Po.
 
-"The Proclamation," he said, "was foolish. It targeted one animal for being who she is. We will not do this again." He looked at Vole. "Furthermore, I would like to see the sketches."
+He struck a pose. He kicked. He chopped. He wobbled on one foot and flopped. Whump.
 
-Vole opened his mouth.
+The ice-lions sniffed him. Then they flopped down on top of him, purring like two snowplows.
 
-Bjorn raised one very large paw. "That was not a question."
+"Okay," said Po, squished in the middle of the fluffy pile. "This is also kung fu. Cuddle fu."
 
----
-
-The Proclamation was repealed.
-
-And every evening after that, at sunset, Cleo climbed to Starwatch Cliff with her sketchbook, and she was never alone — because someone always seemed to find their way up there too, to sit beside her and watch the colors change, and she never minded, and the valley was better for it.
-
-She drew everything.
-
-She always would.
+Po sighed a huge happy sigh and fell asleep right there, a panda sandwich with snow-leopard bread.
 
 ---
 
-## Cozy Landing
+Outside, Magnus sat all night at the cave mouth on his ancient planks, arms folded, keeping watch.
 
-Being true to who you are may feel lonely for a moment, but it fills the night with a courage that glows.
+"Fine," said Magnus to the moon. "But this is my one noble act for the week."
 
-## Allegory Fun Alignment (Revision Pass 2)
+From inside came a chorus of happy snores. Magnus decided to ask no questions.
 
-- **Inspiration:** Daniel in the lions' den
-- **Theme Check:** Stay true even in a scary room.
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (penguin wipeout save, seal applause, narwhal cameo, etc.).
+---
 
-## Snowy Giggle Check-In
+In the morning, Magnus called into the blue cave. "Cleo?" said Magnus.
 
-- What was the silliest moment in **7: Cleo and the Frozen Lions**?
-- Which character would you want beside you on a snowy adventure tonight?
-- If you could add one funny winter creature to this story (narwhal, seal, puffin, arctic fox, etc.), who would it be and what chaos would they cause?
+"Every slope tells a story!" called Cleo, and out she hopped, plumes bright, satchel full.
 
-## Fun Theme Checklist (Revision Pass 1)
+She held up a new drawing: two ice-lions curled together, every whisker magnificent.
 
-- ✅ Theme core: **Courage under pressure**
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Vole's tiny jaw dropped. His tiny bell dropped too. Ding.
+
+"Brave is staying who you are," said Cleo kindly, "even when it costs you something."
+
+"That rule is melted," said Magnus. "Starting now." And Vole, very slowly, nodded.
+
+---
+
+That sunset, Cleo climbed Starwatch Cliff again. This time, she had company.
+
+Magnus sat on one side. On the other sat Vole, holding a tiny brush, tongue poking out.
+
+Vole's first drawing was a lopsided bell. Cleo said it was the finest bell she had ever seen.
+
+The sky went pink, then purple, and three friends said thank you, very quietly, together.
+
+---
 
 ## Goodnight Blessing
+May you have the courage to stay true, even when it's hard. You are loved for exactly who you are. Rest now, and let your heart say thank you for today. Goodnight.
 
-*Close your eyes, true one.*
-*Stay true to who you are,*
-*even when someone tells you to be less.*
-*The things that make you *you* —*
-*the ways you see, the ways you love,*
-*the habits that keep your heart alive —*
-*those are worth protecting.*
-*Nobody can take who you truly are.*
-*Goodnight. You are worth drawing.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a glowing blue ice cave at night behind a tall frozen waterfall of ice blocks: a big round giant panda in loose brown kung-fu shorts squished happily under two huge fluffy snow leopards in a purring cuddle pile, while a macaroni penguin with a sweep of golden-orange head plumes and a blue paint smudge on one flipper sits nearby drawing them with a brush. Deep ice blue, cream and gold, cozy and silly.
+2. Character portrait — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines, sitting on a snowy cliff at sunset with a brush raised, calm and brave. Soft storybook lighting, pink and purple sunset sky.
+3. Closing scene — a snowy clifftop at sunset: a macaroni penguin, a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, and a tiny brown vole holding a tiny brush sitting together in a row watching the sky turn pink and purple, a little drawing of a lopsided bell beside them. Warm pink, purple and gold, gentle and peaceful.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**
-> A macaroni penguin with golden feathers sits in a blue-lit ice cave, sketchbook open and glowing with warm light. On either side of her, two enormous snow leopards sleep — massive, fluffy, completely unmenacing. She draws them with calm focus. Deep blue cave walls, soft light from the sketchbook page. Style: intimate, luminous, slightly magical — a tiny figure of warmth surrounded by sleeping greatness.
-
-**Scene 1 — Vole's Proclamation:**
-> The Valley Council meeting: a large polar bear looking skeptical, a snow owl asleep, two foxes eating crackers, and one extremely self-important vole holding a long scroll and pointing at a clause. Style: warm satire, comedic expressions, slightly absurd officialness.
-
-**Scene 2 — Cleo Climbs Anyway:**
-> Sunset on the mountain path to Starwatch Cliff. Cleo walks up with sketchbook under her wing and golden feathers catching the light. Her expression: calm, decided, completely at peace. The sky behind her is orange and purple and glorious. Style: quiet defiance depicted as perfect peace — the most serene image in the story.
-
-**Scene 3 — Magnus at the Door:**
-> Night. The Glacier Den entrance is sealed with ice. Magnus Meltsworth sits outside on his battered wooden skis, arms crossed, determined grumpy face pointed at the cave. Stars above. Darkness. He is a very large bear being stubbornly present. Style: midnight blue tones, one warm lantern, a loyalty that needs no words.
-
----
-
-## Video Prompts
-
-**The Council Scene:**
-> A slightly comedic sequence of the Valley Council meeting. Vole's dramatic scroll unrolling. Bjorn's single raised eyebrow. The foxes not paying attention. The owl sleeping. The Proclamation passing to faint ridiculous fanfare from Vole. Then: CUT TO Cleo receiving the message. She reads it. Considers. Puts it down. Picks up her sketchbook. Walks toward the cliff. Music: from pompous comedy → quiet, determined piano.
-
-**Inside the Den:**
-> We see the interior of the cave: cold blue walls. Cleo enters and stops. The Ice Lions are vast and sleepy. They open one eye each. They assess her. They close their eyes. A pause. Then Cleo sits down, opens her sketchbook, and begins to draw. Close-up on the paper: Clementine's whiskers appearing in precise pencil lines. Music: gentle wonder, almost reverential.
-
-**Morning Release:**
-> Dawn at the cave entrance. Magnus stands. The ice seal cracks. Silence. Then: "Cleo." Then: the sound of sketching — still from inside. Then Cleo appears, golden feathers catching first light, sketchbook raised to show the sleeping leopards. Magnus looks at it. Long beat. "Extraordinary." He says it quietly, looking away, pretending he didn't. Music: warm sunrise strings. Fade to full morning over the valley.
-
----
-
-*Goodnight. Draw something beautiful in your dreams.*
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-Use these add-ons with every image/video prompt in this story to keep visuals consistent and lively.
-
-- **Character Lock:** Keep **Cleo + Magnus** visually consistent across shots (same outfit colors, board/ski design, and size relationships).
-- **Style Lock:** cozy storybook fantasy, soft volumetric snowfall, aurora glow, warm rim-light, expressive faces, playful motion arcs.
-- **Camera Mix:** include at least one **wide establishing shot**, one **medium character performance shot**, and one **low-angle action shot**.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, joyful group reactions.
-- **Kid-Safe Tone:** wonder + comedy, never frightening; challenges feel adventurous, not scary.
-- **Negative Prompt (optional):** no horror, no photoreal harshness, no gloomy desaturated palette, no weapons, no realistic peril.
-
+## Animation Notes
+- **Cast:**
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `VOLE` — Vole: a tiny round brown vole with a pink nose, puffed-up cheeks and a tiny silver hand-bell on a ribbon; voice: squeaky, bossy, proud.
+  - `ICELIONS` — the ice-lions: two huge fluffy pale-grey snow leopards with dark rosette spots, long thick tails and golden eyes; voice: deep purring rumbles, no words.
+  - `PO` — Po (Kung Fu Panda): a big round giant panda in loose brown kung-fu shorts and black sash-wrapped shoes, belly first; voice: excited, goofy, "Skadoosh!".
+- **Scenes:**
+  1. Starwatch Cliff at sunset: a snowy ledge, pink peaks and purple shadows, a sketch satchel and a drawing blowing away.
+  2. The valley square on a bright morning: a snowy stump, a tiny vole with a tiny bell, friends gathered.
+  3. Starwatch Cliff at sunset again: the snowy ledge, a rock with a tiny vole peeking out.
+  4. The Glacier Den at night: a deep blue ice cave behind a tall frozen waterfall of ice blocks, two big snow leopards in the shadows.
+  5. Inside the Glacier Den at night: the icefall broken open, a giant panda in a fluffy snow-leopard cuddle pile.
+  6. The cave mouth at night under the moon: a grumpy old polar bear on wooden ski planks keeping watch.
+  7. The cave mouth on a bright morning: the icefall glittering, a new drawing held up.
+  8. Starwatch Cliff at sunset: three friends sitting in a row, the sky turning pink and purple.
+- **Cameo shot:** beats 23–28, scene 5; speaks: yes
+- **Budget:** 650 narrated words · 41 beats · 8 scenes · est. 4:48

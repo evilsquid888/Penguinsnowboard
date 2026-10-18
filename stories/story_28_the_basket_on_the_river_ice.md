@@ -1,202 +1,133 @@
 # Story 28: The Basket on the River Ice
-### *Inspired by Baby Moses — Exodus 2*
-**Characters:** Nora Snowmane, Mina Muskrat, Willa Wobble  
-**Setting:** Frostpeak Valley, Riverglass Channel  
+
+**Main Character:** Mina Muskrat
+**Guest Characters:** Willa Wobble; Nora Snowmane; Pip, a tiny penguin chick
+**Bible Inspiration:** Baby Moses (Exodus 2)
+**Setting:** Riverglass Channel, a frozen river winding through snowy pines with a dark open lead of water down its middle, on a blue-gray winter morning
 **Theme:** Gentle courage and protection
+**Snow Spotlight:** **ice floe** — a flat sheet of ice floating on open water
+**Cameo:** Ponyo — rides a wave of big-eyed fish under the ice and bumps the drifting basket even faster downstream
 
 ---
 
-## Opening Wink
+Early one blue-gray morning, Mina Muskrat skated slow, lazy loops on the Riverglass Channel. Shhhk. Shhhk.
 
-Some treasures wash up on shore. Some float down a frozen river in a birch-bark basket. Tonight, Frostpeak Valley finds the best treasure of all.
+She tried one fancy twirl. Her tail tangled round her skates, and she sat down. Bump.
 
-## The Story
+Down the middle of the channel ran a dark ribbon of open water, steaming in the cold.
 
-The morning started the way all important mornings do in Frostpeak Valley -- quietly.
+On it drifted an **ice floe** — a flat sheet of floating ice. And on it, a basket.
 
-Mina Muskrat was out early on the Riverglass Channel, skating slow, lazy loops in the blue-gray dawn. Mina was not a fast skater or a fancy one. She just liked the sound her blades made on the ice -- *shhhk, shhhk, shhhk* -- like the river was whispering secrets meant only for her.
+A little birch-bark basket, lined with moss. Inside, wrapped in blue, a tiny gray chick went peep, peep.
 
-The channel wound through the heart of the valley like a silver ribbon, frozen solid in winter but still moving underneath, a secret current murmuring below the glass. Frost ferns grew along the banks, and the pine trees on either side were so heavy with snow they looked like old grandmothers in white shawls, hunched and wise.
+"Oh my whiskers," breathed Mina. Then, because some things need saying twice, "Oh my WHISKERS."
 
-Mina was mid-loop when she saw it.
-
-Something was drifting along the edge of the ice where the channel narrowed and the current pushed slush up against the banks. It was a basket -- a little birch-bark basket, round as a soup bowl, lined with what looked like the softest moss in the valley. And inside the basket, wrapped in a tiny blue blanket, was a penguin chick.
-
-Mina stopped so fast her skates threw up a spray of ice crystals.
-
-"Oh my whiskers," she breathed.
-
-The chick was impossibly small -- no bigger than Mina's two paws held together. Its downy feathers were still baby-gray, and its eyes were closed, and it was making the tiniest sound Mina had ever heard, a little *peep peep peep* that was more vibration than voice, like a teacup trying to sing.
-
-"Oh my *whiskers*," Mina said again, because some situations require saying it twice.
-
-She knelt on the ice and very, very carefully lifted the basket out of the slush. The chick's eyes opened -- two bright dark beads that looked up at Mina with an expression of absolute trust, as if floating down an icy river in a basket was a perfectly normal way to spend a morning and Mina was exactly the person it had been expecting to meet.
-
-"Where did you come from, little one?" Mina whispered.
-
-The chick peeped.
-
-Mina tucked the basket inside her coat, pressing it against her warm belly, and skated as fast as her legs could carry her toward the lodge.
-
-She burst through the door of the cocoa lodge just as Nora Snowmane was settling her enormous polar-bear frame into her favorite chair by the fire. Herschel was behind the counter, grinding cocoa beans. Willa Wobble was studying a map in the corner, her tiny blue-penguin body almost hidden behind the paper.
-
-"I found something," Mina panted. "On the river ice. In a basket."
-
-She opened her coat, and the chick peeped.
-
-Every head in the lodge turned.
-
-"Oh," said Nora Snowmane, and her voice went soft as fresh snowfall. The great polar bear rose from her chair and crossed the room in two steps, and when she looked down into the basket, something shifted in her face -- something deep and old and fierce and tender all at once, like a lantern being lit inside her chest.
-
-"A baby," Nora whispered. "A little penguin baby."
-
-"Who would put a baby in a basket on the river?" Willa asked, climbing onto a stool to see. Her round eyes went wide behind her spectacles. "Oh, it's so *small*."
-
-"Maybe someone who couldn't keep it safe themselves," Herschel said quietly from behind the counter. The old walrus set down his cocoa grinder and came around to look. "Sometimes the bravest thing a parent can do is trust that someone else will find what they love most."
-
-They all stood there for a moment, looking at the tiny chick in its birch-bark boat, and the lodge was very quiet except for the crackle of the fire and the soft *peep peep peep* of a brand-new life asking for warmth.
-
-"It needs milk," said Nora. "Warm milk with a drop of honey. And a proper blanket. And a name."
-
-"I have extra blankets in the back," Herschel offered, already moving.
-
-"I can make a formula," said Mina. "My aunt taught me -- warm milk, a pinch of ground fish meal, a tiny bit of mashed berry for sweetness."
-
-"And I," said Willa, pushing her spectacles up her beak, "will check the records to see if any families upriver have reported a missing chick. Just in case."
-
-They worked together like a team that had been doing this forever. Mina heated milk on Herschel's stove, testing the temperature on her wrist the way her grandmother had taught her. Herschel produced blankets so soft they might have been made from clouds. Willa sent messages upriver by way of the mail-hawk network. And Nora -- Nora simply held the baby.
-
-She held it against her broad, warm chest, where her heartbeat was steady and slow as a drum. The chick stopped peeping almost immediately. It nuzzled into her fur, found a warm spot between her paws, and let out a sigh so tiny it was basically just a thought.
-
-"There now," Nora murmured. "There now, little one. You're safe."
-
-By midmorning, word had spread through the valley. Piper Paddlefoot showed up with a pair of the tiniest booties anyone had ever seen -- "I knitted them last winter and never knew why," she said, looking amazed. Barnaby arrived with a basket of fish crackers and the announcement that he was "available for uncle duty, effective immediately." Cleo came with her paints and quietly began working on a portrait of the chick, capturing the exact shade of its downy fuzz.
-
-Finnegan burst through the door last, covered in snow, one ski on and one ski missing. "I heard there's a baby! Is it true? Can I hold it? I promise I won't drop it. I only drop things that aren't alive. Usually."
-
-"Maybe later, Finnegan," Nora said gently.
-
-"Fair," said Finnegan.
-
-As the day went on, Willa's messages came back one by one. No one upriver had reported a missing chick. No one downstream either. Wherever this little penguin had come from, the trail had vanished like footprints in a blizzard.
-
-"What do we do?" Mina asked, sitting by the fire with her skates still on.
-
-Nora looked down at the chick sleeping in her arms. It had one tiny flipper wrapped around her claw, holding on with a grip that seemed impossible for something so small.
-
-"We keep it," Nora said. Not loudly. Not with drama. Just the way you'd say *the sun is up* or *the snow is falling*. A fact. A certainty. A thing that was already true.
-
-"Are you sure?" Willa asked. "You already look after Teddy and Tilda. That's a lot of cubs and chicks for one bear."
-
-Nora smiled. "My heart has room. It always has room."
-
-"What about a name?" Piper asked.
-
-Everyone started talking at once.
-
-"Snowflake!" suggested Finnegan.
-
-"River!" offered Mina.
-
-"Bartholomew!" said Barnaby. Everyone looked at him. "What? It's a distinguished name."
-
-"How about Pip?" said Willa quietly.
-
-The room went still. The chick made a sound -- not quite a peep, more like a *pip* -- and everyone laughed.
-
-"Pip," said Nora, testing the word. "Pip Snowmane."
-
-The chick opened one eye, looked directly at Nora, and pipped again, louder this time, as if to say: *Yes, that's me. That's my name. Can I go back to sleep now?*
-
-And so Pip Snowmane came to Frostpeak Valley -- not by the slopes or the sky or the well-worn trails, but by the water, in a birch-bark basket lined with moss, carried by a current that knew exactly where it was going even if nobody else did.
-
-That evening, the whole valley gathered at the lodge. Herschel made his best cocoa -- the recipe with the cinnamon and the tiny marshmallows shaped like stars. Teddy and Tilda Powderpuff sat on either side of their mother, peering at the new arrival with enormous eyes.
-
-"It's very small," said Teddy.
-
-"It's very loud," said Tilda, as Pip let out a mighty peep.
-
-"It's very ours," said Nora.
-
-Bjorn raised his mug. "To Pip," he said. "May the valley always be your home."
-
-"To Mina," added Herschel, "who was skating at just the right place at just the right time."
-
-Mina blushed so hard her whiskers trembled.
-
-Outside, the Riverglass Channel glinted in the starlight, still and silver, keeping its secrets under the ice. And in Nora Snowmane's arms, wrapped in the softest blanket in the valley, Pip Snowmane slept the deep, perfect sleep of someone who has been found by exactly the right family at exactly the right time.
-
-Willa Wobble wrote one last line in her notebook before closing it for the night: *Sometimes the river knows things we don't. Trust the current.*
-
-Then she finished her cocoa, climbed down from her stool, and waddled home through the softly falling snow.
+"I have to reach that baby," said Mina, "before the river carries it away!"
 
 ---
 
-## Cozy Landing
+The floe drifted faster. Mina skated after it, shhk-shhk-shhk, as fast as her short legs would go.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+She lunged for the basket, missed, and slid past on her tummy like a furry hockey puck.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Along the snowy bank came Willa Wobble on her tiny purple board, scarf trailing like a kite tail.
 
-- **Inspiration:** Baby Moses — Exodus 2
-- **Theme Check:** Gentle courage and protection
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"Mina! I'll follow along the bank!" called Willa. "Keep your eyes on the basket!"
 
-## Snowy Giggle Check-In
+Mina scrambled up, whiskers trembling. The basket bobbed on, peeping.
 
-- What made you giggle most in **Story 28: The Basket on the River Ice**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+---
 
-## Fun Theme Checklist (Revision Pass 1)
+Then the ice under Mina's skates glowed. Below it, a wave of big-eyed fish came surging.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Up burst Ponyo, small and red-haired in a red dress, riding the fish wave.
+
+"Ponyo loves babies!" squealed Ponyo, and her wave bumped the floe. Bonk.
+
+The floe shot downstream like a sled on a hill. The basket bobbed. The chick peeped happily.
+
+"No, no, slower, please!" wailed Mina, skating so hard her tail stuck straight out.
+
+Ponyo waved from the top of her fish wave and sank back under the ice, giggling.
+
+---
+
+Ahead, the channel bent sharply around a snowy point. The floe was heading straight for it.
+
+Mina's knees wobbled. "I'm not fast. I'm not fancy. I'm only a muskrat."
+
+"Brave doesn't have to be loud," called Willa from the bank. "It just keeps going."
+
+Mina took one breath. Then she skated faster than she'd ever skated. SHHK! SHHK! SHHK!
+
+She flopped flat at the very edge of the ice and stretched out her long tail.
+
+Her tail curled round the handle. She pulled, gentle as a whisper, and the basket slid ashore.
+
+The chick blinked up with two bright bead eyes, and peeped a tiny thank you.
+
+---
+
+Mina tucked the basket under her coat and burst through the Ski Lodge door, panting.
+
+By the fire sat Nora Snowmane, a big polar bear in a blue shawl, sipping cocoa.
+
+"I found a baby," gasped Mina. "On the river. In a basket."
+
+Nora rose, and her face went soft as fresh snowfall. "Oh," she whispered. "A little one."
+
+"Who would send a baby down the river?" asked Willa, hopping onto a stool to see.
+
+"Someone who trusted the river to carry it to someone kind," said Nora softly.
+
+Nora held the chick against her warm fur. It nuzzled in, sighed a tiny sigh, and went quiet.
+
+---
+
+"It needs a name," said Willa.
+
+"Snowflake?" offered Mina. The chick sneezed. "River?" The chick hiccupped.
+
+"Bartholomew?" asked Willa. The chick made a tiny, cross little noise. Pip!
+
+Everyone burst out laughing. "Pip it is," said Nora. "And Pip stays with me. My heart has room."
+
+Mina blushed so hard her whiskers quivered like grass in the wind.
+
+---
+
+That night, the fire glowed low, and Pip dozed in Nora's arms, holding her claw.
+
+Willa yawned on her stool, her long scarf trailing down like a sleepy lavender river.
+
+Out on the channel, the empty ice floe bobbed against the bank, glinting under the stars.
+
+Mina skated slowly home under the moon. Shhhk. Shhhk. The softest, bravest sound on the river.
+
+---
 
 ## Goodnight Blessing
+You are carried and kept, little one, wherever the river goes. Gentle hearts are watching over you. Snuggle close, warm and found and loved, and float softly into sleep. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a blue-gray winter morning: a frozen river winding through snowy pines with a dark open lead of water, a flat ice floe carrying a little moss-lined birch-bark basket with a tiny gray penguin chick inside, a small red-haired fish-girl in a red dress riding a wave of big-eyed fish bursting up beside it, Mina Muskrat (a small brown muskrat in a red knitted coat on silver skates) skating hard after it with her tail sticking straight out, a tiny blue penguin with a lavender scarf on a purple board racing along the bank, palette of steel blue, snow white and cheerful red.
+2. Character portrait — Mina Muskrat: a small round brown muskrat with a whiskered face, a long scaly tail, a cozy red knitted coat and little silver skates, lying flat at the edge of the ice and curling her tail around the handle of a birch-bark basket, soft morning light, storybook lighting.
+3. Closing scene — inside a cozy log ski lodge at night, a big gentle polar bear in a blue knitted shawl by a low glowing fire holding a tiny gray penguin chick asleep against her fur, a tiny blue penguin dozing on a stool with her lavender scarf trailing, an empty birch-bark basket on the rug, a frozen river glinting under stars through the window, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Basket on the River Ice at Riverglass Channel, featuring Nora Snowmane in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for rescue skating in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Baby Moses — Exodus 2; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Riverglass Channel as characters gather for rescue skating; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Baby Moses — Exodus 2, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `MINA` — Mina Muskrat: a small round brown muskrat with a whiskered face and a long scaly tail, a cozy red knitted coat and little silver skates; voice: shy, soft, earnest.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+  - `PIP` — Pip: a tiny fluffy gray penguin chick with bright dark bead eyes, wrapped in a little blue blanket in a moss-lined birch-bark basket; voice: a tiny peep.
+  - `PONYO` — Ponyo: a small round red-haired fish-girl in a red dress with a pale face, riding on waves made of big-eyed fish; voice: squeaky, delighted ("Ponyo loves ham!").
+- **Scenes:**
+  1. Riverglass Channel on a blue-gray morning: a frozen river through snowy pines, a dark steaming open lead down the middle, an ice floe with a birch-bark basket.
+  2. Farther along the channel, blue-gray morning: the floe drifting, a muskrat sliding on her tummy, a penguin on a purple board on the snowy bank.
+  3. The channel in morning light: a wave of big-eyed fish glowing under the ice and bursting up through the open water.
+  4. A sharp bend in the channel around a snowy point, morning light: a muskrat flat at the ice edge hooking the basket with her tail.
+  5. The Ski Lodge by the fire in daytime: a polar bear in a blue shawl, a stool, a birch-bark basket, cocoa mugs.
+  6. The Ski Lodge fireside in afternoon light: friends around the basket, the tiny chick in the bear's arms.
+  7. The Ski Lodge at night with a low fire, and the frozen channel outside under the moon and stars, an empty ice floe at the bank.
+- **Cameo shot:** beats 13–18, scene 3; speaks: yes
+- **Budget:** 642 narrated words · 41 beats · 7 scenes · est. 4:45

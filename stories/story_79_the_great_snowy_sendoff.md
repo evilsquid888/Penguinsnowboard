@@ -1,154 +1,140 @@
 # Story 79: The Great Snowy Send-Off
-### *Inspired by Great Commission — Matthew 28:18–20*
-**Characters:** Comet Crane, Aurora Frostholm  
-**Setting:** Frostpeak Valley, Trailhead Peak  
+
+**Main Character:** Comet Crane, a tall white crane snowboard coach with a red crown patch
+**Guest Characters:** Aurora Frostholm; Finnegan Flipsworth; Willa Wobble
+**Bible Inspiration:** Great Commission (Matthew 28:18–20)
+**Setting:** Trailhead Peak and its long trail on a bright breezy morning, then the Cocoa Warming Hut a week later
 **Theme:** Share good news
+**Snow Spotlight:** **send it** — go for it, all the way
+**Cameo:** Buzz Lightyear (Toy Story) — pops out of the gift sled, announces he'll fly it all the way there, and falls with style
 
 ---
 
-## Opening Wink
+On Trailhead Peak, the whole valley had gathered to say goodbye, scarves flapping in the bright breeze.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+Comet Crane stood at the very top, tall and white, a red crown patch on her head.
 
-## The Story
+She stepped onto her silver board. Her long legs tangled. She tipped over like a folding chair.
 
-**Comet Crane** was leaving Frostpeak Valley at the end of the season, and nobody was quite ready.
+"Seven winters coaching," laughed Comet, from the snow, "and my legs still argue with me."
 
-She had been here for seven winters. In that time she had become the valley's most respected snowboard coach, the creature who had taught everyone from Willa Wobble's first carves to Finnegan's increasingly improbable but somehow successful trick variations to Pip Starling's junior competition prep. She knew the mountain the way a musician knows a beloved instrument — every run, every quirk, every condition that made it sing.
+Up north was a little settlement with eleven young riders and no coach at all.
 
-She was going north. There was a settlement there, newer than Frostpeak, with young riders and no coaches and snow conditions that everyone agreed were excellent but nobody was fully using. She had been asked to come. She had thought about it all season. She had said yes.
-
-**Aurora Frostholm** had been the one who encouraged her to go.
-
-"The valley can find another coach," Aurora had said. "That settlement can't find another you."
-
-"I've been here seven winters," said Comet. "Everything I know is here."
-
-"Everything you know is *in you*," Aurora corrected gently. "That's the point of knowing things. They go where you go."
+"I want to teach them everything," said Comet softly. "But what if I'm not ready?"
 
 ---
 
-The send-off at Trailhead Peak happened on the last Sunday before she left.
+Aurora Frostholm glided up on her shimmering skis, her brow-swirl twinkling.
 
-Not a small send-off. The whole valley came — because Comet was a person who had given seven winters to this place, and the valley knew how to honor that. There were lanterns on the trailhead posts. Barnaby had made a traveling pack of food for the journey. The Kingfisher Choir sang something warm and unhurried. The Nestling Flock, who had learned their rhythm-skating from Comet, gave her a joint handmade card with their footprints on it, which she folded very carefully and put in her jacket's inside pocket.
+"Everything I know is here," said Comet, looking down at the valley.
 
-Comet stood at the trailhead and looked out at the assembled faces and felt the fullness of seven winters in her chest.
-
-"Go everywhere," said Aurora.
-
-"I'll come back," said Comet.
-
-"Come back *and* go everywhere. Both."
-
-Finnegan was sniffling. He was not pretending he wasn't. "COMET," he announced, loudly and emotionally, "YOU TAUGHT ME THE HALF-INVERTED THING AND I HAVE A LOT OF FEELINGS ABOUT THAT."
-
-"I know," said Comet. "You're very good at it."
-
-"THANK YOU."
-
-"Finnegan."
-
-"YES?"
-
-"Stop doing it for fun on the beginner slopes. Safety."
-
-"UNDERSTOOD. MOSTLY."
-
-She skied the first section of the trailhead run one last time — not fast, not demonstratively, just clean and present, the way she always skied — and at the bottom of the first section she took the fork that led north, the one that went up and over the pass to the other side of the range.
-
-The valley watched her go.
-
-At the top of the pass she stopped and looked back for a moment — the whole bowl of Frostpeak spread below her, the dots of her friends at the trailhead, the lanterns just beginning to glow as the light shifted. She raised a wing. Probably too far to see. But she raised it anyway.
+"Everything you know is IN you," said Aurora. "It goes wherever you go."
 
 ---
 
-A week later, the first message arrived: a short note with a pressed juniper sprig, from the settlement up north. *Arrived safely. Eleven young riders who've never had a coach. First session tomorrow. Wish me luck.*
+Then Finnegan Flipsworth shot up the slope, eyebrow-feathers boinging, sniffling loudly.
 
-**Aurora** read it aloud at the Warming Hut.
+"COMET!" bawled Finnegan. "YOU TAUGHT ME THE HALF-INVERTED THING AND I HAVE SO MANY FEELINGS!"
 
-"She didn't ask us to wish her luck," said Bjorn. "She said wish me luck."
+"One last time, for you!" cried Finnegan, and he flipped halfway over, beak in the air.
 
-"There's a difference?" said Pip.
+He landed bottom-first on the farewell sled, piled high with snacks and gifts for the young riders.
 
-"She asked," said Bjorn. "She let us be part of it."
+The sled jolted. It creaked. Then it slid off down the mountain, gifts wobbling.
 
-He raised his cocoa mug. Everyone raised theirs.
-
-"Good luck, Comet," said Aurora.
-
-The valley drank cocoa and thought about the settlement up north, where eleven young riders were about to learn what good coaching looked like, which is to say what it looked like to be taught by someone who fully believed the good thing was worth passing on.
-
-Share what you know. Go where you're needed. Come back if you can. The good news is the kind that doesn't run out when you give it away — it multiplies.
+"Oops," said Finnegan, waving from the snow. "That was the gift sled, wasn't it?"
 
 ---
 
+Comet carved after it. Aurora zoomed beside her, skis flashing green and pink.
+
+The sled bounced over a mogul. A scarf flew off. Then a mitten. Then a cake.
+
+Aurora caught the scarf. Comet caught the mitten. The cake landed on Aurora's head. Splat.
+
+"Still delicious," said Aurora, licking frosting off her nose, skis wobbling.
+
 ---
 
-## Cozy Landing
+From the gift pile popped a toy space ranger in a white-and-green suit, his dome helmet gleaming.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+"Never fear!" boomed Buzz Lightyear. "I'll fly this sled all the way there!"
 
-## Allegory Fun Alignment (Revision Pass 2)
+His wings popped out with a click. The sled zoomed even faster. Whoosh!
 
-- **Inspiration:** Great Commission — Matthew 28:18–20
-- **Theme Check:** Share good news
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"To infinity and beyond!" cried Buzz, and he leapt off a snow bump into the sky.
 
-## Snowy Giggle Check-In
+He tumbled, flipped, bounced off a pine, and landed upright in a snowbank, one arm raised.
 
-- What made you giggle most in **Story 79: The Great Snowy Send-Off**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"Falling," announced Buzz, still posing, "with style."
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Now the sled was racing toward the bottom, faster than any sled had ever gone.
+
+Comet tucked her long neck low. It was time to **send it** — go for it, all the way.
+
+She hit a kicker, soared over the moguls, and landed right on top of the runaway sled.
+
+She stuck out her long thin legs like brakes. Skrrrrrch. The sled stopped, one crumb from a drift.
+
+"I can do this," breathed Comet. "I really can."
+
+---
+
+At the fork in the trail, Comet hitched the gift sled to her board.
+
+"Go everywhere," said Aurora. "Teach them everything we taught each other. We're with you every run."
+
+"Finnegan," said Comet. "No half-inverted things on the beginner slope. Safety."
+
+"UNDERSTOOD," hollered Finnegan, saluting. "MOSTLY."
+
+"Time to send it," whispered Comet, and she carved up the trail toward the north pass.
+
+At the very top she stopped and raised one long wing. Every friend below raised theirs back.
+
+---
+
+A week later, at the Cocoa Warming Hut, a parcel came, tied with string and a juniper sprig.
+
+Inside was a drawing of eleven little riders on a snowy hill, every one of them waving.
+
+"She's passing it on," said Aurora. "Good news multiplies when you give it away."
+
+Finnegan was already teaching Willa Wobble the half-inverted thing, very slowly, on the soft rug.
+
+Willa flipped halfway over and landed in the cocoa cushions. "Again!" she giggled.
+
+Outside, the evening snow fell soft and blue, and the hut glowed warm.
+
+Aurora raised her mug toward the north. "Good luck, Comet," she whispered.
+
+---
 
 ## Goodnight Blessing
+May you share the good things you know with everyone you meet, and may they share them too. Good news grows when you give it away. Rest now, little one, and dream of brave new trails. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy mountain trail on a bright breezy morning: a tall white crane with a red crown patch on a silver snowboard soaring off a snow kicker toward a runaway sled piled with gifts, an athletic polar bear on shimmering green-pink-violet skis with a cake on her head, a toy space ranger in a white-and-green suit with pop-out wings posing upright in a snowbank, pine trees and moguls, palette of white, silver, green, pink and sky blue.
+2. Character portrait — Comet Crane: a tall elegant white crane with a red crown patch, long black-tipped wings and long thin legs, standing on a silver snowboard with a coach's whistle on a cord, a calm encouraging smile, soft bright morning light on a pale snowy background.
+3. Closing scene — inside a round log warming hut in the blue evening: an athletic polar bear with a shimmering brow-swirl raising a cocoa mug toward the window, a scrappy rockhopper penguin teaching a tiny blue penguin in a lavender scarf to flip onto soft cushions, a parcel with string and a juniper sprig and a child-like drawing of little riders on a hill on the table, snow falling outside, cozy bedtime glow.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Great Snowy Send-Off at Trailhead Peak, featuring Comet Crane in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for relay dispatch in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Great Commission — Matthew 28:18–20; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Trailhead Peak as characters gather for relay dispatch; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Great Commission — Matthew 28:18–20, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `COMET` — Comet Crane: a tall elegant white crane with a red crown patch, long black-tipped wings and long thin legs, riding a silver snowboard, a coach's whistle on a cord; voice: calm, clear, encouraging.
+  - `AURORA` — Aurora Frostholm: an athletic young polar bear with a swirl of shimmering fur on her brow, on iridescent skis that shift green, pink and violet like the northern lights; voice: sparky, fast, laughing.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `BUZZ` — Buzz Lightyear: a toy space ranger in a white-and-green spacesuit with purple trim, a clear dome helmet that stays on, and pop-out wings; voice: heroic, booming, "To infinity and beyond!".
+- **Scenes:**
+  1. Trailhead Peak on a bright breezy morning: a snowy summit trailhead with wooden posts, scarves flapping, a tall white crane on a silver board.
+  2. The top of the trail in bright morning light: the valley spread out below, a polar bear on shimmering skis beside the crane.
+  3. The trailhead slope in the morning: a farewell sled piled high with gifts and snacks, a rockhopper penguin flipping upside down onto it.
+  4. The mogul run below the trailhead on a bright morning: a runaway gift sled bouncing, a scarf, a mitten and a cake flying off.
+  5. The mogul run with a toy space ranger popping out of the gift pile, wings out, leaping off a bump, landing upright in a snowbank by a pine.
+  6. The lower slope on a bright morning: a snow kicker, a crane soaring onto the runaway sled, a big snowdrift at the bottom.
+  7. A fork in the trail on a bright afternoon: the crane with the gift sled hitched to her board, the long trail up to the north pass.
+  8. Inside the Cocoa Warming Hut a week later in the blue evening: a parcel with string and a juniper sprig, a drawing of little riders, soft cushions, snow outside the window.
+- **Cameo shot:** beats 20–25, scene 5; speaks: yes
+- **Budget:** 651 narrated words · 43 beats · 8 scenes · est. 4:50

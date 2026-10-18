@@ -1,142 +1,127 @@
 # Story 67: The Pearl of Great Powder
-### *Inspired by Pearl of Great Price — Matthew 13:45–46*
-**Characters:** Pearla Penguin, Cleo Coldwater  
-**Setting:** Frostpeak Valley, Market Square  
+
+**Main Character:** Pearla Penguin
+**Guest Characters:** Cleo Coldwater
+**Bible Inspiration:** The Pearl of Great Price (Matthew 13:45–46)
+**Setting:** Market Square's gear swap, the clear ice of Glacier Lake, and a hidden pearly bowl on the north face, on a bright winter day
 **Theme:** Choosing what matters most
+**Snow Spotlight:** **graupel** (GROW-pel) — little soft snow pellets
+**Cameo:** Dory (Finding Nemo) — swims under the clear lake ice promising to lead the way to the pearl powder, then cheerfully forgets where it was
 
 ---
 
-## Opening Wink
+Into Market Square creaked a sled piled with twelve boards, nine goggles, and one wobbling penguin.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+Pearla Penguin owned the fanciest gear in Frostpeak. She was very particular about it.
 
-## The Story
+The sled hit a bump. The pile leaned. Pearla leaned. Everything toppled on top of her. Clatter-clonk.
 
-**Pearla Penguin** had been searching for the perfect powder run for three seasons.
+Cleo Coldwater peeked under a heap of boards. "Pearla? Are you in there?"
 
-She was a penguin with a collector's soul — specific, thorough, and deeply particular. Most creatures in Frostpeak Valley looked for good snow when they rode; Pearla looked for *perfect* snow — the specific combination of temperature, depth, texture, and slope angle that produced what old riders called "pearl powder": weightless, uniform, so responsive under the board that you almost didn't feel the mountain, just the movement.
+"I'm looking for the pearl powder," said Pearla, popping out. "The perfect snow. Riders say it's real."
 
-She'd found close to it three times. She'd written them all down in a little book with illustrations. But each time there was something: the angle was slightly off, or the run ended too soon, or the temperature changed after the first two laps and the consistency went ordinary.
-
-She found it on the last Tuesday of February, on an unmarked stretch of the north face above Market Square.
-
-She almost didn't go that way. She was headed somewhere else, took a wrong turn in the morning fog, and came down a line she'd never skied before — and the snow was *exactly* right. Every element, simultaneously, perfectly calibrated. She did four laps before she could bring herself to stop, and by the fourth one she was crying slightly, which was embarrassing but also just honest.
-
-She went to the valley's Market Square gear exchange — the big twice-yearly event where riders traded and sold equipment — with a specific purpose.
-
-**Cleo Coldwater** found her there, sitting in the middle of the exchange with a look of calculation on her face and her entire collection of specialty equipment laid out around her: the competition board she'd spent two seasons saving for, the set of handmade poles from the eastern craftsman, the racing suit she'd only worn twice, the altitude goggles with the rose tint.
-
-"What are you doing?" said Cleo.
-
-"Trading," said Pearla. "All of it."
-
-"For what?"
-
-"There's a parcel of the north face above this square. Small — about twenty meters wide, accessible from the unmarked traverse. The valley holds it in a scenic reserve but doesn't actively maintain it." Pearla looked at her equipment spread on the snow. "You can purchase the maintenance rights and usage designation from the valley fund. It costs a specific amount."
-
-"The amount of all your equipment."
-
-"About that, yes."
-
-Cleo sat down. "Pearla. Your competition board—"
-
-"I can get another board. They make more boards. They don't make more of *that* snow." Pearla met Cleo's eyes. "I found the pearl powder. Real pearl powder — all five conditions at once. I'm not going to discover it and then leave it unsecured."
-
-"What does the maintenance designation do?"
-
-"Gives me the right to keep the access clear and the surface conditions managed. And to decide who knows about it." She paused. "I'll tell people. But carefully. The right people, at the right times."
-
-Cleo looked at the equipment, then at the north face above them, then at Pearla.
-
-"You've thought about this," she said.
-
-"Since Tuesday morning."
-
-"And you're sure."
-
-"I skied it four times," said Pearla, "and cried on the last one. Yes. I'm sure."
-
-She sold the equipment across the course of the morning — the board first, to a young snow leopard who needed a first good board and would use it well; the poles to a racer who'd broken hers last week; the racing suit to the Nestling Flock's Pip Starling, who lit up when she tried it on. Each piece went to someone who needed it. By afternoon, the collection was gone.
-
-She took the accumulated proceeds to the valley fund, filled out the paperwork, and walked home with nothing but her everyday board, her everyday poles, and the maintenance rights to twenty meters of the most perfect snow in the mountain.
-
-Cleo walked with her.
-
-"How do you feel?" said Cleo.
-
-"Lighter," said Pearla, which was true in more ways than one. "And correctly placed."
-
-Some things are worth having so much that you'll trade everything else to secure them. The art is knowing which things those are.
+"It's made of **graupel** (GROW-pel) — little soft snow pellets," said Pearla. "Like a whole bowl of pearls."
 
 ---
 
+They hurried to Glacier Lake to ask the one creature who swims everywhere.
+
+Under the clear ice swam a royal-blue fish with yellow fins and big friendly eyes.
+
+"Pearl powder? I know EXACTLY where!" said Dory, tapping the ice with her nose. "Follow me!"
+
+Dory zoomed left. Pearla skated left, gear sled skidding. Dory zoomed right. Pearla skated right.
+
+Dory swam a big happy circle. Pearla skated a big dizzy circle, and the sled clonked into her.
+
+"Hi! I'm Dory," said Dory, blinking up through the ice. "Are you looking for something?"
+
+Dory waved one yellow fin from under the ice, trailing a long string of cheerful bubbles.
+
 ---
 
-## Cozy Landing
+Cleo pointed her paintbrush high up the north face. "Pearla. Look."
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Above a deep gully glowed a hidden bowl, shimmering soft and white like the inside of a shell.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Between them and the bowl hung one skinny old rope bridge, swaying in the breeze.
 
-- **Inspiration:** Pearl of Great Price — Matthew 13:45–46
-- **Theme Check:** Choosing what matters most
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+---
 
-## Snowy Giggle Check-In
+Pearla stepped on with her sled of twelve boards. The bridge groaned like a hungry walrus.
 
-- What made you giggle most in **Story 67: The Pearl of Great Powder**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+She dropped one pair of goggles to lighten it. The bridge groaned louder. Creeeak.
 
-## Fun Theme Checklist (Revision Pass 1)
+She tried towing the sled behind her. The sled tipped. Nine goggles dangled over the gully.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Pearla hopped back onto solid snow, puffing. Her pile of gear wobbled. The pearly bowl sparkled.
+
+"The bridge holds one penguin," said Cleo gently, "and one board. That's all."
+
+---
+
+Pearla looked at her gear for a long time. Then she looked at the pearly bowl.
+
+She marched back to Market Square, pulling the whole sled behind her.
+
+A seal pup with no goggles got her rose-tinted goggles. The pup wore them upside down, beaming.
+
+A snowy hare with a snapped pole got her shiny racing poles. It clacked them with joy.
+
+A little penguin got her fancy board and slid off on it, squealing.
+
+"All of it?" asked Cleo, her golden plumes flopping in surprise.
+
+"They make more boards," said Pearla. "They don't make more of that snow."
+
+---
+
+Pearla crossed the rope bridge with one plain board and nothing else. It swayed, softly, and held.
+
+She stepped into the bowl. Her feet sank into tiny white pellets that squeaked like happy mice.
+
+She pushed off. The graupel pinged and sparkled around her board like a fountain of pearls.
+
+Down and down she swooped, light as a feather, giggling, a long silver trail behind her.
+
+At the bottom, a little tear froze on her beak. "It's perfect," whispered Pearla.
+
+Cleo sketched the whole run, then threw her sketchbook in the air and slid down after her.
+
+---
+
+The sun went gold, then rosy evening pink, over the pearly bowl.
+
+Pearla and Cleo sat on the rim, the bowl glowing below like a giant sleepy oyster.
+
+"How do you feel?" asked Cleo.
+
+"Lighter," said Pearla, yawning. "And exactly where I'm meant to be."
+
+Far below in Market Square, a seal pup was still wearing goggles upside down, very proudly.
+
+---
 
 ## Goodnight Blessing
+May you know which treasures matter most. May your heart travel light. Rest now, little one, soft as a bowl of pearly snow. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a frozen lake with crystal-clear ice on a bright winter day: a royal-blue tang fish with yellow fins swims a happy circle under the ice, while on top a small round gentoo penguin with a bright orange beak and a string of pearl-white beads skates a dizzy circle after it, a sled piled with twelve snowboards and goggles clonking into her, a macaroni penguin with golden head plumes laughing nearby. Palette of glacier blue, royal blue, yellow and pearl white, silly and sparkling.
+2. Character portrait — Pearla Penguin: a small round gentoo penguin with a bright orange beak, a white stripe over each eye and a string of tiny pearl-white beads around her neck, holding a plain pearly-white snowboard, eyes shining with longing. Soft storybook lighting, pale shimmering background.
+3. Closing scene — a hidden snow bowl on the north face at rosy evening pink, its snow made of tiny glittering white pellets glowing like the inside of a shell: two penguins sitting on the rim, one with a pearl necklace and a plain board, one with golden head plumes and a sketch satchel, an old rope bridge swaying behind them. Gentle, glowing bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Pearl of Great Powder at Market Square, featuring Pearla Penguin in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for gear swap slalom in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Pearl of Great Price — Matthew 13:45–46; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Market Square as characters gather for gear swap slalom; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Pearl of Great Price — Matthew 13:45–46, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `PEARLA` — Pearla Penguin: a small round gentoo penguin with a bright orange beak, a white stripe over each eye and a string of tiny pearl-white beads around her neck, riding a plain pearly-white snowboard; voice: precise, longing, warm.
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `DORY` — Dory (Finding Nemo): a royal-blue tang fish with yellow fins and a black pattern, big friendly eyes, swimming under clear ice; voice: chatty, sunny, forgetful.
+- **Scenes:**
+  1. Market Square's gear swap on a bright winter day: snowy stalls, a sled piled high with snowboards and goggles, a heap of toppled gear.
+  2. Glacier Lake on a bright day: wide crystal-clear ice, a blue fish visible beneath it, skate tracks swirling on top.
+  3. The foot of the north face, a deep gully, a hidden bowl shimmering pearly white high above, a skinny rope bridge.
+  4. The near end of the old rope bridge over the gully, a sled of gear tipping, goggles dangling.
+  5. Market Square on a bright day: a seal pup in goggles, a snowy hare with racing poles, a little penguin on a fancy board.
+  6. The hidden pearly bowl: snow made of tiny glittering white pellets, a long silver carving trail, bright afternoon light.
+  7. The rim of the pearly bowl at rosy evening pink, the rope bridge behind, the valley far below.
+- **Cameo shot:** beats 8–13, scene 2; speaks: yes
+- **Budget:** 602 narrated words · 39 beats · 7 scenes · est. 4:27

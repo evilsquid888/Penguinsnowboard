@@ -1,178 +1,135 @@
 # Story 61: The Net Full of Silverfish
-### *Inspired by Calling the First Disciples — Luke 5*
-**Characters:** Pete Penguin, Bjorn Bigpaws  
-**Setting:** Frostpeak Valley, Silverfish Cove  
+
+**Main Character:** Pete Penguin
+**Guest Characters:** Bjorn Bigpaws; Nibbles
+**Bible Inspiration:** Calling the First Disciples (Luke 5)
+**Setting:** Silverfish Cove, a frozen blue bay dotted with round fishing holes, on a grey afternoon turning golden
 **Theme:** Calling and trust
+**Snow Spotlight:** **ice fishing** — fishing through a hole in the ice
+**Cameo:** SpongeBob and Patrick (SpongeBob SquarePants) — pop up through the new fishing hole jellyfishing, tangle every line, and proudly net a soggy boot
 
 ---
 
-## Opening Wink
+Silverfish Cove lay flat and blue and quiet, dotted with round holes like buttons.
 
-If moonbeams had mittens, this would be the night they came out to clap for the valley.
+Pete Penguin had been **ice fishing** — fishing through a hole in the ice — for three whole days.
 
-## The Story
+He tugged his line. Up came one icicle. He tugged again. Up came a smaller, sadder icicle.
 
-**Pete Penguin** had been ice fishing at Silverfish Cove since before dawn, and he had caught nothing.
+Nibbles flopped over and clapped politely at the icicle. Clap, clap.
 
-This was not, on its own, unusual — ice fishing required patience and the Silverfish Cove had lean days. But Pete had been here yesterday too, and caught nothing. And the day before, and caught almost nothing — a single small silverfish that barely counted. He had been fishing the same holes in the same spots with the same equipment he'd used for four successful seasons, and for three days in a row the fish were simply not there.
-
-He pulled his line up and drilled another hole and lowered his line and waited.
-
-Nothing.
-
-He was tired. His flippers were cold in the specific way that happens after hours on ice. His back was sore. He had eaten his packed lunch already and it was only mid-afternoon. He was thinking about packing up and going home and whether this meant the silverfish had migrated early and whether that meant the whole coming season would be—
-
-"How's it going?" said **Bjorn Bigpaws**, appearing at the cove in a large orange jacket with a thermos.
-
-"Empty," said Pete. "Nothing. All morning."
-
-Bjorn sat down on a camp stool he'd brought and looked out across the cove. He had, unlike Pete, not been fishing all morning — he had been helping with an equipment delivery and had come by on his way home because he passed Silverfish Cove and had noticed Pete's tent earlier.
-
-"You've been fishing the south end," said Bjorn.
-
-"I always fish the south end. That's where the silverfish are."
-
-"They might have moved," said Bjorn. "After the cold snap last week, the temperature stratification under the ice changes. The deep channel on the north side — I went out there in years past when the fish went quiet, and there was usually a good concentration further in."
-
-Pete looked at the north side of the cove. It was further than he usually went — needed a longer ski out and a longer drill hole through thicker ice.
-
-"I've been fishing here all day," said Pete. "I'm tired."
-
-"I know," said Bjorn. "Try the north side."
-
-"Bjorn—"
-
-"Just once. If it's empty, I'll carry your equipment back and you can be annoyed at me over cocoa."
-
-Pete looked at his empty hole. He looked at the north side of the cove, where the deep channel ran.
-
-He stood up.
-
-"Fine," he said. "But if I drill through three feet of ice for nothing, you're buying the cocoa."
-
-"Deal," said Bjorn.
+"Just one silverfish," said Pete, shaking his rod at the sky. "Then I'm still a fisher."
 
 ---
 
-The north side ice was indeed thicker — two and a half feet, which meant a full twenty minutes of drilling that Pete did grumbling, steam coming up from the work, Bjorn handing him the auger when his arms got tired.
+Down the bank came Bjorn Bigpaws on his green skis, red thermos swinging.
 
-When the hole finally broke through, Pete lowered his line into the dark water.
+His skis crossed into a perfect X. He tipped, slowly, grandly, into a snowdrift. Poof.
 
-The line went taut almost immediately.
+"Good afternoon," said Bjorn from inside the snowdrift. "How are the fish?"
 
-Not just taut — *pulling*. Something heavy below, and then more somethings, the line jerking in a way that meant more than one fish. Pete's eyes went wide. He started pulling.
+"Gone," said Pete. "Packed tiny suitcases. Moved to the seaside. Waved goodbye."
 
-The silverfish came up in a glittering cascade — not one, not three, but so many that Pete's net was straining by the time he got it up through the hole, a great silvery mass of fish catching the afternoon light, more than he'd caught in any single day in four seasons.
+"Try the deep channel on the north side," said Bjorn, pointing one big snowy paw.
 
-He stared at the net.
+Pete squinted. Far away. Thick ice. Long drill. His cap drooped. "I'm tired," said Pete.
 
-He stared at Bjorn.
+"Just once," said Bjorn. "If it's empty, I'll pour you cocoa."
 
-"How did you know?" he said.
-
-Bjorn shrugged. "I didn't know. I thought it was worth trying."
-
-"There are — there are *so many*."
-
-"There are a lot of fish," Bjorn agreed, inspecting the net with satisfaction.
-
-Pete sat back on the ice. The net of silverfish was genuinely extraordinary. His hands were shaking slightly — not from cold, from the simple shock of abundance when you'd spent all day expecting nothing.
-
-"Come on," said Bjorn, already pulling out the second net. "Let's get them all. The light won't hold long."
-
-They worked together as the afternoon went golden, Pete pulling and Bjorn managing the haul, and by the time the sun touched the ridge they had more silverfish than Pete could carry alone and Bjorn's thermos of cocoa was very welcome indeed.
-
-"I almost went home," said Pete, holding his mug.
-
-"I know. You were going to go home and tell yourself the fish were gone."
-
-"They *were* gone. From where I was looking."
-
-"Right," said Bjorn. "That's the thing about trying somewhere new." He handed Pete a fish cracker from his jacket pocket. "You trust the call and then you see what's there."
-
-Pete looked at the full nets, the extraordinary abundance sitting on the ice in the last light of the afternoon.
-
-"I would have gone home empty," he said.
-
-"You didn't," said Bjorn.
-
-Pete ate his fish cracker. He thought about the deep channel, the thick ice, the twenty minutes of drilling when he was already tired and ready to quit. He thought about saying *fine* when he mostly meant *I don't believe you but I'll try*.
-
-"Next time," said Pete, "I'll trust faster."
-
-"Next time," said Bjorn, "I'll show you the channel from the start."
-
-They loaded the sleds and skied back to the valley as the first stars appeared, Pete's sled heavy and well-stocked and himself feeling something he hadn't felt all day: the particular warmth of being genuinely glad he'd stayed.
+"Fine," grumbled Pete. "But I get the BIG mug."
 
 ---
 
+On the north side the ice was thick and old, and it creaked like a grumpy rocking chair.
+
+Pete cranked his auger. The auger stuck fast, and Pete bounced off it like a ball.
+
+Nibbles hopped on top to help. It sank one tiny inch. Nibbles clapped anyway.
+
+Bjorn leaned his whole huge weight on the handle. Creak. Crunk. His bent ear drooped.
+
+The auger popped through, and Bjorn belly-flopped across the ice like a fuzzy sled.
+
+Pete peered into the new hole. One bubble. Then two. Then a great many bubbles.
+
 ---
 
-## Cozy Landing
+Up popped a square yellow sponge in a red tie, waving a little net. "I'm ready!"
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Beside him bobbed a chubby pink starfish in flowered shorts, holding his net upside down.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Jellyfishing!" squeaked SpongeBob, and swung his net in a giant happy loop.
 
-- **Inspiration:** Calling the First Disciples — Luke 5
-- **Theme Check:** Calling and trust
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+The net scooped up Pete's line, Bjorn's thermos strap, and one very surprised Nibbles.
 
-## Snowy Giggle Check-In
+Patrick hauled up his own net. Inside sat a soggy old boot. "Jellyfish," said Patrick proudly.
 
-- What made you giggle most in **Story 61: The Net Full of Silverfish**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+SpongeBob and Patrick sank back down the hole, waving and grinning, until one bubble remained. Pop.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Pete unhooked his line from the boot and stared at the wobbly water.
+
+"A boot and two silly sea creatures," said Pete. "This hole is a joke, Bjorn."
+
+"Then it's a lively hole," said Bjorn, smiling. "Drop your line once more."
+
+Pete took one long breath and let his line slide down into the deep blue dark.
+
+The line went tight. Then tighter. Then his rod bent into a wobbling silver rainbow.
+
+"Something BIG!" shouted Pete, digging in his feet. He slid toward the hole anyway. Swish.
+
+---
+
+"Help!" cried Pete. "Bjorn! Nibbles! It's too much for one penguin!"
+
+Bjorn hugged Pete around the middle. Nibbles grabbed Bjorn's stubby tail. Everyone leaned back.
+
+Up came the net, bulging and sparkling, overflowing with silverfish like a sack of spoons.
+
+They spilled across the ice in a glittering, flapping heap. Nibbles vanished underneath, giggling.
+
+Pete sat down hard. "How did you know?" asked Pete.
+
+"I didn't," said Bjorn. "You trust the call, and then you see what's there."
+
+---
+
+The afternoon went gold, then pink, then soft evening blue over the cove.
+
+Bjorn poured cocoa from his dented thermos. Pete held the BIG mug in both flippers.
+
+"Next time I'll trust faster," said Pete, and yawned until his cap tipped over one eye.
+
+Nibbles dozed on the silverfish pile, snoring tiny bubbles, as the first stars blinked on.
+
+Pete stood the soggy boot beside the hole. From now on, it was his lucky ice fishing boot.
+
+---
 
 ## Goodnight Blessing
+May you hear the gentle call to try once more. May your net come up full of good surprises. Snuggle down warm, little fisher, and let your dreams sparkle like silverfish. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a frozen blue cove in golden afternoon light: a stout Adélie penguin with a white eye-ring and an orange fishing cap leans back hauling a bulging net of glittering silverfish out of a round ice hole, a huge regal polar bear with one bent ear hugging him around the middle, a plump spotted grey seal pup tugging the bear's tail, silverfish spilling across the ice in a sparkling heap. Palette of ice blue, silver, gold and warm orange, joyful and cozy.
+2. Character portrait — Pete Penguin: a stout grey-and-white Adélie penguin with a white ring around each eye, a battered orange fishing cap and a little bamboo fishing rod, sitting on the ice beside a round fishing hole, tired but hopeful, a tiny icicle dangling from his line. Soft storybook lighting, pale blue background.
+3. Closing scene — Silverfish Cove at soft evening blue: a polar bear and a small penguin sharing cocoa from a dented red thermos beside a round fishing hole, a seal pup dozing on a heap of silverfish, an old boot standing upright by the hole, the first stars over the frozen bay. Gentle, sleepy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Net Full of Silverfish at Silverfish Cove, featuring Pete Penguin in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for ice-fishing sprint in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Calling the First Disciples — Luke 5; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Silverfish Cove as characters gather for ice-fishing sprint; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Calling the First Disciples — Luke 5, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `PETE` — Pete Penguin: a stout grey-and-white Adélie penguin with a white ring around each eye and a battered orange fishing cap, carrying a little bamboo fishing rod; voice: tired, gruff, warm.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `NIBBLES` — Nibbles: a plump grey harbor seal pup with spots and long whiskers, clapping both flippers; voice: giggly, splashy, silly.
+  - `SPONGEBOB` — SpongeBob: a square yellow sea sponge with big blue eyes, buck teeth, a white shirt, red tie and brown square shorts, waving a jellyfishing net; voice: high, giggling, "I'm ready!".
+  - `PATRICK` — Patrick: a chubby pink starfish in green flowered shorts; voice: slow, happy, confused.
+- **Scenes:**
+  1. Silverfish Cove on a grey afternoon: a flat frozen blue bay dotted with round fishing holes, a small penguin with a rod beside one hole.
+  2. The snowy bank of the cove, grey afternoon, a soft snowdrift, the far north side of the ice in the distance.
+  3. The north side of the cove: thick old blue ice, an ice auger, a fresh round hole bubbling.
+  4. The new fishing hole on the north side, a sponge and a starfish bobbing up through it with nets, a soggy boot.
+  5. The north-side hole, afternoon light turning warmer, a bent fishing rod and a taut line.
+  6. The north side in golden afternoon light, a bulging net of glittering silverfish spilling across the ice.
+  7. Silverfish Cove in soft evening blue: cocoa steam from a red thermos, a heap of silverfish, an upright boot by the hole, first stars.
+- **Cameo shot:** beats 20–25, scene 4; speaks: yes
+- **Budget:** 632 narrated words · 42 beats · 7 scenes · est. 4:42

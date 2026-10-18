@@ -1,226 +1,144 @@
 # Story 63: The Rooftop Sled Rescue
-### *Inspired by Friends Lower a Man Through Roof — Mark 2*
-**Characters:** Rory Reindeer, Finnegan Flipsworth  
-**Setting:** Frostpeak Valley, Roofline Village  
+
+**Main Character:** Finnegan Flipsworth
+**Guest Characters:** Rory Reindeer, a young reindeer with a twisted ankle; Piper Paddlefoot; Willa Wobble
+**Bible Inspiration:** Friends Lower a Man Through the Roof (Mark 2)
+**Setting:** Roofline Village, snow-heaped huts around Herschel's Cocoa Warming Hut, on a snowy afternoon
 **Theme:** Friends who carry each other
+**Snow Spotlight:** **snow shovel** — a wide shovel for moving snow
+**Cameo:** Baymax (Big Hero 6) — waddles up the snow ramp to help, squeezes into the roof hatch like a doorway, and gets stuck, squishing
 
 ---
 
-## Opening Wink
+Finnegan Flipsworth came down the ridge trail at twice the sensible speed, eyebrow-feathers boinging.
 
-Sometimes the bravest thing you can do on a snowy night is not ride a mountain -- it's carry a friend up one.
+"Wheee!" shouted Finnegan, and ollied clean over a lump in the snow.
 
-## The Story
+The lump said, "Ow." Finnegan wobbled, flapped, and landed beak-first in a snowbank. Fwump.
 
-The trouble started with a patch of black ice and a very surprised reindeer.
+The lump was Rory Reindeer, sprawled on hidden ice, one back leg twisted under him.
 
-Rory Reindeer had been trotting along the path to Herschel's Warming Hut -- the big one near Roofline Village with the stone chimney and the door that stuck -- when his left front hoof hit a slick of ice hidden under fresh powder. His legs went four different directions. He heard a *crack* that turned out to be his favorite ski pole snapping clean in half, and then he was on the ground, his right rear leg twisted under him at an angle that made his stomach flip.
+"Rory? Why are you lying down there?" asked Finnegan.
 
-"Ow," Rory said to nobody in particular. "Ow, ow, *ow*."
+"Interpretive dance," said Rory through gritted teeth. "What does it look like?"
 
-He tried to stand. His leg screamed at him. He tried again. Nope. He lay back in the snow, breathing hard, the cold seeping through his fur.
-
-That was when Finnegan Flipsworth found him.
-
-Finnegan had been doing what Finnegan usually did on a Thursday evening -- bouncing down the ridge trail at twice the recommended speed, his red-and-gold scarf streaming behind him like a tiny flame. He nearly rockhopped right over Rory before he noticed the lump in the snow.
-
-"Rory?" Finnegan skidded to a stop, spraying powder everywhere. "What are you doing down there?"
-
-"Interpretive dance," Rory said through gritted teeth. "What does it *look* like?"
-
-Finnegan crouched. His wild eyebrows knitted together, which was the Finnegan version of deep concern. "Can you walk?"
-
-"If I could walk, I wouldn't be making snow angels against my will."
-
-"Right. Okay. Don't move." Finnegan stood up. "I'm getting help."
-
-He was gone before Rory could point out that *not moving* was very much the only option.
-
-Finnegan tore through Roofline Village like a small feathery comet. He found Piper Paddlefoot waxing her snowboard outside the gear shed. "Piper! Rory's hurt on the ridge trail. He can't walk. We have to get him to the warming hut."
-
-Piper dropped her wax brick immediately. "How bad?"
-
-"Bad enough that he made a joke, which means he's trying not to cry."
-
-Piper nodded. She knew exactly what that meant. "Get Barnaby and Willa. I'll grab sleds."
-
-Seven minutes later, the four of them stood in a circle on the ridge trail while Rory looked up at them with an expression that was equal parts grateful and embarrassed.
-
-"You really don't have to --"
-
-"Shush," said Willa Wobble, already inspecting his leg with her small, careful flippers. "It's not broken, but it's badly twisted. He needs to be warm, and he needs to stay off it."
-
-"The warming hut is just down there." Barnaby pointed. Through the trees, they could see the amber glow of Herschel's big stone chimney, smoke puffing from the top like a friendly dragon breathing in its sleep.
-
-"Perfect," Piper said. "Let's get him on the sled."
-
-They eased Rory onto the widest toboggan, padding it with scarves and Barnaby's emergency blanket (Barnaby always carried an emergency blanket and an emergency sandwich; tonight both proved critical). The four friends pulled and pushed the sled down the slope, navigating between pine trees, Finnegan calling out directions that were only sometimes accurate.
-
-"Left! No, my left! No, *actual* left! The one with the tree!"
-
-"Finnegan, there are trees on BOTH sides," Piper said.
-
-"Then go between them! Slide into it!"
-
-They made it to the warming hut in one piece, which felt like a miracle. But when Piper grabbed the door handle and pulled, it didn't budge. She pulled harder. Nothing.
-
-"It's frozen shut," she said.
-
-Barnaby tried. He threw his whole chinstrap-penguin body weight against it. The door didn't even rattle.
-
-"The ice storm last night," Willa said. "The whole frame must be sealed. It happens when the temperature drops that fast."
-
-Rory, shivering on the sled, pulled the blanket tighter. "Guys, it's okay. You can just leave me out here. I'll be fine. Probably."
-
-"We are absolutely not leaving you out here," Finnegan said, sounding offended by the very idea.
-
-"The windows?" Piper tried every window. Frozen solid, every one.
-
-The four friends stood in the snow, breath puffing in silver clouds, staring at the locked-up warming hut with its cheerful smoke and its glowing windows and its absolutely useless door. Inside, they could see the fireplace blazing, the blankets stacked on the bench, Herschel's cocoa pot sitting on the stove. Everything Rory needed, sealed behind ice.
-
-Willa looked up. Way up.
-
-"The roof hatch," she said.
-
-Everyone followed her gaze. There, on the sloped roof of the warming hut, was the ventilation hatch -- a square panel that Herschel used in summer to let out heat. It was above the main room, directly over the big braided rug in front of the fireplace.
-
-"That's... on the *roof*," Barnaby said.
-
-"And Rory can't climb," Piper said.
-
-"No," Willa agreed. "But we can. And we have sleds. And ropes."
-
-The plan came together the way Frostpeak plans always did -- half engineering, half chaos, and entirely fueled by stubbornness.
-
-Piper scaled the pine tree next to the hut and leaped to the roof, landing with the sure-footed confidence of a penguin who had never met a slope she didn't like. Finnegan followed, slipping twice and grabbing the chimney once, but making it. Willa, the lightest, scrambled up a snowdrift that had piled against the back wall and rolled herself onto the eaves. Barnaby stayed below with Rory.
-
-On the roof, the three penguins pried open the hatch. Warm air rushed out, smelling of pine smoke and cinnamon, and Finnegan nearly fell in from sheer longing.
-
-"Focus," Piper said, grabbing his scarf.
-
-They lashed two sleds together with their scarves and Willa's emergency rope (Willa also carried emergency supplies, though hers tended toward rope, bandages, and a very tiny first-aid book). The result was a wobbly but surprisingly sturdy platform -- a sled stretcher.
-
-"Barnaby!" Piper called down. "Get him on the stretcher!"
-
-Below, Barnaby helped Rory roll onto the sled platform. "This is the most ridiculous thing that's ever happened to me," Rory said.
-
-"The night is young," Barnaby replied cheerfully, tucking the blanket around him.
-
-"Ready?" Piper called.
-
-"Ready!" Barnaby called back.
-
-The three penguins on the roof hauled on the rope. The sled stretcher rose off the ground, swaying gently, Rory gripping the sides with all four hooves. He rose past the window, where he caught a glimpse of the cocoa pot and thought, *almost there*. He rose past the eaves, where a little icicle broke off and bonked him on the nose.
-
-"Sorry!" Finnegan squeaked.
-
-Higher. Higher. The rope creaked. Piper's flippers burned. Willa wedged her tiny feet against the chimney base for leverage. Finnegan pulled with every ounce of rockhopper determination he had, making a face so scrunched it looked like he was trying to sneeze and lift a boulder at the same time.
-
-The sled cleared the hatch.
-
-"Swing him in!" Willa commanded.
-
-They guided the stretcher through the opening, and Rory descended gently -- well, mostly gently; there was one bump against the hatch frame and a small *oof* -- into the warming hut. He landed on the braided rug in front of the fireplace with a soft *whump*.
-
-Warmth. Glorious, bone-deep, toe-tingling warmth. Rory lay on the rug and felt the fire's heat soak into his fur, and his eyes went blurry with something that wasn't just from the smoke.
-
-The three penguins dropped through the hatch after him, one by one -- Piper graceful, Willa careful, Finnegan in a tumbling heap that ended with him sitting in the kindling box. Barnaby came last, hauled up on the rope by the other three, arriving on the rug like a very dignified penguin-shaped package.
-
-Willa wrapped Rory's leg with bandages from her kit. Barnaby put the cocoa pot on to heat. Piper stacked extra blankets around Rory until he looked like a reindeer burrito. Finnegan tried to help and mostly knocked things over, but his enthusiasm was its own kind of medicine.
-
-When the cocoa was ready, they sat in a circle around the fire -- four penguins and one very loved reindeer -- and Rory held his mug in both hooves and said, very quietly, "You came through the *roof* for me."
-
-"Well," Finnegan said, "the door was locked."
-
-"You could have gone home. You could have said it was too hard."
-
-Piper shook her head. "That was never an option."
-
-"Not even slightly," Willa agreed.
-
-Barnaby just handed him the emergency sandwich and said, "Eat. You look cold."
-
-Rory took a bite. It was peanut butter and honey, slightly squished, and it was the best sandwich he had ever tasted in his entire life.
-
-Outside, the snow fell soft and steady, filling in their tracks, covering the place where Rory had fallen, smoothing the world into something clean and new. Inside, the fire crackled, the cocoa steamed, and four friends sat with the one they'd carried, not because it was easy, not because anyone asked them to, but because that is simply what friends *do*.
-
-"Finnegan?" Rory murmured, his eyes getting heavy.
-
-"Yeah?"
-
-"Next time, maybe check the door *before* you climb the roof."
-
-Finnegan grinned. "Where's the fun in that?"
-
-They laughed. The fire popped. The snow kept falling. And every creature in that warm little hut slept safe and sound, knowing that no door -- frozen or otherwise -- could ever stop the kind of friends who would climb a roof for you.
+"We need you warm by Herschel's fire," said Finnegan, hopping up. "Hold on. I'm getting the gang!"
 
 ---
 
-## Cozy Landing
+Piper and Willa came carving down in minutes, a wide red toboggan bouncing behind them.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+They eased Rory onto the toboggan and tucked a fluffy blanket around him, right up to his antlers.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Left!" yelled Finnegan, steering. "No, MY left! The one with the tree!"
 
-- **Inspiration:** Friends Lower a Man Through Roof — Mark 2
-- **Theme Check:** Friends who carry each other
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"There are trees on BOTH sides," said Piper, as they thumped between two pines.
 
-## Snowy Giggle Check-In
+Through the falling snow glowed Herschel's warming hut, smoke puffing from its stone chimney.
 
-- What made you giggle most in **Story 63: The Rooftop Sled Rescue**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+---
 
-## Fun Theme Checklist (Revision Pass 1)
+Piper tugged the door. It stayed shut. She tugged harder and slid backward into a drift.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Finnegan charged it belly-first. Boing. He bounced off like a rubber ball.
+
+"Frozen solid," said Willa, tapping the glassy frame. "The ice storm sealed every crack."
+
+Rory shivered on the toboggan. "Just leave me out here," said Rory. "I'll be fine. Probably."
+
+"We're getting you IN," said Finnegan, both eyebrow-feathers boinging straight up.
+
+Willa looked up. Way up. On the snowy roof sat one little square hatch.
+
+---
+
+Beside a tall drift leaned Herschel's **snow shovel** — a wide shovel for moving snow — and two more.
+
+"We dig a ramp," said Willa, "right up to the roof."
+
+They dug. Piper shoveled fast. Willa shoveled neat. Finnegan shoveled mostly onto Piper.
+
+"FINNEGAN!" cried Piper, shaking a heap of snow out of her crest.
+
+One snow shovel scoop at a time, the drift became a smooth ramp right up to the roof.
+
+They hauled the toboggan up the ramp, puffing and slipping, and onto the rooftop at last.
+
+---
+
+Up the ramp waddled a huge soft white robot, round as a cloud. "Hello. I am Baymax."
+
+"I will open the door from inside," said Baymax, and squeezed into the little hatch.
+
+He went in up to his tummy. Then he stopped. Squish. Squeak. Squish.
+
+Piper and Finnegan pushed on his pillowy back. Baymax wobbled like a giant marshmallow.
+
+With a mighty WHOOMP he popped back out and bounced gently into a snowbank.
+
+Baymax lay in the snowbank, waving one round arm. "Please rate your care," said Baymax.
+
+---
+
+The friends tied a rope to the toboggan and braced their feet against the chimney.
+
+"Ready?" called Piper, leaning back with both flippers on the rope.
+
+Slowly, gently, the toboggan tipped into the hatch, Rory's antlers first. Bonk.
+
+"Sorry!" squeaked Finnegan, as the antlers bumped the frame and slid on through.
+
+Down went the toboggan, inch by inch, past the rafters, toward the rug by the fire.
+
+Thump. Rory landed on the braided rug in front of the crackling fire, warm at last.
+
+---
+
+The penguins dropped through after him. Piper landed neat. Willa landed careful.
+
+Finnegan landed in the kindling box, feet in the air. "Ta-da," said Finnegan.
+
+Willa wrapped Rory's ankle. Piper piled blankets until Rory looked like a reindeer burrito.
+
+"You came through the ROOF for me," said Rory, his ears turning pink.
+
+"Friends carry each other," said Finnegan. "Up ramps. Through roofs. Into kindling boxes."
+
+---
+
+Outside, the evening snow fell soft and steady, filling in their tracks.
+
+Inside, the cocoa pot steamed, and four friends leaned together by the fire.
+
+"Finnegan," mumbled Rory, eyelids drooping, "Herschel's hut has a back door."
+
+Finnegan's eyebrow-feathers boinged. Then everyone giggled, softly, until their eyes slid shut.
+
+---
 
 ## Goodnight Blessing
+May you have friends who carry you when your legs are tired. May you be that friend too. Rest warm by the fire, little one, and let the snow tuck you in. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy rooftop on a snowy afternoon: a huge soft white inflatable robot stuck halfway into a small square roof hatch, squished like a marshmallow, while a tall emperor penguin with a golden neck patch and a scrappy rockhopper penguin with spiky yellow eyebrow-feathers push on his pillowy back, a tiny blue penguin in a lavender scarf watching beside a red toboggan holding a young reindeer wrapped in a blanket, a snow ramp leading up to the roof, chimney smoke puffing. Palette of snow white, warm red, golden window light and soft grey sky, silly and tender.
+2. Character portrait — Rory Reindeer: a young brown reindeer with soft cream belly fur, small velvety antlers and a pink nose, tucked into a red toboggan under a fluffy blanket, one back ankle wrapped in a bandage, smiling bravely. Soft storybook lighting, snowy background.
+3. Closing scene — inside Herschel's round log warming hut in the evening: a young reindeer bundled in blankets on a braided rug by a crackling stone fireplace, three penguins leaning against him sleepily, a cocoa pot steaming, a square roof hatch above, snow falling past the window. Deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Rooftop Sled Rescue at Roofline Village, featuring Rory Reindeer in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for rescue sled rig in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Friends Lower a Man Through Roof — Mark 2; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Roofline Village as characters gather for rescue sled rig; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Friends Lower a Man Through Roof — Mark 2, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `RORY` — Rory Reindeer: a young brown reindeer with soft cream belly fur, small velvety antlers and a pink nose, one back ankle twisted; voice: wry, shivery, brave.
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `BAYMAX` — Baymax (Big Hero 6): a huge soft white inflatable robot, round and pillowy, with a tiny face of two black dots joined by a line; waddles; voice: calm, gentle, "Hello. I am Baymax."
+- **Scenes:**
+  1. The ridge trail above Roofline Village on a snowy afternoon: snowy pines, a patch of glassy hidden ice, a soft snowbank.
+  2. The pine-lined slope down to the village, a red toboggan, Herschel's round log hut glowing below with chimney smoke.
+  3. The front of Herschel's warming hut, its door glazed with ice, a soft drift beside it, a little square hatch on the roof.
+  4. The back wall of the hut on a snowy afternoon: a tall drift, three snow shovels, a ramp being dug up to the roof edge.
+  5. The snowy rooftop of the hut: a small square hatch, a stone chimney, a soft snowbank at the roof edge.
+  6. The rooftop at the open hatch, a rope tied to a red toboggan, friends braced against the chimney.
+  7. Inside the warming hut: a braided rug, a crackling stone fireplace, a kindling box, blankets, the square hatch above.
+  8. The warming hut in the evening: snow falling outside the window, the fire low and golden, a cocoa pot steaming, friends leaning together.
+- **Cameo shot:** beats 25–30, scene 5; speaks: yes
+- **Budget:** 653 narrated words · 45 beats · 8 scenes · est. 4:52

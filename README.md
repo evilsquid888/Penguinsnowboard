@@ -5,9 +5,9 @@
 
 A collection of 100 original bedtime stories set in the snowy, magical world of **Frostpeak Valley** — where penguins ride snowboards, polar bears carve the slopes on skis, and winter creatures bring giggles to every trail. Each story is a playful winter allegory inspired by a beloved Bible story, reimagined with wonder, warmth, and just the right amount of silliness for little dreamers.
 
-Each story includes **image prompts** and **video prompts** for bringing the tales to life visually, plus a soothing **Goodnight Blessing** to close each night.
+Every story is written in the **five-minute animation format** ([FIVE_MINUTE_STORY_GUIDE.md](FIVE_MINUTE_STORY_GUIDE.md)): short animatable beats, a surprise cameo from a favorite cartoon or game character ([CAMEO_ROSTER.md](CAMEO_ROSTER.md)), a Snow Spotlight word, three image prompts, Animation Notes for the video pipeline, and a soothing **Goodnight Blessing** to close each night.
 
-**Approximate reading time: 10 minutes per story.**
+**Approximate runtime: 4½–5 minutes per story** (read aloud or as an animated video).
 
 ---
 
@@ -133,7 +133,7 @@ See the full [Character & Story Guide](CHARACTER_AND_STORY_GUIDE.md) for:
 - **Read one story per night** — each is designed for a single bedtime session
 - End with the **Goodnight Blessing** at a slow, whispered pace
 - Use the **Image Prompts** with any AI image generator to create custom illustrations
-- Use the **Video Prompts** with any AI video tool to create animated sequences
+- The **Animation Notes** (cast design lines, scene list) feed the bedtime video pipeline directly
 - The stories work best read in order (the characters grow across the series) but each stands alone
 
 ---

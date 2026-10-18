@@ -1,152 +1,128 @@
 # Story 85: Fruit of the Snow Spirit
-### *Inspired by Fruit of the Spirit — Galatians 5*
-**Characters:** Frida Fox, Willa Wobble  
-**Setting:** Frostpeak Valley, Orchard Iceway  
+
+**Main Character:** Frida Fox
+**Guest Characters:** Willa Wobble
+**Bible Inspiration:** The Fruit of the Spirit (Galatians 5)
+**Setting:** The Orchard Iceway, a winding skate path through an old frozen orchard, on bright winter days
 **Theme:** Character that grows
+**Snow Spotlight:** **winter berries** — bright red berries that cling to bare bushes all winter long
+**Cameo:** Bulbasaur (Pokémon) — grows the berries far too fast with its bulb and buries everyone in a fruit avalanche
 
 ---
 
-## Opening Wink
+Along the Orchard Iceway, old trees wore branches of ice that sparkled like glass candy.
 
-If moonbeams had mittens, this would be the night they came out to clap for the valley.
+Frida Fox skated under the lowest branch. Whump. A whole branch-load of snow landed on her.
 
-## The Story
+Now she was a white fox with one red tail sticking out, wagging in surprise.
 
-**Frida Fox** had been keeping a journal all winter, and what she'd noticed was this: character grew like a tree, not like a snowdrift.
-
-Snowdrifts appeared overnight. One morning, nothing; next morning, a remarkable pile of snow taller than you were. Character didn't work like that. You didn't wake up one day suddenly patient, or kind, or at peace. It grew in layers, slowly, sometimes invisibly, requiring good roots and regular seasons and occasionally a hard winter that turned out to strengthen things more than the easy years had.
-
-Frida was a red fox who was thoughtful in the systematic way of someone who takes notes about their own life. She had been at Frostpeak Valley for two winters. She was training with **Willa Wobble** on the Orchard Iceway — a long, winding course through the valley's ancient orchard on the southeast slope, where the old apple and pear trees grew in rows, their branches bent into beautiful ice-sculpture shapes each winter.
-
-One day, skating the Orchard Iceway with Willa, Frida told her about the journal.
-
-"I've been trying to grow specific things," said Frida. "Love, joy, peace, patience — I listed them out. I'm trying to practice each one."
-
-Willa skated beside her, quiet for a moment.
-
-"What does 'practice love' look like?" she said.
-
-Frida consulted her mental notes. "I've been making a point to notice when someone needs something and doing the thing. Even small things."
-
-"And is it working?"
-
-"I think so. Yesterday I helped Wida Wren carry her supplies up the hill without being asked, and it felt — easy. Natural. It used to feel more effortful."
-
-"That's the root deepening," said Willa. "The first times you practice anything, it's effortful. When the root goes deep, it becomes part of how you move."
+Willa Wobble giggled so hard her long lavender scarf trailed in a happy swirl.
 
 ---
 
-They skated through the orchard as the afternoon light came at a low angle, turning the ice-branched trees into something from a dream. Frida asked Willa about patience, which was the one she found hardest.
+Frida shook off the snow and hurried to a tiny bush she had planted herself.
 
-"I'm not patient by nature," Frida admitted. "I notice when things are wrong. I want them fixed quickly."
+"Tomorrow is the Berry Festival," said Frida. "I want nine shiny berries. Right now. Today."
 
-"What have you tried?"
+The little bush had exactly zero berries. It had one leaf, and the leaf looked tired.
 
-"I've been practicing pausing before I respond when I'm frustrated. Counting to five."
-
-"How's that going?"
-
-"Sometimes I get to three," said Frida.
-
-Willa laughed. "Three is more than zero."
-
-"It doesn't feel like much."
-
-"Frida," said Willa, "the tree doesn't look different between day one and day five. It looks different between year one and year five. Three counts is a root deepening."
-
-They came around the far bend of the Orchard Iceway where the oldest apple tree stood — the one Cleo always sketched, the one that was perfectly round in summer and perfectly sculpted in ice in winter, that had been growing in the orchard for sixty years.
-
-"How long do you think this took?" said Willa, looking at the tree.
-
-Frida thought about it. "Sixty years of slow."
-
-"Sixty years of slow," Willa agreed. "Good roots, regular seasons, some hard winters, some good ones. Now it's the most beautiful tree in the orchard and every creature in the valley knows it."
-
-Frida looked at the tree for a long moment.
-
-"You're saying I'm at year two."
-
-"I'm saying you're at year two. Which is still years ahead of year one, and decades before year sixty." Willa pushed off. "Also: you noticed Wida Wren's supplies without being asked. That's not nothing. That's the tree making its first recognizable branch."
-
-Frida skated after her.
-
-She thought about her journal entries. The small daily things: the pauses, the noticings, the three-counts of patience, the moments of choosing kindness over convenience. None of them dramatic. All of them real.
-
-By the time they came back around to the start of the Orchard Iceway, the sun was setting and the tree-shadows were long and blue across the snow and Frida thought: *next winter I will be a little further along than this winter.* Not there. Just further.
-
-That was enough. That was, in fact, exactly right.
-
-Character that grows is patient with its own growing. It keeps the roots down and waits for the seasons to do their work.
+"I'm working on patience too," said Frida, tapping her foot. "I'd like that finished by lunch."
 
 ---
 
+Frida blew warm breath on the bush. Nothing. She sang it a song. Nothing.
+
+She gave it a gentle tug, to help. The one tired leaf fell off. Flutter. Plip.
+
+Frida's ears went flat. "Grrr. I count to five when I'm frustrated. Sometimes I get to three."
+
+"Three is more than zero," said Willa. "The smallest step is still a step."
+
 ---
 
-## Cozy Landing
+The snow wiggled. Up popped a teal frog-like creature with a green bulb on its back.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+"Bulba!" said Bulbasaur, and its bulb glowed as bright as a lantern.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Vines whooshed out. Bushes sprang up everywhere. Berries swelled to the size of snowballs.
 
-- **Inspiration:** Fruit of the Spirit — Galatians 5
-- **Theme Check:** Character that grows
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Berries piled up. And up. And UP. A rumbling avalanche of berries tumbled down the Iceway.
 
-## Snowy Giggle Check-In
+It buried Frida up to her nose and Willa up to the very tip of her beak.
 
-- What made you giggle most in **Story 85: Fruit of the Snow Spirit**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Bulbasaur sat on top of the berry mountain, munching one, perfectly pleased with its morning.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Frida chomped a giant berry. Her whole face scrunched. "SOUR!" said Frida. "Too fast is too sour!"
+
+Beside her, a tiny lavender scarf tail waved for help from deep inside the pile.
+
+Frida felt the frustration fizz up. She took a breath. One. Two. Three. Four. Five.
+
+"Five!" whispered Frida, amazed. "I got to five!"
+
+Gently, berry by berry, she dug until Willa popped out like a cork. Pop.
+
+---
+
+Together they skated round the far bend to the oldest apple tree in the orchard.
+
+Its ice-branches curled in a great sparkling crown, wide enough to shelter a whole family of hares.
+
+"How long did this take?" asked Willa.
+
+Frida's tail swished as she thought. "Sixty years of slow."
+
+"Good things grow like trees, little by little," said Willa. "A snowdrift happens overnight. A tree takes seasons."
+
+Frida looked at the tree a long time. "So I'm a tree at year two," said Frida.
+
+"A tree at year two that just counted to five," said Willa. "That's a brand new branch."
+
+---
+
+Three weeks later, Frida skated to her little bush, and gasped with both paws on her cheeks.
+
+On its new twig hung one plump red berry, shiny as a sled bell.
+
+It was the tiniest of the **winter berries** — bright red berries that cling to bushes all winter.
+
+Frida picked it carefully and split it in two. She gave Willa the bigger half.
+
+"Sweet," said Willa, chewing slowly. "The slow ones always are."
+
+---
+
+The sun sank low behind the orchard, and the tree shadows stretched long and blue across the snow.
+
+Frida and Willa sat under the old apple tree, shoulder to shoulder, eyes half closed.
+
+"Next winter," yawned Frida, "I'm going to get to six."
+
+---
 
 ## Goodnight Blessing
+May kindness grow in you like winter berries on a brave little bush. Be gentle with your growing. Good things take seasons, and you are right on time. Rest now, little one. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter day in an old frozen orchard with glassy ice-branches: a giant tumbling avalanche of snowball-sized red berries burying a red fox up to her nose and a tiny blue penguin up to her beak, a teal frog-like creature with a green bulb on its back sitting on top of the berry mountain munching happily, vines curling everywhere, palette of berry red, ice blue, leaf green and snow white.
+2. Character portrait — Frida Fox: a slim red fox with a white-tipped bushy tail, a cream chest and a little green knitted cowl, on silver skates, eyes shut tight and counting on her paw-pads with great concentration, snow sprinkled on her ears. Soft storybook lighting, cozy winter palette.
+3. Closing scene — a red fox and a tiny blue penguin in a long lavender scarf sitting shoulder to shoulder under a giant old apple tree with sparkling ice-branches, long blue shadows across the snow, a little bush nearby with one bare twig, warm low golden sunlight, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Fruit of the Snow Spirit at Orchard Iceway, featuring Frida Fox in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for orchard games in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Fruit of the Spirit — Galatians 5; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Orchard Iceway as characters gather for orchard games; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Fruit of the Spirit — Galatians 5, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `FRIDA` — Frida Fox: a slim red fox with a white-tipped bushy tail, a cream chest and a little green knitted cowl, on silver skates; voice: thoughtful, quick, earnest.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `BULBASAUR` — Bulbasaur: a teal frog-like Pokémon with a green bulb on its back; voice: cheerful, croaky, "Bulba!".
+- **Scenes:**
+  1. The Orchard Iceway on a bright winter morning: a winding skate path through old trees with glassy ice-branches, snow on the low boughs.
+  2. Beside the path in daylight: a tiny bush with one tired leaf, the orchard behind.
+  3. The tiny bush in daylight, a fox blowing and singing at it, one leaf falling.
+  4. The Iceway in daylight as vines whoosh out: bushes springing up, snowball-sized berries piling into a mountain.
+  5. The berry pile on the Iceway in daylight, a scarf tail waving from inside it.
+  6. The far bend of the Iceway in daylight: the oldest apple tree in the orchard with a great sparkling crown of ice-branches.
+  7. The little bush three weeks later in bright daylight, one plump red berry on a new twig.
+  8. Under the old apple tree as the sun sinks low, long blue shadows across the snow.
+- **Cameo shot:** beats 13–18, scene 4; speaks: yes
+- **Budget:** 592 narrated words · 38 beats · 8 scenes · est. 4:23

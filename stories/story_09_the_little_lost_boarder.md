@@ -1,216 +1,129 @@
 # Story 9: The Little Lost Boarder
-### *Inspired by The Parable of the Lost Sheep — Luke 15:1–7*
-**Characters:** Nora Snowmane, Willa Wobble, and a very small, very lost penguin named Dot
-**Setting:** The Deep Powder Forest, evening into night
+
+**Main Character:** Nora Snowmane
+**Guest Characters:** Dot, a very small lost penguin; Magnus Meltsworth; Willa Wobble
+**Bible Inspiration:** The Parable of the Lost Sheep (Luke 15:1–7)
+**Setting:** The Warming Hut and the Deep Powder Forest, on a snowy night
 **Theme:** You are always worth finding. No one is left behind.
+**Snow Spotlight:** **snowdrift** — a pile of snow heaped up by the wind
+**Cameo:** Shaun the Sheep — pops up in the forest, confidently herds the search party in a big circle, and leads them right back to where they started
 
 ---
 
-> *This one is for anyone who has ever felt lost. Lie down. Let the dark be safe tonight.*
+As night fell, the Warming Hut glowed like a lantern, and everyone came stomping in from the slopes.
+
+By the door stood Nora Snowmane with her cocoa, counting softly, the way she always did.
+
+Magnus Meltsworth tried to come in with his ancient planks sideways. Clonk. Stuck. He turned. CLONK.
+
+Willa Wobble tugged the planks straight, and Magnus popped through the door like a cork.
+
+That day, six little penguins from Eastern Ridge had come for their first ride. Nora counted five.
+
+"One is missing," said Nora. "The smallest one, with the big red mittens."
 
 ---
 
-## Opening Wink
+Magnus looked around the full, warm, noisy hut. "Looks like everyone's here," said Magnus.
 
+"One is missing," said Nora again, and wrapped her knitted blue shawl tight.
 
-*Revision Pass 3 Spark:* A tiny seal pup became the official cheer captain and took this role very seriously.
+Magnus sighed a sigh as long as a ski run. "Fine. My one noble act for the week."
 
-When one tiny boarder goes missing, the whole valley turns into a determined, snow-booted search party.
-
-## The Story
-
-**Nora Snowmane** looked after a great many animals.
-
-This was not an official position. No one had appointed her. It had simply happened the way some things happen — gradually, naturally, inevitably — because Nora was the kind of bear who noticed things. She noticed when someone was sitting alone at the Warming Hut. She noticed when someone hadn't come to dinner. She noticed when something was missing.
-
-She always noticed.
+Willa held up a spare lavender scarf. "For the little one," said Willa. "In case she's cold."
 
 ---
 
-On an evening in deep winter, the valley animals came in from the slopes one by one, stomping snow off boots and skis in the Warming Hut porch, filling the hut with noise and steam and the smell of cocoa and wet wool.
+The Deep Powder Forest at night was hushed and blue, the snow glowing faintly under the stars.
 
-Nora counted as they came in. She always counted. Not loudly, not in a way anyone noticed. Just kept a soft running tally, name by name, in the back of her mind.
+Nora glided slowly between the pines, listening. Magnus creaked along behind her on his planks.
 
-*Bjorn — yes. Finnegan — yes (crashed through the door). Cleo — yes. Barnaby — yes (brought extra fish crackers). Aurora — yes. Magnus — yes (grumbling about something). The glacier foxes — yes. Teddy — yes. Tilda — yes.*
+At the fork in the trail lay something small and red. One huge mitten, three sizes too big.
 
-The hut was warm and full and noisy.
+"She came this way," said Nora, holding it up like a treasure.
 
-Nora's count was one short.
+But the wind had brushed fresh snow over every track. Both trails looked exactly the same.
 
-She stood very still. She ran through it again. *One short.* Not one of the familiar faces she'd been counting for years — someone different. Someone new.
-
-That afternoon, a group of young penguins had come down from the Eastern Ridge for their first day on the valley slopes. Nora had watched them arrive — six small penguins in a cluster, wide-eyed and excited. She had counted six coming in.
-
-She counted five in the hut.
-
-*Dot.*
-
-The smallest one. The one with the secondhand snowboard and the red mittens three sizes too big. The one who'd gone quiet when the bigger penguins started showing off, and drifted slightly to the edge of the group, and—
-
-Nora was already putting her coat on.
+Magnus scratched his head. "Left? Right? Up a tree?" said Magnus. "I'm a bear, not a compass."
 
 ---
 
-"Where are you going?" said Magnus, from his corner.
+From behind a pine, a fluffy black-faced sheep stood up on his hind legs. It was Shaun!
 
-"One is missing," said Nora.
+Shaun looked at the fork. He looked at the mitten. He nodded very confidently. "Baa," said Shaun.
 
-Magnus looked at the full, warm, noisy hut. "It looks like everyone's here."
+Off trotted Shaun, and Nora and Magnus followed. Through the pines. Over a log. Around a big rock.
 
-"One is missing," said Nora again. She buttoned her coat.
+Shaun led on, proudly. Around another big rock. Over a very familiar log. Through some very familiar pines.
 
-Magnus stood up. *Fine. But I'm only doing this once.* He was already putting on his jacket.
+Then the trees opened, and there stood the Warming Hut, glowing, right where they'd started.
 
-Nora looked at him. "You don't have to—"
-
-"Obviously I'm coming," Magnus said, not looking at her.
+Shaun bowed proudly on the porch, gave one cheeky "baa," and sat down on the step to rest.
 
 ---
 
-They went out into the dark.
+"We've been herded," groaned Magnus. "In a circle. By a sheep."
 
-The valley at night in deep winter was a different world: blue-black, still, the snow glowing faintly in the starlight, the trees standing like dark columns in the Deep Powder Forest. The temperature had dropped sharply. The trail markers were half-buried in new powder.
+Nora closed her eyes, stood very still in the snow, and listened with her whole heart.
 
-Nora followed the edge of the Eastern Ridge trail. Magnus followed Nora. They didn't speak much. The snow was soft and absorbed their footsteps.
+Far off, smaller than a snowflake landing, came a sound. "...hello?"
 
-After twenty minutes, Nora stopped.
+Nora glided toward it, quick and steady, her blue shawl streaming out behind her.
 
-She had heard something. Very small. Almost nothing.
+Under a big pine rose a deep **snowdrift** — a pile of snow heaped up by the wind.
 
-*"...hello?"*
-
-They followed the sound.
-
-In a hollow at the base of a large pine, tucked into the snow on all sides, was **Dot**: the smallest penguin, red mittens too large for her flippers, secondhand snowboard lying flat beside her. She had taken a wrong turn when the trail forked and gotten turned around in the forest. She'd been sitting in the hollow for two hours, getting colder, hoping someone would come.
-
-"Hello, Dot," said Nora.
-
-Dot looked up. Her eyes were red around the edges. "How did you — how did you know I was—"
-
-"I always count," said Nora simply.
+In a little hollow inside it sat Dot, one red mitten on, her secondhand board beside her.
 
 ---
 
-She wrapped Dot in her great warm polar bear coat. Magnus carried Dot's snowboard under one enormous arm — because his hands were free, he said, not for any other reason. They walked back through the dark forest, and Nora murmured to Dot about the trees and the stars and the way the snow looked different at night, and Dot, slowly, stopped shaking.
+"Hello, Dot," said Nora softly, kneeling down.
 
-When they came back through the Warming Hut door, the noise briefly stopped.
+Dot's eyes went round. "How did you know I was gone?" said Dot.
 
-Nora set Dot down carefully in front of the fire. Barnaby immediately appeared with cocoa. Willa, who had been quietly worried, put a spare lavender scarf around Dot's neck. The other five Eastern Ridge penguins crowded around.
+"I always count," said Nora, and wrapped her in the lavender scarf and the big blue shawl.
 
-Herschel looked at Nora over the tops of his whiskers with an expression of deep, quiet recognition.
+Magnus scooped up Dot's board. "My paws were free," he grumbled. "That's the only reason."
 
-"One short?" he said softly.
+"But there were so many others," said Dot. "Why come out in the snow for just me?"
 
-"One short," said Nora. "Not anymore."
-
----
-
-Later, after Dot was warm and fed and the whole hut had returned to its comfortable uproar, Dot tugged on Nora's sleeve.
-
-"You came for *me*?" she said. She made it sound like the most surprising thing in the world. "You didn't even know me. You came looking in the dark for *me*?"
-
-Nora looked at her for a moment.
-
-"You were missing," she said. "Of course I came."
-
-Dot thought about this.
-
-"But there were" — she gestured at the full, warm, loud hut — "so many others. You could have just—"
-
-"No," said Nora gently. "I couldn't."
-
-She tucked the great coat tighter around Dot's small shoulders.
-
-*"You can't not look for the one who is lost,"* she said. *"That's not how love works."*
+"Love always goes looking for the one who's lost," said Nora. "Every single time."
 
 ---
 
-Dot fell asleep in Nora's coat, in front of the fire, in the warmth and noise of the Warming Hut, and she slept so deeply and so safely that she didn't wake until morning — and when she woke, someone had found her mittens in the pocket of the coat and folded them carefully next to her head.
+Back at the Warming Hut, the noise stopped. Then it burst into the biggest cheer of the winter.
 
-She never did find out who.
+Willa wound the lavender scarf once more around Dot. Now it went four times around, like hers.
 
-She suspected everyone.
+Dot nestled by the fire in Nora's shawl, holding both red mittens, and fell fast asleep.
+
+Outside, the wind piled a fresh snowdrift against the door, like a big soft pillow.
+
+Nora counted one more time, very softly. Six. Then she smiled into her cocoa.
 
 ---
-
-## Cozy Landing
-
-No one is ‘too small to search for’ and no one is ‘too far to bring back.’ Not in Frostpeak.
-
-## Allegory Fun Alignment (Revision Pass 2)
-
-- **Inspiration:** Lost Sheep
-- **Theme Check:** No one is too small or too lost.
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (penguin wipeout save, seal applause, narwhal cameo, etc.).
-
-## Snowy Giggle Check-In
-
-- What was the silliest moment in **9: The Little Lost Boarder**?
-- Which character would you want beside you on a snowy adventure tonight?
-- If you could add one funny winter creature to this story (narwhal, seal, puffin, arctic fox, etc.), who would it be and what chaos would they cause?
-
-## Fun Theme Checklist (Revision Pass 1)
-
-- ✅ Theme core: **Everyone is worth finding**
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
 
 ## Goodnight Blessing
+You are always worth finding. Whenever you feel small or far away, love comes looking and counts you in. Snuggle down safe and warm, little one. You are home. Goodnight.
 
-*Close your eyes, precious one.*
-*If you ever feel lost —*
-*in the dark forest of a hard day,*
-*in a hollow in the cold —*
-*someone is already counting.*
-*Someone already noticed you were missing.*
-*Someone is already walking toward you through the dark.*
-*You are always worth finding.*
-*Always.*
-*Goodnight. You are counted. You are loved.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy pine forest at night under stars: a small fluffy white sheep with a black face standing on his hind legs, confidently leading a calm cream polar bear in a knitted blue shawl and a grumpy old polar bear on wooden ski planks in a big circle, their own tracks looping behind them, a glowing log hut peeking through the trees right where they started. Deep blue, silver and warm lantern gold, funny and gentle.
+2. Character portrait — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns, standing still in the snowy night with her eyes closed, listening, one huge red mitten held gently in her paw. Soft storybook lighting, starry forest background.
+3. Closing scene — inside a warm log hut at night: a very small grey penguin wrapped in a lavender scarf and a big blue shawl asleep by a crackling fire holding two red mittens, a calm polar bear smiling into her cocoa, a tiny blue penguin in a matching lavender scarf curled beside her, a soft snowdrift pressed against the window. Amber firelight and deep blue, very cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**
-> Night in the Deep Powder Forest. A tiny penguin sits in a hollow at the base of a pine, red mittens too big for her flippers, snowboard beside her, snow falling gently. In the distance, through the dark trees: two warm glowing lanterns approaching — a great polar bear and a grumpy polar bear, coming toward her through the blue-dark. Style: intimate, tender, the contrast between small lost figure and approaching warmth.
-
-**Scene 1 — Nora Counts:**
-> Inside the warm, crowded Warming Hut. From Nora's perspective: animal after animal entering, each one mentally ticked off. The hut is golden and noisy. Then: Nora's face. Still. The moment she knows. One count short. Style: the warm chaos of the hut against Nora's quiet, certain focus.
-
-**Scene 2 — The Night Forest:**
-> Nora and Magnus walking through the Deep Powder Forest at night. Tall dark pines, snow glowing faintly blue in starlight. Two small lanterns bobbing. The forest is vast and quiet. They walk steadily, purposefully. Style: beautiful and slightly eerie — the dark is safe in their company.
-
-**Scene 3 — The Return:**
-> Nora carrying Dot wrapped in her huge coat, back through the Warming Hut door. Light and warmth pouring out. The crowd inside parting and crowding in. Barnaby with cocoa. Willa with a scarf. Five little penguins crowding around. Magnus quietly setting down the snowboard. Everything warm and right. Style: golden, joyful, complete.
-
----
-
-## Video Prompts
-
-**The Count:**
-> Close-up sequence: animals entering the Warming Hut one by one. Nora's quiet, watching eyes. Each one checked off in the soft counter of her gaze. The door closes. Silence. Nora's face. Beat. She stands. Puts on coat. Music shifts from warm busy hut sounds to a single quiet note.
-
-**The Forest:**
-> The two bears walking through the dark forest. Footsteps in fresh powder. Lanterns swinging. The forest is blue and still and vast. Then: the tiny voice. "...hello?" The bears stop. Nora tilts her head. They follow the sound. Music: one searching melody, tender and unhurried.
-
-**The Discovery and Return:**
-> Nora finds Dot in the hollow. Wraps her. Carries her. The forest walk back is warm despite the cold — Nora murmuring, Dot's eyes clearing, Magnus carrying the snowboard with studied casualness. The Warming Hut in the distance, warm light in the windows. The door opens. The golden light falls out. Music: the warmest, fullest swell of the whole story. Then gently down as Dot falls asleep in the coat.
-
----
-
-*Goodnight. You are always counted. Always found.*
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-Use these add-ons with every image/video prompt in this story to keep visuals consistent and lively.
-
-- **Character Lock:** Keep **Willa + Nora** visually consistent across shots (same outfit colors, board/ski design, and size relationships).
-- **Style Lock:** cozy storybook fantasy, soft volumetric snowfall, aurora glow, warm rim-light, expressive faces, playful motion arcs.
-- **Camera Mix:** include at least one **wide establishing shot**, one **medium character performance shot**, and one **low-angle action shot**.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, joyful group reactions.
-- **Kid-Safe Tone:** wonder + comedy, never frightening; challenges feel adventurous, not scary.
-- **Negative Prompt (optional):** no horror, no photoreal harshness, no gloomy desaturated palette, no weapons, no realistic peril.
-
+## Animation Notes
+- **Cast:**
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+  - `DOT` — Dot: a very small grey-and-white fairy penguin with round worried eyes, red mittens three sizes too big on her flippers and a scuffed secondhand snowboard; voice: tiny, shy, hopeful.
+  - `MAGNUS` — Magnus Meltsworth: a grumpy old polar bear with bushy white eyebrows and a patched brown scarf, on ancient scuffed wooden ski planks; voice: gravelly, grumbly, soft.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `SHAUN` — Shaun the Sheep: a small fluffy white sheep with a black face, black legs and a tuft of wool on his head, standing on his hind legs; voice: a cheeky "baa".
+- **Scenes:**
+  1. The Warming Hut at nightfall: glowing windows, a snowy porch, a doorway crowded with skis and boards, friends stomping in.
+  2. Inside the Warming Hut at night: warm, full and noisy, a fire, cocoa mugs, a spare lavender scarf.
+  3. The Deep Powder Forest at night: hushed blue snow under stars, tall pines, a fork in the trail with one huge red mitten.
+  4. The forest at night: a small black-faced sheep leading a loop through pines, a log and a big rock, ending at the glowing Warming Hut porch.
+  5. Deep in the forest at night: a big pine with a deep snowdrift heaped at its foot, a tiny hollow inside.
+  6. The snowdrift hollow at night: a small penguin wrapped in a lavender scarf and a blue shawl, a secondhand board.
+  7. Inside the Warming Hut at night: a crackling fire, a small penguin asleep in a shawl, a snowdrift against the door.
+- **Cameo shot:** beats 17–22, scene 4; speaks: yes
+- **Budget:** 634 narrated words · 39 beats · 7 scenes · est. 4:40

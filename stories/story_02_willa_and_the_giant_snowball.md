@@ -1,240 +1,140 @@
 # Story 2: Willa and the Giant Snowball
-### *Inspired by David and Goliath — 1 Samuel 17*
-**Characters:** Willa Wobble, Aurora Frostholm, Bjorn Bigpaws, and Grumble the Colossal Snow Creature
-**Setting:** The Glitter Gully, The Peak of Plenty
+
+**Main Character:** Willa Wobble
+**Guest Characters:** Grumble, a towering grumpy snow creature; Bjorn Bigpaws; Aurora Frostholm
+**Bible Inspiration:** David and Goliath (1 Samuel 17)
+**Setting:** Glitter Gully, a sparkling ravine of frozen waterfalls, on a bright morning
 **Theme:** Courage, faith over size, the heart that doesn't quit
+**Snow Spotlight:** **powder** — fresh, fluffy, untouched snow
+**Cameo:** Snorlax (Pokémon) — tumbles down the gully as a second giant snowball and dozes off right in Willa's way
 
 ---
 
-> *Settle in. Pull your blanket up. This is a story about the smallest penguin in the valley — and why smallest doesn't mean least.*
+Glitter Gully sparkled in the bright morning, its frozen waterfalls throwing rainbows across the snow.
+
+At the top stood Willa Wobble, the tiniest penguin in Frostpeak, on a board like a cookie tray.
+
+She tightened her lavender scarf, wrapped four times. The tail still trailed. She stepped on it. Flop.
+
+"Today," said Willa, popping back up, "I ride the whole Gully. Top to bottom. Through every rainbow."
+
+Below lay perfect **powder** — fresh, fluffy, untouched snow — waiting for her first tiny track.
 
 ---
 
-## Opening Wink
+Then KRRR-BOOM. The gully shook, and snow sneezed off every icicle.
 
+Up rose Grumble, a towering grumpy snow creature, as tall as four polar bears stacked up.
 
-*Revision Pass 3 Spark:* Somewhere off-trail, a seal slapped the ice like a tiny drumroll for destiny.
+His eyes were two frozen blue stones. His eyebrows were two very annoyed icicles.
 
-If courage were measured in inches, Willa would still break the mountain’s scoreboard.
+"GLITTER GULLY IS MINE," boomed Grumble. "NO RACING. NO CARVING. AND NO RAINBOWS. THEY TICKLE."
 
-## The Story
-
-**Willa Wobble** was the tiniest penguin in all of Frostpeak Valley.
-
-We are talking *tiny*. She was so small that her purple snowboard was barely bigger than a dinner tray. She was so small that her lavender scarf — knitted by her grandmother, who loved her dearly — wrapped around her neck four times and still had enough left over to trip on. She was so small that when she stood next to Bjorn Bigpaws, she looked like a footnote next to a very large book.
-
-But Willa had the most powerful heart in the valley.
-
-She just didn't know it yet.
+He shoved a giant snowball into the gully like a front door, and sat on it.
 
 ---
 
-One winter morning, the animals of Frostpeak Valley woke to a terrible sound.
+Bjorn Bigpaws swelled his chest to its most impressive size. "Now see here," said Bjorn.
 
-It was a sound like boulders being knocked together, like an avalanche deciding to take a nap, like thunder that had eaten too much for breakfast. It rattled the Cocoa Warming Hut windows. It shook the pine trees in the Deep Powder Forest. It sent little cascades of snow sliding off every rooftop in the valley.
+Grumble nudged a snowball down the slope. It bowled Bjorn over, poof, into the soft snow.
 
-*KRRRR-BOOOOOM.*
+"I did not fall," said Bjorn, legs in the air. "I descended with style."
 
-Everyone gathered at the base of Glitter Gully — the sparkling ravine where frozen waterfalls made rainbow prisms on sunny days — and stared upward.
+Aurora Frostholm zoomed up on her shimmering skis. "Race you to the bottom, big fella!" said Aurora.
 
-There, blocking the entire entrance to the Gully, was **Grumble**.
-
-Grumble was a snow creature. Not a snowman — snowmen were friendly and wore scarves and had carrot noses and smiled. Grumble was something else entirely. He was a towering mass of packed ice and ancient snow, as tall as four polar bears stacked up, with icicle fingers as long as ski poles and a face like a cliff that had decided to be annoyed. His eyes were two frozen blue stones. His voice, when he spoke, sounded like a mountain talking.
-
-"GLITTER GULLY," boomed Grumble, "IS **MINE** NOW. NO MORE RACING. NO MORE CARVING. NO MORE OF YOUR SILLY GLITTERY PRISM NONSENSE. I HAVE MOVED IN AND I AM NOT LEAVING."
-
-The animals of Frostpeak Valley looked at each other.
-
-Bjorn stepped forward — he was the biggest, after all. He adjusted his ear (the bent one) with dignity, puffed up his chest to its most impressive size, and said, in his most imposing polar bear voice:
-
-"Now see here—"
-
-Grumble flicked one enormous icicle finger and Bjorn's thermos went flying into a snowdrift thirty feet away.
-
-Bjorn retrieved his thermos. He stood very still. "I see," he said quietly, and stepped back.
-
-Aurora tried next. She whooshed up on her iridescent skis, laughing, her eyes bright as ice.
-
-"Hey, big fella! Race you to the bottom of — "
-
-Grumble blew a breath like a blizzard and Aurora's skis got stuck in a sudden sheet of fresh ice.
-
-"Hmm," said Aurora, still smiling, but with slightly more respect.
-
-One by one, the animals tried. The snow foxes were too scared. Finnegan tried a running charge and tripped over his own snowboard before getting anywhere near Grumble. Barnaby offered snacks, which Grumble knocked away with a BOOM that sent fish crackers raining over half the valley.
-
-Nobody could move him.
-
-Nobody could even get close.
-
-The animals sat in a dejected huddle at the base of the Gully, and the prism rainbows that usually danced across the snow were gone, blocked by Grumble's enormous shadow.
-
-Then a very small voice said:
-
-*"I'll go."*
-
-Everyone turned.
-
-Willa Wobble stood at the back of the crowd, lavender scarf wrapped four times around her neck, purple board under her arm, brown eyes perfectly steady.
-
-The animals stared at her.
-
-"Willa," said Aurora gently, "he's... rather large."
-
-"Yes," said Willa.
-
-"And you're rather..." Aurora tried to find a kind word.
-
-"Small," said Willa. "I know." She adjusted her scarf. *"The smallest step is still a step."*
-
-Bjorn put one large paw on her shoulder. "Little one, you don't have to—"
-
-"I know I don't have to," said Willa. "I *want* to." She looked up at him with those steady, quiet eyes. "Will you trust me?"
-
-Bjorn looked at her for a long moment. Then he stepped aside.
+Grumble blew one blizzard breath. Aurora froze mid-whoosh, frosty as a statue, still grinning.
 
 ---
 
-Willa didn't charge at Grumble. She didn't shout or posture or try to look bigger than she was.
+The rainbows went gloomy in Grumble's big blue shadow. Everybody huddled at the bottom.
 
-She *studied* him.
+"I'll go," said a very small voice. Everyone turned, and had to look down quite a long way.
 
-She walked slowly around the edge of the Gully — very small, very quiet, very careful — watching the way the ice had formed in his body. She noticed something. Where the frozen waterfall had once flowed, there was a seam — a thin line in the ice running from the ground all the way up to just beneath Grumble's left shoulder. Old ice meets new ice. A crack that hadn't fully sealed.
+"Willa," said Aurora gently, thawing out, "he's rather large."
 
-Willa reached into her vest pocket and pulled out five smooth, perfectly round snowballs she had been keeping cold there all morning. She had packed them herself, dense and precise. Her grandmother had taught her: *A small thing, thrown with care, can do what a large thing thrown with fury cannot.*
+"And I'm rather small," said Willa, straightening her scarf. "The smallest step is still a step."
 
-She took a deep breath.
-
-She wound back her tiny flipper.
-
-The first snowball hit the seam.
-
-A sound like a whisper. A hairline crack appeared.
-
-Grumble looked down. "...what was—"
-
-*Thwack.* Second snowball. Right on the crack. It spread an inch.
-
-"HEY—"
-
-*Thwack. Thwack.*
-
-The crack raced upward like lightning through the ice — up Grumble's left side, across his shoulder, and with a sound like a thousand icicles all deciding to laugh at once—
-
-**CRASH.**
-
-Grumble's left side calved off like a glacier, tumbling into a sparkling heap of harmless ice chunks that scattered across the snow and immediately caught the morning light and threw rainbow prisms in every direction.
-
-What remained was much smaller. Still grumbly. But smaller.
-
-And somehow, in the explosion of light and ice, Grumble looked... confused. He looked down at his own reduced self. He looked at the tiny penguin in the lavender scarf standing in front of him, snowball still in flipper.
-
-*"...how,"* he said, in a voice no longer like boulders — more like one boulder, sitting quietly.
-
-"I looked for the truth in you," said Willa simply. "And the truth was that you weren't as solid as you seemed."
-
-Grumble was quiet for a long time.
-
-Then, in a voice very small for something his size, he said: *"I'm... lonely, I think. That's mostly why I was being so dreadful."*
-
-Willa sat down in the snow beside what was left of him. "Would you like to have some cocoa?"
-
-She didn't say *I told you so.* She didn't take a victory lap. She just sat.
-
-The prisms came back across the snow, dancing, glittering, lighting up the whole Gully.
-
-Bjorn, watching from a distance with his thermos halfway to his lips, said quietly: *"Extraordinary."*
+Bjorn's bent ear drooped with worry. Then he stepped aside. "Go on, little one," said Bjorn.
 
 ---
 
-That afternoon, Grumble — considerably smaller now, and wearing one of Barnaby's spare scarves — sat at the bottom of Glitter Gully and cheered for every animal who came carving through the prisms.
+Willa had taken three steps when a second giant snowball came tumbling down the gully, snoring.
 
-He turned out to be an excellent cheerer.
+It thumped to a stop. The snow fell away, and there lay Snorlax, huge and teal.
 
-And the tiniest penguin in the valley? She went back to the top of the Gully, strapped on her tiny purple board, and dropped in with perfect, quiet precision.
+Snorlax stretched flat across the gully, yawned enormously, and began to doze.
 
-Not the loudest. Not the biggest.
+"That is MY blocking spot!" boomed Grumble. Snorlax snored back so hard Grumble's eyebrows rattled.
 
-Just the truest.
+Now there were two giants in the way. One grumpy. One snoring. Both enormous.
+
+So Willa tiptoed over Snorlax's big tummy, too tiny to wake him. He smiled and snored on.
 
 ---
 
-## Cozy Landing
+Willa shuffled slowly around Grumble's feet, looking very carefully.
 
-So if you ever feel small, be Willa-small: steady feet, brave heart, and one excellent first step.
+There! A thin seam ran up his side, where old ice met new ice.
 
-## Allegory Fun Alignment (Revision Pass 2)
+From the folds of her scarf she took five small snowballs, round and perfectly packed.
 
-- **Inspiration:** David & Goliath
-- **Theme Check:** Small rider, big courage, bigger heart.
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (penguin wipeout save, seal applause, narwhal cameo, etc.).
+"What are those for?" sniffed Grumble. "Tickling?"
 
-## Snowy Giggle Check-In
+Willa wound up her tiny flipper. Thwack! The first snowball hit the seam. A hairline crack appeared.
 
-- What was the silliest moment in **2: Willa and the Giant Snowball**?
-- Which character would you want beside you on a snowy adventure tonight?
-- If you could add one funny winter creature to this story (narwhal, seal, puffin, arctic fox, etc.), who would it be and what chaos would they cause?
+Thwack. Thwack. Thwack. Thwack. The crack zipped up his side like a coat zipper.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core: **Courage over size**
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+CRASH. Grumble's icy crust slid away in shining chunks that threw rainbows everywhere.
+
+Underneath sat a much smaller snow creature, soft and lumpy, blinking. Still grumpy. Much smaller.
+
+"How?" said Grumble, in a voice like one pebble instead of a whole mountain.
+
+"I looked for the true you," said Willa. "You were softer than you seemed."
+
+Grumble's lip wobbled. "I was lonely," said Grumble. "Being scary was easier than saying so."
+
+Willa sat down beside him in the snow. "Would you like some cocoa?" said Willa.
+
+"Brave isn't big," said Bjorn softly. "Brave is the tiniest one taking the next step."
+
+---
+
+That afternoon, Grumble sat at the bottom of the Gully in a borrowed scarf, cheering every rider.
+
+He turned out to be an excellent cheerer. His roars only made happy echoes now.
+
+At last, Willa dropped in, carving one tiny track through the fresh powder and every rainbow.
+
+At the bottom, she leaned against Grumble's soft side, sipped her cocoa, and gave a small, proud yawn.
+
+---
 
 ## Goodnight Blessing
+You are not too little for anything that truly matters. Courage is the biggest heart, not the biggest body. Rest now, brave one, exactly the right size. Goodnight.
 
-*Close your eyes, small and precious one.*
-*You are not too little for anything that truly matters.*
-*Courage isn't about being the biggest in the room.*
-*It's about having the biggest heart.*
-*You are braver than you know.*
-*Stronger than you feel.*
-*And wonderfully, perfectly, exactly the right size.*
-*Goodnight. Sleep well, brave one.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a sparkling ravine of frozen waterfalls on a bright morning: a towering grumpy lumpy snow creature with frozen blue stone eyes and icicle eyebrows sitting on a giant snowball, a huge round teal-and-cream bear-like creature lying flat across the ravine floor dozing with a big smile, and a tiny little blue penguin in a long lavender scarf tiptoeing across its tummy carrying a tiny purple snowboard. Rainbow prisms, icy blues, lavender and teal, playful and gentle.
+2. Character portrait — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, standing on a tiny purple snowboard, one flipper wound back holding a small perfectly round snowball, steady determined smile. Soft storybook lighting, glittering ice background.
+3. Closing scene — golden afternoon at the bottom of a ravine of frozen waterfalls: a small soft lumpy snow creature in a borrowed striped scarf cheering, a tiny blue penguin in a lavender scarf leaning against him sipping cocoa, a huge polar bear with one bent ear and an athletic polar bear on shimmering iridescent skis watching, rainbow prisms drifting across the powder. Warm gold and soft blue, cozy and calm.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**
-> A tiny penguin in a lavender scarf stands calmly in front of a towering, grumpy ice creature blocking a sparkling ravine. Behind her, a crowd of polar bears and penguins watch with wide eyes. The little penguin has a perfect snowball in one flipper. Rainbow light sparkles everywhere. Style: watercolor children's book, warm and magical, strong contrast between the tiny hero and the giant creature.
-
-**Scene 1 — The Crowd's Attempt:**
-> A chaotic scene: a large polar bear's thermos flying through the air; a polar bear on iridescent skis frozen mid-slide; a round penguin with a backpack looking at scattered fish crackers. All animals looking up at a looming, grumpy snow giant. Style: funny and expressive, energetic line art with soft color washes.
-
-**Scene 2 — Willa Studies the Ice:**
-> A tiny penguin walks slowly, thoughtfully around the base of a giant ice creature. She has a slight smile, a knowing look. Her lavender scarf trails behind. The giant ice creature looks confused that someone this small seems unafraid. Style: detailed and intimate, warm morning light through ice and snow.
-
-**Scene 3 — Rainbow Explosion:**
-> The moment the ice creature's side shatters — a cascade of sparkling ice chunks fills the air, catching the light and throwing prisms and rainbows in every direction across the snow. A tiny penguin stands in the center of the explosion, perfectly calm, arm still extended from the throw. Style: spectacular, joyful, luminous, a full-page splash.
-
----
-
-## Video Prompts
-
-**Opening:**
-> Low camera angle looking up at a towering snow creature blocking a sparkling mountain ravine. The creature BOOMS and ice trembles. Prisms from frozen waterfalls are extinguished by its shadow. Score: low, ominous horns. Camera pulls back to show a crowd of animals at the bottom, very small. 3D animated style, dramatic lighting.
-
-**The Five Snowballs:**
-> Slow motion close-up of a tiny penguin's flipper winding back. The snowball leaves in perfect slow motion, spinning, catching the light. Impact on the ice seam — crack appears. Repeat four times, each crack larger, music building in tension and then wonder. Final throw — the ice shatters in a cascade of light and prisms. Music explodes into joy.
-
-**The Cocoa Scene:**
-> Warm, gentle scene: a tiny penguin sits beside a now-much-smaller, slightly sheepish ice creature. They both hold mugs of cocoa. Barnaby the round penguin brings a scarf and wraps it around the creature. Other animals cautiously join. Rainbow light dances over them all. Soft, warm piano melody. Quiet and tender. Fade to soft blue evening light.
-
----
-
-*Goodnight, brave heart. The prisms are all yours.*
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-Use these add-ons with every image/video prompt in this story to keep visuals consistent and lively.
-
-- **Character Lock:** Keep **Willa** visually consistent across shots (same outfit colors, board/ski design, and size relationships).
-- **Style Lock:** cozy storybook fantasy, soft volumetric snowfall, aurora glow, warm rim-light, expressive faces, playful motion arcs.
-- **Camera Mix:** include at least one **wide establishing shot**, one **medium character performance shot**, and one **low-angle action shot**.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, joyful group reactions.
-- **Kid-Safe Tone:** wonder + comedy, never frightening; challenges feel adventurous, not scary.
-- **Negative Prompt (optional):** no horror, no photoreal harshness, no gloomy desaturated palette, no weapons, no realistic peril.
-
+## Animation Notes
+- **Cast:**
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `GRUMBLE` — Grumble: a towering lumpy snow creature as tall as four polar bears, two frozen blue stone eyes, icicle eyebrows and long icicle arms (after scene 7: a much smaller, soft, lumpy snow creature with the same blue eyes); voice: booming, grumpy, lonely.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `AURORA` — Aurora Frostholm: an athletic young polar bear with a swirl of shimmering fur on her brow, on iridescent skis that shift green, pink and violet like the northern lights; voice: sparky, fast, laughing.
+  - `SNORLAX` — Snorlax: a huge round sleeping teal-and-cream bear-like creature with closed eyes and a big belly, lying flat across the road; voice: a snore.
+- **Scenes:**
+  1. The top of Glitter Gully on a bright morning: frozen waterfalls, rainbow prisms, a long slope of untouched powder.
+  2. The gully entrance by day: the snow heaving up into a towering grumpy snow creature, a giant snowball wedged in the gully like a door.
+  3. The gully slope by day: a snowball bowling down, a soft snowy dip, a polar bear on shimmering skis frosted still.
+  4. The bottom of the gully in a big blue shadow, rainbows dimmed, friends huddled together.
+  5. The gully floor by day: a second giant snowball tumbling down, a huge teal-and-cream creature dozing flat across the path.
+  6. Around the snow creature's feet by day: a thin seam in the ice up his side, five small snowballs.
+  7. The gully as the icy crust falls away: shining ice chunks, rainbows everywhere, a small soft snow creature blinking.
+  8. The bottom of Glitter Gully in golden afternoon light: rainbow prisms back, one tiny track through the powder.
+- **Cameo shot:** beats 21–26, scene 5; speaks: no
+- **Budget:** 663 narrated words · 43 beats · 8 scenes · est. 4:54

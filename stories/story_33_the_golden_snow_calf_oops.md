@@ -1,194 +1,138 @@
 # Story 33: The Golden Snow-Calf Oops
-### *Inspired by The Golden Calf — Exodus 32*
-**Characters:** Glint Magpie, Cleo Coldwater  
-**Setting:** Frostpeak Valley, Festival Plaza  
+
+**Main Character:** Cleo Coldwater
+**Guest Characters:** Glint Magpie, a glitter-mad magpie with a pouch of shiny trinkets; Finnegan Flipsworth; Willa Wobble
+**Bible Inspiration:** The Golden Calf (Exodus 32)
+**Setting:** Festival Plaza, a round snowy square ringed by pines, with a pole of bright weather flags
 **Theme:** Don't trade truth for glitter
+**Snow Spotlight:** **rime** — feathery frost that grows on cold things
+**Cameo:** Ditto (Pokémon) — melts into a wobbly purple copy of the golden snow-calf and moos all wrong
 
 ---
 
-## Opening Wink
+In Festival Plaza, Cleo Coldwater was patting a snowdrift into shape with her paint-smudged flipper.
 
-Glitter is lovely on a craft project. Glitter is NOT lovely when it replaces your whole personality. Tonight, somebody in Frostpeak Valley learns the difference the sparkly way.
+Finnegan skidded in to look, tripped on his own board, and face-planted into the drift. Floomp.
 
-## The Story
+He popped out, leaving a penguin-shaped hole. "Ta-da," said Finnegan. "I helped."
 
-Bjorn Bigpaws had only been gone for two days.
+Cleo filled the hole, smoothed it round, and stepped back. A plump little snow-calf grinned at her.
 
-Two days. Forty-eight hours. That's barely enough time to finish a decent nap, and polar bears know a thing or two about decent naps. He'd trekked up to Glacier Peak for the annual Ice Council meeting -- a very boring gathering of very large animals who discussed things like avalanche routes and where to put the new cocoa pipeline. He'd left clear instructions pinned to the warming lodge door:
+It had stubby legs, floppy ears, and one horn slightly higher than the other.
 
-*"Practice your turns. Keep the trails tidy. I'll be home by Thursday. -- Bjorn"*
-
-And underneath, in smaller letters: *"Please don't do anything weird."*
-
-They did something weird.
-
-It started innocently enough. Cleo Coldwater was sketching in Festival Plaza on Tuesday morning, her macaroni crest feathers ruffling in the breeze, when she noticed how the early sunlight hit a particular snowdrift and turned it blazing gold.
-
-"Oh!" she breathed. "That's the most beautiful thing I've ever seen. I have to sculpt it."
-
-Now, Cleo's sculptures were always wonderful -- delicate ice rabbits, tiny snow owls, once an entire miniature version of the valley that fit on a tree stump. But this time, the golden light inspired her to go big. Really big.
-
-She started shaping the snowdrift into a calf -- a round, jolly, calf-shaped snow sculpture with a wide grin and stubby legs. She packed the snow tight and smooth, and when the sun caught it just right, the whole thing glowed like it was made of actual gold.
-
-"Ooooh," said Finnegan Flipsworth, skidding to a halt. "What's THAT?"
-
-"Just a sculpture," Cleo said, tongue poking out as she smoothed the calf's ear.
-
-"It's AMAZING. It's the most amazing thing in the valley. Everyone should see this." Before Cleo could protest, Finnegan had rocketed off to spread the word with the subtlety of a foghorn in a library.
-
-Within an hour, half the valley had gathered in Festival Plaza, staring at the golden snow-calf like it was the eighth wonder of the world. The morning light kept doing its trick, making the sculpture shimmer and glow, and everyone's eyes went wide and dreamy.
-
-"We should decorate it!" Teddy Powderpuff announced.
-
-"We should build a stage around it!" Tilda added.
-
-"We should cancel ski practice and just LOOK at it!" said a seal pup, which was a suspicious suggestion from an animal who never liked ski practice anyway.
-
-Piper Paddlefoot frowned. "Wait, cancel practice? Bjorn left us a schedule--"
-
-"Oh, the schedule can wait," Finnegan said, waving a flipper. "When was the last time we had something this sparkly? This is better than the schedule. This is ART."
-
-Cleo's cheeks went pink under her feathers. "It's really just packed snow and good lighting, you guys--"
-
-But nobody was listening to Cleo anymore. They were too busy draping the snow-calf with garlands of icicles and pine boughs. Barnaby Beaksworth set up a snack station next to it ("The Golden Calf Cafe -- Fish Crackers and Fizzy Snowmelt!"). Someone hung lanterns from its horns. Teddy and Tilda strung a banner that read "ALL HAIL THE SHINY COW" in wobbly letters.
-
-The trails sat empty. The practice flags drooped in the wind, unvisited. The signposts along Summit Switchbacks gathered frost because nobody was riding past them to read the words.
-
-Willa Wobble watched all of this from behind Herschel's cocoa cart, her small blue body tucked into a scarf so big it looked like the scarf was wearing her.
-
-"Herschel," she said quietly, "this doesn't feel right."
-
-The old walrus polished a cocoa mug with his flipper, his whiskers twitching thoughtfully. "What part, little one?"
-
-"All of it. The snow-calf is pretty, but everyone's acting like it's... important. Like, more important than everything else. Nobody's done their trail chores. Nobody's checked the weather flags. Finnegan told me the sculpture is 'basically in charge now,' which doesn't even make sense because it's SNOW."
-
-Herschel chuckled, a low rumble like a friendly earthquake. "Funny thing about shiny objects, Willa. They're easy to stare at, but they don't stare back. They don't know your name. They can't help you up when you fall."
-
-Willa scrunched her beak. "So what do we do?"
-
-"Sometimes," Herschel said, handing her a cocoa with extra marshmallows, "the bravest thing a small penguin can do is say what everybody else is too dazzled to notice."
-
-That afternoon, the celebration around the snow-calf reached peak silliness. Finnegan had organized a parade. The seal pups were doing synchronized swimming moves on the ice in front of it. Magnus Meltsworth had been convinced to wear a sparkly scarf, which he clearly hated but tolerated because Tilda had asked with her biggest eyes.
-
-And then Willa Wobble climbed up onto Herschel's cocoa cart, stood on her tippy-toes, and said, in her small but steady voice:
-
-"Excuse me. EXCUSE ME."
-
-Nobody heard her. The parade was too loud.
-
-Willa took a deep breath and did something she had never done before. She put two flippers in her beak and whistled -- a piercing, spectacular, ear-splitting whistle that bounced off every building in Festival Plaza and startled a family of snow owls three ridges away.
-
-Everyone froze.
-
-"That sculpture," Willa said, her voice wobbling only a tiny bit, "is lovely. Cleo made something beautiful, and we should be proud of her. But we've been staring at it for two days and ignoring everything that actually matters. The trails need grooming. The weather flags haven't been checked. Nobody's refilled the first-aid kits. And we told Bjorn we'd practice our turns."
-
-Silence. The kind of silence that tastes like the moment before you admit your little sister was right.
-
-Piper's eyes went wide. "Oh no. The weather flags. I was supposed to check those yesterday."
-
-"I forgot about the first-aid kits completely," Barnaby said, his snack bag drooping in his flipper.
-
-Finnegan looked at the snow-calf, then at Willa, then back at the snow-calf. "But it's so... golden."
-
-"It's snow," Willa said gently. "It'll melt. The things Bjorn asked us to take care of? Those matter longer than glitter."
-
-Cleo stepped forward, and to everyone's surprise, she was smiling. "Willa's right. I made the sculpture for fun, not for... whatever this turned into. It's just frozen water and good angles. It was never supposed to replace real things."
-
-She picked up her sketchbook and pencils. "Come on. I'll draw it from memory later. Let's go do our actual jobs."
-
-And just like that, the spell broke.
-
-The garlands came down. The lanterns went back to the lodge. Barnaby packed up the Golden Calf Cafe (though he kept the name for future snack-station use, "because it's catchy"). Everyone scattered to their tasks -- Piper raced to check the weather flags, Magnus grumbled his way to the first-aid shed, and Finnegan actually groomed a trail for the first time in his life, though he did it backwards and had to be turned around twice.
-
-By the time Bjorn trudged home on Thursday evening, his big shoulders dusted with summit snow, the valley was humming along exactly as he'd hoped. Trails groomed. Flags flying. Cocoa steaming.
-
-He paused at Festival Plaza, where a slightly lopsided, undecorated snow-calf sat melting gently in the last light of the day. One horn had drooped. Its grin looked goofy now instead of golden.
-
-"What's this?" he asked.
-
-"A long story," Willa said, tugging his paw toward the warming lodge.
-
-"A silly story," Cleo added.
-
-"A VERY sparkly story," Finnegan said, "but we figured out the ending."
-
-Bjorn looked at the melting calf, then at his friends, then at the perfectly groomed trails glowing under the rising aurora. He didn't ask for details. He didn't need to. Whatever had happened, they'd found their way back.
-
-"Cocoa?" Herschel offered from his cart.
-
-"Please," said Bjorn.
-
-They sat together as the stars came out, one by one, and the snow-calf slowly, quietly returned to being exactly what it always was -- just snow. Beautiful, ordinary, melting snow.
-
-And somewhere in the lodge, Willa fell asleep first, her small blue body curled in her enormous scarf, dreaming of things that lasted longer than glitter -- like friendship, and cocoa, and the sound of Bjorn's big boots coming home.
+"I want to make the most beautiful sculpture in the whole valley," sighed Cleo. "Maybe this is it."
 
 ---
 
-## Cozy Landing
+By the next morning, **rime** — feathery frost that grows on cold things — had furred the calf all over.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+The sun came up, struck the frost, and the whole calf blazed gold. Every feather of ice sparkled.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Out of the pines swooped Glint Magpie, glossy black and white, her beady eye going enormous.
 
-- **Inspiration:** The Golden Calf — Exodus 32
-- **Theme Check:** Don't trade truth for glitter
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"SHINY!" squawked Glint. "Oh, oh, it's the shiniest thing I have ever seen!"
 
-## Snowy Giggle Check-In
+She emptied her trinket pouch onto it: buttons, foil, a spoon, and one very surprised bottle cap.
 
-- What made you giggle most in **Story 33: The Golden Snow-Calf Oops**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"Everyone has to see this!" cried Finnegan, and he rocketed off across the plaza like a firework.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+By noon the whole plaza was gathered round the golden calf, ooh-ing and ahh-ing.
+
+Garlands of icicles went up. A stage went up. Finnegan wore a crown of pine cones.
+
+"The calf is basically in charge now," announced Finnegan. "And it says no more chores."
+
+The grooming sleds sat still. The snow shovels leaned, forgotten, against the pines.
+
+Willa Wobble tugged at Cleo's satchel. Above them, the weather flags were snapping hard in the wind.
+
+"That flag means a squall is coming," whispered Willa. Cleo was too busy being admired to hear.
+
+---
+
+Then the snow beside the calf wobbled, and a purple blob called Ditto oozed up.
+
+Ditto stretched, squished, and melted into a lumpy purple copy of the golden calf.
+
+Its legs were wobbly. Its ears were on upside down. It kept its same flat little smile.
+
+Ditto opened its mouth and gave a great big moo. Well. More of a soggy "mweep."
+
+Glint stuck a spoon on its head. Ditto melted around it, blinked its dot eyes, and sat, pleased.
+
+---
+
+The wind howled through the plaza. A garland flew off. Finnegan's crown blew straight into his beak.
+
+Willa climbed onto the stage, put her flippers to her beak, and WHISTLED. Wheeeeeeet!
+
+Everyone froze. Even the icicles stopped tinkling.
+
+"The calf is lovely," said Willa, wobbling only a little. "But a squall is coming, and nobody's ready!"
+
+Cleo looked at the calf. Then at the flags. Her golden plumes drooped.
+
+"It's just packed snow and good light," said Cleo. "Quick! Everyone to work!"
+
+---
+
+Glint zipped about stuffing shiny things into her pouch, plus several things that belonged to others.
+
+Finnegan grabbed a grooming sled and groomed a whole trail. Backward. Twice.
+
+Cleo and Willa tied down the snack tent, which flapped like a striped pelican trying to fly.
+
+Then the squall hit. WHOOSH. Snow flew sideways. Everyone huddled behind the snack tent, giggling.
+
+The wind blew the glitter away, and the rime with it, and every last garland.
+
+---
+
+When the squall passed, the plaza was quiet and white, and everything was safe.
+
+The snow-calf stood there, plain as a potato, one horn droopy, grinning a very goofy grin.
+
+Finnegan giggled so hard he fell off the stage, and that set everyone off.
+
+"Shiny things are easy to stare at," said Cleo, "but they can't help you up when you fall."
+
+Glint dug out her shiniest button and gave it to Willa. "For the whistle," said Glint.
+
+---
+
+That night, the friends sat by the plain little snow-calf, sharing a blanket and a thermos.
+
+Its goofy grin looked even friendlier under the stars.
+
+Willa curled up in her lavender scarf and fell asleep first, the shiny button tucked under her flipper.
+
+---
 
 ## Goodnight Blessing
+May you see what is true, even when something sparkles. May your friends tell you kindly, and may you listen. Snuggle down warm, little one, and shine your own real shine. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a round snowy plaza ringed by pines on a bright windy morning: a plump snow-calf sculpture blazing gold with feathery frost and decorated with buttons, foil and a spoon, beside it a lumpy purple blob creature with dot eyes and a flat smile shaped like a wobbly copy of the calf, a glossy black-and-white magpie squawking with delight, a macaroni penguin with golden head plumes and a rockhopper penguin wearing a pine-cone crown, a tiny blue penguin in a lavender scarf pointing at snapping weather flags, palette of gold, white, purple and pine green.
+2. Character portrait — Glint Magpie: a sleek black-and-white magpie with a glossy blue-green tail, bright beady eyes and a little pouch overflowing with shiny buttons and foil, holding a spoon in her beak, soft storybook lighting, snowy background.
+3. Closing scene — a snowy plaza at night under stars: a plain lopsided snow-calf with one droopy horn and a goofy grin, three penguins sharing a blanket beside it, a tiny blue penguin asleep in her lavender scarf holding a shiny button, a tied-down striped snack tent, deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Golden Snow-Calf Oops at Festival Plaza, featuring Glint Magpie in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for ice sculpture contest in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by The Golden Calf — Exodus 32; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Festival Plaza as characters gather for ice sculpture contest; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from The Golden Calf — Exodus 32, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `GLINT` — Glint Magpie: a sleek black-and-white magpie with a glossy blue-green tail, bright beady eyes and a little pouch of shiny trinkets; voice: chattery, quick, dazzled.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `DITTO` — Ditto: a purple blob Pokémon with dot eyes and a flat smile, melting into a bad copy of whoever is nearest; voice: none.
+- **Scenes:**
+  1. Festival Plaza on a bright morning: a round snowy square ringed by pines, a plain white snowdrift being shaped into a plump little snow-calf, a pole of bright weather flags.
+  2. The plaza the next sunrise: the snow-calf furred in feathery frost and blazing gold in the low sun, a magpie swooping in, buttons and foil on the calf.
+  3. The plaza at noon: a crowd of valley animals round the golden calf, icicle garlands, a little stage, grooming sleds and shovels left by the pines, weather flags snapping.
+  4. Beside the golden calf: a purple blob oozing up from the snow and shaping itself into a lumpy purple copy of the calf, a spoon on its head.
+  5. The plaza in rising wind: garlands blowing, the little stage, a tiny penguin whistling, the weather flags straight out.
+  6. The plaza in the squall: a striped snack tent being tied down, a grooming sled on a trail, snow flying sideways.
+  7. The quiet white plaza after the squall: everything tied down, a plain lopsided snow-calf with a goofy grin.
+  8. The plaza at night under stars: the plain snow-calf, friends sharing a blanket and a thermos.
+- **Cameo shot:** beats 19–23, scene 4; speaks: no
+- **Budget:** 673 narrated words · 42 beats · 8 scenes · est. 4:57

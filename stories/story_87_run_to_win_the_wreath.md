@@ -1,144 +1,129 @@
 # Story 87: Run to Win the Wreath
-### *Inspired by Run the Race — 1 Corinthians 9*
-**Characters:** Runa Reindeer, Piper Paddlefoot  
-**Setting:** Frostpeak Valley, Long Loop  
+
+**Main Character:** Runa Reindeer
+**Guest Characters:** Piper Paddlefoot; Herschel the Walrus
+**Bible Inspiration:** Run the Race (1 Corinthians 9)
+**Setting:** The Long Loop, a winding race course around Frostpeak's lower slopes, on a cold clear winter day
 **Theme:** Perseverance
+**Snow Spotlight:** **sprint** — a short burst at top speed, usually at the very end of a race
+**Cameo:** the Road Runner (Looney Tunes) — blurs past every racer going "Meep meep!", then stops at the top of the hill to wave
 
 ---
 
-## Opening Wink
+At the start of the Long Loop, a young reindeer was stretching her long legs, very seriously.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
+Runa Reindeer bent low. Her antlers snagged the start ribbon. She stood up wearing it like a bow.
 
-## The Story
+"Three winters of training," said Runa, untangling herself. "Today I run the whole Long Loop. And finish strong."
 
-**Runa Reindeer** had been training for the Long Loop for three winters.
+Piper Paddlefoot slid up on her glittery blue board. "Slide into it!" said Piper. "I'll board beside you."
 
-The Long Loop was the valley's most demanding cross-country course — twenty-two kilometers through the full circuit of the mountain's lower slopes, with seven significant climbs, three technical descent sections, and a final two-kilometer flat stretch that felt interminable when your legs were already spent. Most creatures who entered it finished it. Fewer finished it well. Runa intended to finish it well.
-
-The training had been consistent and was now getting hard in the particular late-season way that training gets hard: not the exciting-hard of the beginning, when everything is new and improvement is rapid, but the grinding-hard of the long middle, when you've been doing this for months and the improvement is slower and less visible and you have to find reasons to keep going that don't depend on feeling like you're getting better every day.
-
-**Piper Paddlefoot** was Runa's training partner and had been since the beginning. Piper was a duck with powerful legs and good cross-country form and the quality that Runa valued most in a training partner: she showed up. Rain, wind, hard mornings, easy ones — Piper showed up.
-
-Three weeks before the Long Loop, Runa had a bad week.
-
-Not a slow week — a genuinely bad one. Two training runs where her form fell apart on the climbs. One session where she had to stop on the seventh kilometer and sit in the snow for five minutes before she could continue. A night where she lay awake wondering if she'd peaked too early and the race would be a disappointment.
-
-She told Piper on the morning run.
-
-Piper skied beside her for a full kilometer before responding, which was Piper's way: she processed while moving.
-
-"Do you remember the first Long Loop training run?" Piper said.
-
-"Yes. I fell twice on the second descent."
-
-"You fell twice. And you kept going, and you finished the circuit, and you came back the next day."
-
-"That's different. I was just starting."
-
-"Is it different?" said Piper. "You got up and kept going. That's the same muscle you're using now. It's just heavier."
+At the finish arch, Herschel the Walrus hung up a basket of evergreen wreaths, one for every finisher.
 
 ---
 
-Runa thought about this for the next week.
+Herschel blew a long rumbly horn. BWOOOMP. Off went the racers in a swirl of snow.
 
-Not as a speech, not as a mantra — just turning it over in the back of her mind while she ran. *The same muscle, just heavier.* She thought about all the times in three winters of training when she'd gotten up from the snow and kept going. There were many more of them than she'd remembered.
+Runa trotted steady and smooth. Piper carved beside her, swish, swish, humming a marching tune.
 
-She kept training. The bad week didn't become a bad month. The form came back on the climbs. The five-minute stop in the snow on kilometer seven turned out to be her body doing something useful — recalibrating, she thought, adjusting something in the system that needed adjusting.
+The first hill came. Runa climbed it. The second hill came. Runa climbed it, puffing clouds.
 
-The day of the Long Loop arrived cold and clear, the best possible weather.
-
-Runa ran it the way she'd trained: steady on the climbs, controlled on the descents, saving something for the flat. At kilometer sixteen — the last big climb — her legs told her loudly and specifically that they were done. She had heard this before. She knew, by now, that they were not actually done. They were complaining, which is different.
-
-She kept going. One step, then the next, then the next.
-
-At the top of the final climb, Piper was there — she'd already finished, come back to the top to cheer the remaining runners. She was making the sound that ducks make when they're enthusiastically cheering, which is both distinctive and extremely encouraging.
-
-Runa came down the final descent and into the flat two-kilometer finish. Her legs were past complaining now — they'd stopped talking entirely, which was a different phase. She ran the flat on what was left, which turned out to be enough.
-
-The laurel wreath at the finish line was woven from winter branches, pressed flat on the ice. She crossed it and stopped and stood in the cold air for a long moment with her hands on her knees.
-
-She had not finished first. She had finished, which was what she'd trained for.
-
-"The same muscle," said Piper, arriving beside her with a water bottle.
-
-"Heavier at kilometer sixteen," said Runa.
-
-"But you still had it."
-
-"I still had it," said Runa.
-
-That was perseverance: not never struggling, but having enough muscle left when it matters. You build that muscle by getting up from the snow, and keeping going, and coming back the next day — three winters in a row.
+"Halfway!" cheered Piper, and did a little ollie off a bump. She landed sideways in a snowbank. Poof.
 
 ---
 
+Then something went ZOOM. A tall skinny blue-purple bird blurred past in a streak of dust.
+
+"Meep meep!" went the Road Runner, his orange legs whirring into a wheel.
+
+Runa's scarf whipped around her face. When it uncovered her eyes, he was zooming past AGAIN.
+
+He blurred past every racer twice, leaving a curly trail of snow like a ribbon on a present.
+
+At the top of the hill he skidded to a stop, turned, and waved. "Meep meep!"
+
+He stood there waving, crest bouncing, as cheerful as a sunny morning.
+
 ---
 
-## Cozy Landing
+Runa's shoulders sagged. "I'll never be that fast," said Runa. Her hooves felt heavy as cocoa barrels.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+The last big hill loomed up, steep and shining. Runa climbed. Slower. Slower.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Halfway up, her hoof slipped. Down she slid, all the way to the bottom. Flump.
 
-- **Inspiration:** Run the Race — 1 Corinthians 9
-- **Theme Check:** Perseverance
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+She lay in the snow. "My legs say they're done," said Runa. "Completely, totally done."
 
-## Snowy Giggle Check-In
+---
 
-- What made you giggle most in **Story 87: Run to Win the Wreath**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Piper slid down beside her and plopped into the snow, belly first. Splat.
 
-## Fun Theme Checklist (Revision Pass 1)
+"Remember your first training run?" asked Piper. "You fell twice on this hill."
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+"And I got up," said Runa slowly. "And came back the next day."
+
+"Same muscle," said Piper. "It's just heavier today. Legs complain. Complaining isn't the same as done."
+
+Runa giggled. Then she planted one hoof. Then the other. And she stood up.
+
+"Running the race is about getting back up," said Piper. "Every time. That's how you win the wreath."
+
+---
+
+Up the hill climbed Runa. Step. Step. Step. Her legs grumbled. Runa grumbled right back.
+
+At the very top, she looked down the last long stretch, sparkling all the way to the arch.
+
+Then she ran her **sprint** — a short burst at top speed, right at the end of a race.
+
+Her hooves drummed. Her scarf streamed out behind her. Snow sprayed up like fireworks.
+
+Piper carved alongside, cheering at the top of her lungs. "GO, RUNA, GO!"
+
+---
+
+Runa crossed under the finish arch and stood there, puffing, nose pink, legs wobbling like jelly.
+
+Piper zoomed in behind her, wobbled, and crashed into the wreath basket. She came up wearing three.
+
+Runa was far from first. She had finished. It was exactly what she had trained for.
+
+Herschel set an evergreen wreath on her antlers. "Well run," rumbled Herschel. "All the way to the end."
+
+"I still had it," whispered Runa. "Right when it mattered."
+
+---
+
+Runa and Piper sat by the finish arch in the soft gold light, sharing a cup of cocoa.
+
+"Next winter," said Runa, "I'm going to sprint the last TWO hills."
+
+Her wreath slid slowly down over one eye. She left it there, smiling, and leaned on Piper.
+
+---
 
 ## Goodnight Blessing
+When your legs feel heavy and the hill looks tall, may you find the strength to stand back up. Every brave step counts. Rest now, little runner, your wreath is waiting. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a cold clear winter day: a snowy race course winding up a hill, a tall skinny blue-purple cartoon bird with orange legs blurring into a wheel zooming past a young reindeer in a red scarf, her scarf whipping across her face, an emperor penguin carving beside her on a glittery blue snowboard, a curly trail of snow, evergreen finish arch in the distance, palette of sky blue, snow white, evergreen and berry red.
+2. Character portrait — Runa Reindeer: a slim young reindeer with soft brown fur, a cream belly, small branching antlers and a red woolly scarf, an evergreen wreath slipping over one eye, nose pink from running, smiling tired and proud. Soft storybook lighting, cozy winter palette.
+3. Closing scene — a young reindeer with an evergreen wreath on her antlers and an emperor penguin with a golden neck patch sitting together by an evergreen finish arch in soft golden late-day light, sharing a steaming cocoa cup, a basket of wreaths and a walrus in a striped apron nearby, long gentle shadows on the snow, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Run to Win the Wreath at Long Loop, featuring Runa Reindeer in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for cross-country race in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Run the Race — 1 Corinthians 9; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Long Loop as characters gather for cross-country race; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Run the Race — 1 Corinthians 9, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `RUNA` — Runa Reindeer: a slim young reindeer with soft brown fur, a cream belly, small branching antlers and a red woolly scarf; voice: earnest, breathy, determined.
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `HERSCHEL` — Herschel the Walrus: a big round walrus elder with long ivory tusks, a frosty white mustache and a striped cocoa apron; voice: slow, wise, rumbly.
+  - `ROADRUNNER` — the Road Runner: a tall skinny blue-purple cartoon bird with a long neck, a crest and orange legs that blur into a wheel; voice: zippy, cheerful, "Meep meep!".
+- **Scenes:**
+  1. The start of the Long Loop on a cold clear morning: a start ribbon, snowy slopes, an evergreen finish arch with a basket of wreaths.
+  2. The Long Loop's first snowy hills in bright daylight, racers swirling up snow, a soft snowbank.
+  3. A snowy hillside on the course in daylight, a blue-purple blur zooming past, a curly trail of snow.
+  4. The last big hill in bright daylight, steep and shining, a reindeer sliding to the bottom.
+  5. The foot of the last big hill in daylight, a reindeer and a penguin in the snow.
+  6. The top of the last hill and the long final stretch in daylight, snow spraying.
+  7. The evergreen finish arch in bright afternoon light, a walrus with a basket of wreaths.
+  8. Beside the finish arch in soft golden late-day light, cocoa steaming.
+- **Cameo shot:** beats 10–15, scene 3; speaks: yes
+- **Budget:** 626 narrated words · 38 beats · 8 scenes · est. 4:36

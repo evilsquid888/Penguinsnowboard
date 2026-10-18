@@ -1,184 +1,133 @@
 # Story 42: Ravens and the Snack Drop
-### *Inspired by Elijah Fed by Ravens — 1 Kings 17*
-**Characters:** Eli Elk, Nibbles & Splash  
-**Setting:** Frostpeak Valley, Raven Ridge  
+
+**Main Character:** Ellis Elk
+**Guest Characters:** Nibbles; Splash; two glossy ravens
+**Bible Inspiration:** Elijah Fed by Ravens (1 Kings 17)
+**Setting:** Raven Ridge, a lonely pine ridge with a frozen stream and one small tent, then the Cocoa Warming Hut
 **Theme:** Provision in lonely seasons
+**Snow Spotlight:** **cache** — a hidden stash of supplies
+**Cameo:** Dragonite (Pokémon) — lands on the ridge with a whole delivery bag of the wrong snacks and waves happily
 
 ---
 
-## Opening Wink
+High on Raven Ridge, beside a frozen stream, a tall elk stood outside a very small tent.
 
-*Revision Pass 3 Spark:* Nibbles and Splash were the most dramatic delivery service in Frostpeak Valley, and they were fully aware of this.
+Ellis Elk liked being alone. Up here, the only noise was snow sliding off the pines. Floomp.
 
-Eli Elk had been alone on Raven Ridge for six days, and nobody was supposed to know where he was, and somehow the ravens knew anyway. The ravens always know.
+A clump slid off right onto his antlers. Now he was wearing a tiny, lopsided snow hat.
 
-## The Story
+He nosed open his **cache** — a hidden stash of supplies — tucked under a big flat rock.
 
-**Eli Elk** had gone to Raven Ridge to be alone.
+Inside sat one dried berry. Ellis looked at it. The berry looked back.
 
-Not in the sad way — just in the necessary way. He was a large, quiet elk who needed space between himself and the world sometimes, the way a fire needs air. He had been going to Raven Ridge in the deep-cold weeks every winter since he'd come to Frostpeak Valley: setting up his small camp by the frozen stream, skiing the empty backcountry trails, reading his books by lamplight. No company, no conversation, no obligations.
+"I packed too light," sighed Ellis. "I need a week of food, and the trail is ice."
 
-This year, though, the deep cold had arrived before Eli had finished his preparations, and he'd set off with a lighter pack than intended. By day three, his food supply was significantly lower than it should be. By day five, he was eating very small portions and trying not to think about it. By day six, he stood in his camp in the bright cold morning and looked at his remaining supplies and accepted that he had a problem.
-
-He couldn't turn back early — the trail was iced over in a way that would be dangerous to ski alone without his full energy. He couldn't make it to the valley on reduced rations without risking something. And nobody knew exactly where he was, because Eli always went alone and nobody thought to track his route.
-
-He made his small breakfast with great care and sat on his camp stool and looked at the mountain around him.
-
-The ravens came on the afternoon of the sixth day.
-
-There were two of them — large ones, glossy black, with the particular confident quality of ravens who have been places. They landed on a pine branch about ten feet from Eli's camp and looked at him.
-
-"Hello," said Eli.
-
-The ravens looked at each other.
-
-Then — in a scene Eli would describe to every creature in Frostpeak Valley for years afterward with declining hopes of being believed — they flew away, came back twenty minutes later, and *dropped things*.
-
-The first raven dropped a wrapped parcel of dried fish. It landed in the snow two feet from Eli's camp stove with a heavy, purposeful thump.
-
-The second raven dropped a small package of pressed grain cakes wrapped in bark cloth.
-
-Then they flew away.
-
-Eli stared at the snow.
-
-He looked up at the sky.
-
-He looked at the parcel.
-
-He opened it. The fish was dried and well-preserved, enough for three or four meals. The grain cakes were dense and sweet and still slightly warm.
-
-"How," said Eli to the empty sky.
-
-The sky did not elaborate.
-
-He ate. He felt better. He went to bed full and warm.
+His tummy rumbled so loudly it shook another clump off the pines. Floomp. Right on his nose.
 
 ---
 
-The next morning they came again.
+That afternoon, two glossy black ravens landed on a pine branch and stared at him.
 
-The same two ravens, same confident bearing, same purposeful drops: a paper cone of dried berries and something in a small clay pot with a fitted lid that turned out to be soup — *actual soup*, still warm, which should have been impossible but was absolutely real. He ate it sitting in the snow with his back against a pine tree and it tasted exactly like the soup Barnaby Beaksworth made at the Warming Hut.
+"Hello," said Ellis politely. The ravens looked at each other.
 
-Which is how it began to make sense.
+They flapped away without a word. Ellis shrugged, and his snow hat slid over one eye.
 
-When Eli returned to the valley four days later, well-fed and genuinely puzzled, he found **Nibbles and Splash** — the seal siblings who were known throughout Frostpeak for their slapstick grace and occasional unexpected wisdom — sitting at the Warming Hut in an attitude of exaggerated innocence.
+Then they swooped back and dropped a parcel. THUMP. Right beside his hooves.
 
-"Nibbles," said Eli. "Splash. Do you know anything about ravens delivering food to Raven Ridge?"
+Dried fish! Then a bundle of grain cakes, still a little warm. THUMP, THUMP.
 
-Nibbles looked at the ceiling.
-
-Splash studied her flippers with great interest.
-
-"The ravens on Raven Ridge sometimes carry things for us," Nibbles said carefully. "When we ask them nicely. They are very cooperative ravens."
-
-"You trained the ravens."
-
-"We have a *relationship* with the ravens."
-
-"How did you know I needed food?"
-
-"We know everyone's usual routes," said Splash, still studying her flippers. "When your route hadn't changed after day five and we know you pack light, we thought you might appreciate some company in a non-present form."
-
-Eli stood in the doorway and looked at the two seals.
-
-"The soup tasted like Barnaby's soup," he said.
-
-"Barnaby made the soup," said Nibbles. "He also did not ask too many questions. He just made the soup."
-
-"And the ravens—"
-
-"Love dried fish," said Nibbles. "We have an understanding."
-
-Eli sat down. He was not entirely sure what to feel, which was unusual for an elk who always knew what to feel.
-
-"You helped me," he said, "without asking, without announcement, from a distance, using ravens as intermediaries."
-
-"Yes," said Splash.
-
-"Why?"
-
-The two seals looked at each other with the expression they always had when the answer seemed obvious.
-
-"Because you were alone and we knew you needed something," said Nibbles, "and sometimes provision comes from exactly the direction you weren't looking."
-
-Eli was quiet for a long moment.
-
-"Thank you," he said. And he meant it in the way you mean something when it has landed somewhere very deep.
-
-"Next time," said Splash, "you could pack heavier."
-
-"I know," said Eli. "I also know the ravens now. So."
-
-He smiled. Nibbles and Splash clapped their flippers — once, together, like a tiny applause — and Barnaby appeared with three mugs of soup and not a single question, which was exactly right.
+"How?" asked Ellis, gazing up at the empty sky. The sky kept its secret.
 
 ---
 
-## Cozy Landing
+Next morning, the ravens came back carrying a whole feast.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+A cone of berries dropped. Ellis leaped to catch it and landed antlers-first in a snowbank.
 
-## Allegory Fun Alignment (Revision Pass 2)
+A little clay pot of soup came wobbling down. Ellis caught it on his nose. Balanced!
 
-- **Inspiration:** Elijah Fed by Ravens — 1 Kings 17
-- **Theme Check:** Provision in lonely seasons
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+A muffin bounced off his head, ploink, and he snapped it up mid-air.
 
-## Snowy Giggle Check-In
+"Hot soup, up HERE?" spluttered Ellis. "It tastes exactly like the Warming Hut's soup!"
 
-- What made you giggle most in **Story 42: Ravens and the Snack Drop**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"Who sent you?" asked Ellis. The ravens clacked their beaks and flapped off into the blue.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Then a big orange shape came puttering over the ridge on tiny flapping wings.
+
+Dragonite landed with a happy WHUMP that bounced the tent, the soup pot and Ellis into the air.
+
+"Mmm-hmm!" hummed Dragonite, holding out its delivery bag and beaming from ear to ear.
+
+Ellis peeked inside. Snowballs. A whole bag of snowballs. And one extremely frozen icicle.
+
+"Thank you," said Ellis, holding up a snowball. "I do have quite a lot of these already."
+
+Dragonite waved a big happy wave, and kept on waving from the top of the ridge, very pleased.
+
+---
+
+Every day, the ravens came. His cache under the rock filled up, and Ellis grew strong again.
+
+On the seventh day, he clipped on his old skis and swooshed down the icy trail toward home.
+
+Halfway down, his skis crossed into an X, and he tumbled into soft powder. Poof. Antlers first.
+
+---
+
+In the Cocoa Warming Hut sat two seal sisters, looking very, very innocent.
+
+Nibbles stared hard at the ceiling. Splash studied her flippers with tremendous interest.
+
+"Do you two know anything about ravens," asked Ellis, "dropping soup on Raven Ridge?"
+
+"The ravens carry things for us," said Nibbles carefully. "When we ask nicely. They adore dried fish."
+
+"We know everyone's routes," said Splash. "Yours went quiet, and you always pack light."
+
+Ellis sat down so fast the bench squeaked like a startled mouse.
+
+"You looked after me," said Ellis softly, "from all the way down here."
+
+"Help often comes from the direction you weren't looking," said Nibbles, and patted his hoof.
+
+---
+
+Outside, the sky over the hut turned evening pink, and the windows glowed honey-gold.
+
+"Next time," said Splash, "pack heavier."
+
+"Next time," said Ellis, with a grin, "I'll just whistle for the ravens."
+
+On the windowsill, two glossy ravens clacked their beaks, and Nibbles clapped her flippers along.
+
+Ellis sipped his soup by the fire. It tasted warm, and full, and exactly like being remembered.
+
+---
 
 ## Goodnight Blessing
+When you feel alone, may help find you from the sky and from friends far away. You are remembered, and you are looked after. Snuggle down warm and full. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy pine ridge on a bright cold morning: a tall chestnut elk with wide antlers and a tiny lopsided snow hat leaps to catch a falling cone of berries while a clay soup pot balances on his nose, two glossy black ravens swooping overhead, a small tent beside a frozen stream, palette of pine green, snow white, chestnut and sky blue.
+2. Character portrait — Ellis Elk: a tall gentle elk with a chestnut coat, a pale cream muzzle, wide branching antlers dusted with snow and a striped green wool scarf, standing by a small canvas tent, smiling up at the sky with a warm muffin in his mouth. Soft storybook lighting.
+3. Closing scene — the Cocoa Warming Hut at evening, windows glowing honey-gold: a tall elk sipping soup by the fire between two spotted grey seal sisters, one clapping both flippers, two glossy ravens on the windowsill clacking their beaks, pink evening sky outside. Deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Ravens and the Snack Drop at Raven Ridge, featuring Eli Elk in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for backcountry ski camp in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Elijah Fed by Ravens — 1 Kings 17; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Raven Ridge as characters gather for backcountry ski camp; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Elijah Fed by Ravens — 1 Kings 17, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `ELLIS` — Ellis Elk: a tall gentle elk with a chestnut coat, a pale cream muzzle, wide branching antlers and a striped green wool scarf, on old wooden skis; voice: deep, mild, puzzled.
+  - `NIBBLES` — Nibbles: a plump grey harbor seal pup with spots and long whiskers, clapping both flippers; voice: giggly, splashy, silly.
+  - `SPLASH` — Splash: a sleek speckled seal sister to Nibbles, with a pink nose, flipping in and out of ice holes; voice: bubbly, quick, wise.
+  - `RAVENS` — two glossy black ravens with shiny blue-black feathers and sharp curious eyes, always together; no lines.
+  - `DRAGONITE` — Dragonite: a round-bellied orange dragon Pokémon with tiny wings and a delivery bag; voice: a happy hum.
+- **Scenes:**
+  1. Raven Ridge on a bright cold morning: snowy pines, a frozen stream, a small canvas tent, a big flat rock over a hollow stash.
+  2. The same campsite in the afternoon: two ravens on a pine branch, parcels thumping into the snow.
+  3. The campsite the next morning: a snowbank, berries and a clay soup pot falling from a blue sky.
+  4. The ridge top beside the tent in morning light: a round orange dragon landing with a bag of snowballs.
+  5. The icy trail down from Raven Ridge in clear daylight, snowy pines, a soft powder bank.
+  6. Inside the Cocoa Warming Hut by day: a round log room, a steaming kettle, a wooden bench, two seals at a table.
+  7. The Warming Hut at evening: pink sky outside, windows glowing honey-gold, a crackling fire, two ravens on the windowsill.
+- **Cameo shot:** beats 20–25, scene 4; speaks: yes
+- **Budget:** 634 narrated words · 41 beats · 7 scenes · est. 4:41

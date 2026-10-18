@@ -1,164 +1,129 @@
 # Story 70: The Little Donkey Snow Parade
-### *Inspired by Triumphal Entry — Matthew 21*
-**Characters:** Dottie Donkey, Aurora Frostholm  
-**Setting:** Frostpeak Valley, Palm Pass  
+
+**Main Character:** Dottie Donkey
+**Guest Characters:** Aurora Frostholm; a little snow hare
+**Bible Inspiration:** The Triumphal Entry (Matthew 21)
+**Setting:** Palm Pass, a snowy pass between pine-covered peaks, on a bright parade afternoon
 **Theme:** Gentle leadership
+**Snow Spotlight:** **snowshoe** — a wide shoe for walking on snow
+**Cameo:** Donkey (Shrek) — prances into the parade asking "Are we there yet?", grabs the lead, and takes everyone straight into the deepest drift
 
 ---
 
-## Opening Wink
+Up the supply path trotted Dottie Donkey, pulling a little sled of blankets and cocoa.
 
-Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
+A breeze caught her enormous ears like two sails. Whoosh. She sailed backward down the path.
 
-## The Story
+She bumped gently into a snowbank, blinked, and trotted straight back up. Same as always.
 
-The Annual Palm Pass Parade was the most anticipated procession of the winter, and this year the committee had chosen the most unexpected possible leader: **Dottie Donkey**.
+On every hoof she wore a **snowshoe** — a wide shoe for walking on snow — woven from willow.
 
-Dottie was a small, steady donkey with big ears and a gentle, unhurried way of moving through the world. She had been hauling supply sleds between the warming huts for four seasons, which meant she knew every path and pass in Frostpeak Valley better than almost anyone — she had walked them all, in every weather, carrying things for other creatures, without any fanfare or announcement.
+At the top waited Aurora Frostholm, her skis shimmering green and pink. "Dottie! You're leading the parade!"
 
-Nobody had nominated her for the parade lead. **Aurora Frostholm** had.
-
-"Dottie?" said the parade committee chairperson, Aldric the beaver, peering at Aurora's nomination form. "The supply donkey?"
-
-"The creature who knows every inch of Palm Pass," said Aurora, "has never once missed a delivery in four winters, and is kind to every single creature she meets along her route, including the difficult ones and the ones who forget to say thank you."
-
-"The parade lead is ceremonial," said Aldric. "Usually we choose—"
-
-"Someone important-looking?" said Aurora.
-
-"Someone prominent," said Aldric. "Someone with a certain—"
-
-"Dottie," said Aurora. "Final answer."
+"Me?" said Dottie, ears drooping. "I carry blankets. Leaders are GRAND."
 
 ---
 
-Dottie found out about the nomination on a Tuesday.
+"Then I'll try to be grand," said Dottie, "for one afternoon."
 
-She found out because Pip Starling came running up the supply path to tell her, out of breath, with the quality of someone who has exciting news and cannot contain it.
+Aurora tucked a little crown of pine sprigs between Dottie's ears.
 
-"You're leading the Palm Pass Parade," said Pip.
+Dottie tried a grand prance. Her snowshoes clacked together. She tipped forward, nose-first, into the snow. Flump.
 
-Dottie stopped. She set down the supply sled she was pulling. She looked at Pip.
+She tried a grand toss of her mane. The pine crown slid over one eye.
 
-"That doesn't seem right," said Dottie.
-
-"Aurora nominated you. The committee agreed."
-
-"They usually choose someone much more—" Dottie gestured broadly in the direction of spectacular.
-
-"More flashy?" said Pip.
-
-"I was going to say prominent."
-
-"Aurora said you were the right choice." Pip looked at her with the clear eyes of someone who found this obvious. "You know the whole route. You've been on every path in the pass. You'll lead it correctly."
-
-"A parade isn't about correct," said Dottie. "It's about—" she tried to think of the word "—grand."
-
-"Maybe this year it's about kind," said Pip.
+"Grand is hard," said Dottie, from inside the snow.
 
 ---
 
-On the day of the parade, Dottie led the procession through Palm Pass at a steady, unhurried pace.
+Palm Pass filled with penguins, bears and seals, all waving pine branches like green feathers.
 
-She did not gallop. She did not perform. She moved along the route the way she always moved — paying attention, checking the path, making way for the smallest members of the procession to stay comfortable, stopping once when she noticed a young snow hare at the side of the path who'd been jostled out of position, and waiting while someone helped the hare find a better spot.
+Lanterns swung from the pines. At the very back, a little snow hare hopped up and down, peeking.
 
-The crowd on either side of Palm Pass cheered. Not the roaring cheer of championship events — something gentler, warmer, more sustained.
-
-Aurora walked beside her partway through.
-
-"Why are they cheering?" Dottie asked, genuinely puzzled. "I'm not doing anything extraordinary."
-
-"You're doing it exactly right," said Aurora. "That's rarer than you'd think."
-
-"I'm just walking the path I always walk."
-
-"Yes," said Aurora. "But you're walking it in front of everyone, and everyone can see how you do it. And the way you do it is — it's the right way to go through Frostpeak Valley." She paused. "Some creatures lead by being the most magnificent thing in the room. You lead by showing what it actually looks like to be good."
-
-Dottie considered this for several steps.
-
-"The small hare," she said. "Who got jostled."
-
-"Yes."
-
-"Someone needed to wait. So I waited."
-
-"Yes," said Aurora. "That's the part."
-
-The procession came through the far end of Palm Pass as the afternoon light turned the snow gold, and the whole valley felt, for the length of the walk, exactly like it was supposed to — warm and attended to and led with care by someone who'd been learning the route for four winters without ever knowing she was practicing for this.
-
-Dottie returned to the supply route the next morning. Third delivery of the day, first good snow of the week, same paths she'd always taken. She said hello to everyone she passed, which was also what she'd always done.
-
-It is possible to lead by being exactly and genuinely yourself. Not louder, not grander — just that. Just yourself, done well.
+Dottie stepped to the front. She took a breath. She began to walk, slow and steady.
 
 ---
 
+Then a grey donkey with a cream muzzle and huge ears pranced past her. "Are we there yet?"
+
+"I'll lead! I'm GREAT at leading!" said Donkey, trotting faster. "Follow me, everybody!"
+
+The whole parade followed him, branches waving, straight off the path.
+
+"Are we there yet? Are we—" Donkey plunged into the deepest drift in Frostpeak. FLOOMF.
+
+The parade plunged in after him. Bears to the belly. Penguins to the beak. Seals to the whiskers.
+
+Donkey sat in the drift up to his chin, grinning with every big tooth. "We're there!"
+
 ---
 
-## Cozy Landing
+The parade was stuck. Branches poked up out of the snow like a little sad forest.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Dottie stepped onto the drift. Her snowshoes held her right on top, light as a leaf.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Step by step, she pressed a firm path across the deep powder, back and forth.
 
-- **Inspiration:** Triumphal Entry — Matthew 21
-- **Theme Check:** Gentle leadership
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+One by one, she tugged stuck penguins and bears onto her path, gently, by their straps.
 
-## Snowy Giggle Check-In
+At the very back, the little snow hare was buried to its ears, trembling.
 
-- What made you giggle most in **Story 70: The Little Donkey Snow Parade**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Dottie stopped. Everyone waited. She knelt, and the hare climbed onto her back. "There you are," said Dottie.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Back on the path, everyone fell in behind Dottie, slow and steady, all the way through Palm Pass.
+
+All along the pass, friends waved pine branches and swept the snow smooth before her.
+
+"Why are they cheering?" whispered Dottie. "I'm only walking the way I always walk."
+
+"You waited for the smallest one," said Aurora, gliding beside her. "That's what a real leader looks like."
+
+---
+
+The pass glowed gold as the parade came through to the far side, branches high.
+
+Behind Dottie, the whole parade walked at donkey speed, and everybody liked it that way.
+
+Aurora whooped so happily that her skis shimmered green, pink and violet all at once.
+
+The little hare dozed on Dottie's back, ears flopped over her pine crown.
+
+---
+
+That evening, Dottie was back on the supply path, pulling cocoa and blankets, saying hello to everyone.
+
+Aurora sipped a cocoa from Dottie's sled. "Same as always?" asked Aurora.
+
+"Same as always," said Dottie, smiling.
+
+Then a breeze caught her enormous ears, and she sailed gently backward into a snowbank, giggling.
+
+---
 
 ## Goodnight Blessing
+May you walk gently and wait for the smallest ones. May your kindness lead the way home. Rest now, slow and steady, like snowshoes on soft snow. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy mountain pass on a bright afternoon: a small sandy-brown donkey with very big soft ears, a fluffy dark mane and woven willow snowshoes walks on top of a deep snowdrift pressing a firm path, a tiny snow hare riding on her back, while behind her a parade of penguins, polar bears and seals sit buried in the drift waving pine branches, and a grey donkey with a cream muzzle and huge ears grins up to his chin in snow. Palette of snow white, pine green, sandy brown and sky blue, silly and warm.
+2. Character portrait — Dottie Donkey: a small sandy-brown donkey with very big soft ears, a fluffy dark mane, a cream nose and woven willow snowshoes on all four hooves, a little crown of pine sprigs slipping over one eye, a shy kind smile. Soft storybook lighting, snowy pine background.
+3. Closing scene — the supply path above Palm Pass in the evening: a small donkey with big ears pulling a little sled of blankets and cocoa, an athletic young polar bear on shimmering green-and-pink skis sipping a mug beside her, lanterns glowing in the pines, a soft snowbank. Cozy, gentle bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Little Donkey Snow Parade at Palm Pass, featuring Dottie Donkey in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for parade run in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Triumphal Entry — Matthew 21; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Palm Pass as characters gather for parade run; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Triumphal Entry — Matthew 21, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `DOTTIE` — Dottie Donkey: a small sandy-brown donkey with very big soft ears, a fluffy dark mane, a cream nose and woven willow snowshoes on all four hooves, pulling a little supply sled; voice: gentle, plain, warm.
+  - `AURORA` — Aurora Frostholm: an athletic young polar bear with a swirl of shimmering fur on her brow, on iridescent skis that shift green, pink and violet like the northern lights; voice: sparky, fast, laughing.
+  - `HARE` — a little snow hare: a tiny white snow hare with long ears tipped grey and a twitchy pink nose; no lines.
+  - `DONKEY` — Donkey (Shrek): a small grey donkey with a cream muzzle, big teeth and huge ears, prancing; voice: fast, chatty, "Are we there yet?".
+- **Scenes:**
+  1. The supply path above Palm Pass on a bright afternoon: a little sled of blankets and cocoa, a soft snowbank, pines.
+  2. The top of Palm Pass on a bright afternoon, a pine-sprig crown, soft snow for a nose-first flop.
+  3. Palm Pass full of penguins, bears and seals waving pine branches, lanterns hanging in the pines, a tiny hare at the back.
+  4. The edge of the parade path beside the deepest snowdrift in Frostpeak, the parade plunging in.
+  5. The deep snowdrift with the parade stuck in it, a firm snowshoe path pressed across the top.
+  6. The parade path through Palm Pass, scarves laid across the snow, pine branches waving.
+  7. The far end of Palm Pass in golden late-afternoon light.
+  8. The supply path in the evening: lanterns glowing in the pines, a sled of cocoa, a soft snowbank.
+- **Cameo shot:** beats 15–20, scene 4; speaks: yes
+- **Budget:** 591 narrated words · 38 beats · 8 scenes · est. 4:22

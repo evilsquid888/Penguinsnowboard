@@ -1,192 +1,143 @@
 # Story 31: Manna Flakes at Dawn
-### *Inspired by Manna in the Wilderness — Exodus 16*
-**Characters:** Tovi Ptarmigan, Barnaby Beaksworth  
-**Setting:** Frostpeak Valley, Dawn Flats  
+
+**Main Character:** Tovi Ptarmigan
+**Guest Characters:** Barnaby Beaksworth; Finnegan Flipsworth; Cleo Coldwater
+**Bible Inspiration:** Manna in the Wilderness (Exodus 16)
+**Setting:** The little supply depot on Dawn Flats, a wide white plain, from a stormy week to a golden morning
 **Theme:** Daily trust
+**Snow Spotlight:** **flurry** — a light, swirly snowfall
+**Cameo:** Cinnamoroll (Sanrio) — flies in flapping his ears and blows the friends' giant hoard of golden flakes into a swirl
 
 ---
 
-## Opening Wink
+The storm had howled round the little depot on Dawn Flats for three whole days.
 
-*Revision Pass 3 Spark:* The flakes tasted different to each creature — Finnegan tasted fish crackers, Cleo tasted something like cinnamon warmth, and nobody asked Magnus what his tasted like because he was crying a little.
+Inside, the kettle rattled, and Barnaby Beaksworth was stuck in the pantry door.
 
-Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing. The manna flakes only appeared once. They only needed to.
+"I was only checking the fish cakes," said Barnaby, wiggling. "With my whole tummy."
 
-## The Story
+POP. He shot out backward into a flour sack. Floof. One very surprised dumpling.
 
-The storm had trapped them for three days.
+Tovi Ptarmigan, round and speckled, hopped along the shelves on feathery snowshoe feet, counting.
 
-It had come in from the north with no warning and no apology, a wall of white that turned Dawn Flats into a blank, directionless white room. **Tovi Ptarmigan** — a calm, round bird who ran the Flats Trail supply depot — had sent out the emergency signal the moment visibility dropped: three short flare-bursts, which in Frostpeak meant *come to me, I have shelter, do not ski in this.*
+"Six fish cakes, one sad turnip," said Tovi. "I want enough for everyone till the storm ends."
 
-By the end of the first day, fourteen creatures had found their way to the depot and piled in: penguins, a polar bear family, two snow foxes, **Barnaby Beaksworth** (who had been on a delivery run and had fortunately been carrying his full supply cart), and Tovi herself, who had stocked the depot carefully at the start of winter and was now doing rapid mental mathematics.
-
-The mathematics were not encouraging.
-
-"We have," Tovi said, looking at the shelves, "enough for two more days. Three if we're careful."
-
-"How long might the storm last?" asked the larger of the two snow foxes.
-
-Tovi looked out the frosted window at the absolute whiteness. "Unknown. This type of system can run four days. Or seven."
-
-A quiet settled over the depot. Not panic — the creatures of Frostpeak were good at not panicking — but a particular kind of quiet that meant everyone was doing their own version of Tovi's mathematics.
-
-"Barnaby has the supply cart," said a young polar bear cub.
-
-"I do," said Barnaby. "It's already in the count. We're sharing everything equally."
-
-"What if we—" started Finnegan, who had also made it to the depot and was now wedged between a flour sack and a set of trail markers.
-
-"If you say we should ration extra for the fast skiers," said Piper, "I will personally—"
-
-"I was going to say we should probably eat the fish crackers first because they'll go stale fastest."
-
-"Oh," said Piper. "That's actually smart."
-
-"I have occasional smart moments," said Finnegan, with dignity.
-
-They ate carefully on day three. They ate more carefully on day four. On the morning of day five, Tovi looked at the remaining supplies and said, quietly, so only Barnaby heard: "We'll be very short tomorrow."
-
-"I know," Barnaby said.
-
-"I packed for emergencies but not for a week."
-
-"I know."
-
-"Are you worried?" she asked.
-
-Barnaby thought about this. "Yes," he said honestly. "But I'm also — I don't know how to explain it. I feel like we'll have what we need, even if I can't see exactly how yet."
-
-Tovi looked at him sideways. "That's either faith or delusion."
-
-"Sometimes," said Barnaby, "those are two words for the same sunrise."
+Finnegan squashed his beak on the window. His eyebrow-feathers drooped. "Still white," he sighed.
 
 ---
 
-On the morning of the sixth day, **Cleo** woke up first.
+That night, the shelves looked bare, and the turnip looked very lonely.
 
-She went to the window and scraped a circle of frost away to see through it, expecting more white — the same featureless wall of storm — and stopped.
+Tovi sat by the lamp counting crumbs, her red brow-stripes knotted with worry.
 
-The storm had broken.
+"Tomorrow," she whispered, "there will be nothing left at all."
 
-The sky was that particular shade of pale gold that only happens in the first minutes of dawn, before the sun has fully committed to being up. Dawn Flats lay perfectly still beneath it, freshly blanketed in untouched snow.
-
-And across the surface of the snow, catching the early light, were flakes.
-
-Not snowflakes — the snow had stopped. Something else. Pale, translucent, scattered across the Flats in a thin layer, catching the light like tiny prisms. They lay on top of the snow the way frost sometimes does — delicately, deliberately.
-
-"Cleo?" said Barnaby, coming to look.
-
-They woke everyone up.
-
-The whole group stood at the depot door and looked at the Flats in the golden dawn light.
-
-"What is it?" said Tovi.
-
-"I don't know," said Cleo.
-
-Barnaby walked out first, crouched down, and touched the nearest flake. It was real — solid, slight, with a faint warmth that didn't make sense in the cold. He tasted it.
-
-His eyes went wide.
-
-"Fish," he said. "It tastes — it's like the best sardine I've ever had, but lighter. Like a sardine got made into a cloud."
-
-Finnegan ran out and tasted one. He made the face of someone being surprised by an important flavor. "Mine tastes like fish crackers. The fancy kind."
-
-Cleo tasted one and went very still. "Mine tastes like warmth," she said. "Like sunlight on snow. Like the feeling of finishing a drawing and it's exactly right."
-
-Tovi tasted one and sat down in the snow. "It tastes like the first season I ran this depot and everything went well. Like proof that I was in the right place."
-
-Magnus, who had emerged last and grumpily, tasted one and said nothing for a long moment.
-
-Then, very quietly, so the cubs wouldn't hear: "It tastes like home."
+Barnaby shuffled over in his blanket. "Something tasty always turns up," said Barnaby. "Usually at breakfast."
 
 ---
 
-They gathered what they needed. They couldn't stockpile — Barnaby tried to collect extra and they dissolved before he made it inside, as though they could only be used in the moment. But there were enough. They ate. They were full. And when the sun fully rose over Dawn Flats, the flakes were gone, leaving only unblemished snow and the memory of an impossible breakfast.
+In the morning, the wind simply stopped, as if it had run out of huff.
 
-The path home was clear. By midday, they were back in the valley.
+Cleo scraped the frosty window and gasped so hard her golden plumes stood straight up.
 
-That evening, in the Warming Hut, everyone had a different story about what the flakes had tasted like, and every version was different, and every version was right.
+The storm was gone. A pale gold sky stretched over Dawn Flats, perfectly still.
 
-"It gave everyone what they needed," said Willa, listening. "Not what they had saved. Not what they could store. Just enough for the day."
+And down from it drifted a **flurry** — a light, swirly snowfall — of tiny golden flakes.
 
-"Every day?" said one of the fox cubs.
-
-"I think," said Willa, "that if you're ever in Dawn Flats again and you need them, you'll find them."
-
-"How do you know?"
-
-Willa smiled. "Because that's what they were made for."
-
-Outside, the aurora bloomed over Frostpeak Valley, green and bright, and somewhere at the depot, Tovi restocked her shelves for next time — carefully, faithfully, and with a little more trust than before that the mathematics of need and provision are sometimes calculated differently than they appear.
+Everyone tumbled out the door in a heap, and Finnegan landed beak-first in the gold.
 
 ---
 
-## Cozy Landing
+Barnaby scooped a flake with his flipper and tasted it. His eyes went wide as saucers.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+"It's a sardine," said Barnaby, "that got turned into a CLOUD!"
 
-## Allegory Fun Alignment (Revision Pass 2)
+Finnegan gobbled three at once. "Fish crackers! The FANCY ones!" cried Finnegan, eyebrows boinging.
 
-- **Inspiration:** Manna in the Wilderness — Exodus 16
-- **Theme Check:** Daily trust
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Cleo nibbled one slowly. "Mine tastes like a painting coming out just right," said Cleo.
 
-## Snowy Giggle Check-In
+Tovi tasted one and plopped down in the snow. "It tastes like enough," she breathed.
 
-- What made you giggle most in **Story 31: Manna Flakes at Dawn**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Then her brow-stripes knotted. "Quick! Save them ALL for tomorrow!" cried Tovi. "Every flake!"
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Barnaby stuffed his snack pouch until it bulged like a balloon and lifted him off his feet.
+
+Finnegan built a snow-bin taller than himself and shoveled gold in with his red board.
+
+Tovi packed flakes into every crate, every bucket, and one very confused teapot.
+
+But indoors, the stored flakes fizzed, popped, and melted into puddles of sparkle.
+
+"MORE!" said Tovi, eyes whirling. "A bigger pile! A higher pile!"
+
+---
+
+Down from the pale gold sky came Cinnamoroll, a small white puppy, flapping his long floppy ears.
+
+"Yip!" cheered Cinnamoroll, and he looped round the golden pile for a sniff.
+
+Flap, flap, FWOOSH. His ears blew a wind so big the whole pile lifted up.
+
+The flakes whirled into a giant twinkling swirl, with Tovi's teapot bobbing in the middle.
+
+Cinnamoroll settled on the depot roof, curled his cinnamon-roll tail, and waved one ear.
+
+The swirl drifted down, soft and slow, into four neat little heaps. One each.
+
+---
+
+Tovi looked at her heap. Just enough. Then at the fizzled crates. Just puddles.
+
+She ate her little heap slowly, every crumb, and for once she stopped counting.
+
+Barnaby patted his tummy. "Full," said Barnaby. "Exactly full. Not one flake too many."
+
+---
+
+Next morning, Tovi was first at the door, carrying one small empty basket.
+
+The golden flurry came drifting down again over Dawn Flats, right on time.
+
+"We only need today's breakfast today," said Tovi softly. "Tomorrow brings its own."
+
+Finnegan belly-slid through the gold with his beak wide open, catching flakes like a happy bucket.
+
+---
+
+That night, the depot shelves stood empty, and nobody minded one bit.
+
+Cleo painted a little golden swirl on the wall, and Barnaby snored a sardine-shaped snore.
+
+Tovi tucked her feathery feet under her and, for the first time all week, fell fast asleep.
+
+---
 
 ## Goodnight Blessing
+May you have just enough for today, and a little trust tucked away for tomorrow. The sky knows the way to your door. Snuggle down soft, little one. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a wide white snowy plain under a pale gold morning sky: a giant twinkling swirl of tiny golden flakes whirling above a small log supply depot, a small white flying puppy with long floppy ears and a curled tail flapping beside it, a teapot bobbing in the swirl, a round white ptarmigan with feathery snowshoe feet gasping below with a round chinstrap penguin, a rockhopper penguin with spiky yellow eyebrow-feathers and a macaroni penguin with golden head plumes, palette of gold, cream, white and soft sky blue.
+2. Character portrait — Tovi Ptarmigan: a round white ptarmigan with speckled brown wingtips, fluffy feathery snowshoe feet and a little red stripe above each eye, a tiny brown satchel of trail flares on a strap, holding one golden flake on her wingtip and smiling, soft storybook lighting, warm cream background.
+3. Closing scene — the inside of a small log supply depot at night: empty wooden shelves, a lamp glowing low, a little golden swirl painted on the wall, a round white ptarmigan fast asleep with her feathery feet tucked under her, three penguins dozing on flour sacks and trail flags, snow glittering under the night sky through the window, deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Manna Flakes at Dawn at Dawn Flats, featuring Tovi Ptarmigan in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for snowshoe breakfast run in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Manna in the Wilderness — Exodus 16; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Dawn Flats as characters gather for snowshoe breakfast run; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Manna in the Wilderness — Exodus 16, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `TOVI` — Tovi Ptarmigan: a round white ptarmigan with speckled brown wingtips, feathery snowshoe feet and a little red stripe above each eye, a tiny brown satchel of trail flares; voice: calm, careful, kind.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `CINNAMOROLL` — Cinnamoroll: a small white puppy with very long floppy ears he flies with, blue eyes, pink cheeks and a curled tail like a cinnamon roll; voice: a soft happy yip.
+- **Scenes:**
+  1. Inside a small log supply depot on a stormy day: white whirling windows, a rattling kettle, a narrow pantry door, wooden shelves with a few fish cakes and one turnip, flour sacks.
+  2. The same depot at night: one lamp glowing low, nearly bare shelves, a sack of trail flags, blankets.
+  3. The depot window and door in the early morning: the storm gone, a pale gold sky over the wide white plain, tiny golden flakes drifting down.
+  4. Dawn Flats outside the depot: a twinkling carpet of golden flakes across the snow to the far white hills.
+  5. Outside and inside the depot doorway: crates, buckets, a teapot and a tall snow-bin full of golden flakes, sparkly puddles where stored flakes melt, a huge golden heap.
+  6. Dawn Flats beside the giant golden heap under the pale gold sky, a small white flying puppy, the flakes whirling up in a giant swirl, the depot roof, four little heaps on the snow.
+  7. Outside the depot at midday: four small golden heaps, crates of sparkly puddles, bright snow.
+  8. The depot door the next morning: a small empty basket, the golden flurry drifting down over Dawn Flats.
+  9. Inside the depot at night: empty shelves, a lamp glowing low, a little golden swirl painted on the wall, friends dozing on sacks.
+- **Cameo shot:** beats 28–32, scene 6; speaks: yes
+- **Budget:** 638 narrated words · 43 beats · 9 scenes · est. 4:45

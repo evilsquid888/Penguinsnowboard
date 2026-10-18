@@ -1,148 +1,142 @@
 # Story 72: Last Supper Soup Night
-### *Inspired by The Last Supper — Luke 22*
-**Characters:** Luca Lynx, Barnaby Beaksworth  
-**Setting:** Frostpeak Valley, Upper Lodge  
+
+**Main Character:** Luca Lynx, a lean silver-grey lynx with black ear tufts in a too-big striped apron
+**Guest Characters:** Barnaby Beaksworth; Finnegan Flipsworth; Nora Snowmane
+**Bible Inspiration:** The Last Supper (Luke 22)
+**Setting:** The Upper Lodge kitchen and its long supper table, from a snowy afternoon into a quiet night
 **Theme:** Love that serves
+**Snow Spotlight:** **thermos** — a bottle that keeps soup hot
+**Cameo:** Pusheen (Pusheen the Cat) — loafs quietly on the supper bench and purrs through the whole meal
 
 ---
 
-## Opening Wink
+High on the mountain, the Upper Lodge kitchen smelled of nothing at all. Yet.
 
-Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
+Luca Lynx tied on a striped apron three sizes too big. It puddled at his paws.
 
-## The Story
+He took one proud step, trod on the hem, and slid across the floor like a furry mop.
 
-**Luca Lynx** did not know how to cook.
+"I'm cooking supper for my friends," said Luca, from under the apron. "All by myself."
 
-This was, in most circumstances, not a problem — Frostpeak Valley had Barnaby, who cooked better than anyone and seemed to genuinely enjoy feeding creatures, and there were plenty of other options. But this season, Luca had decided to host the team supper for his crew at Upper Lodge, and he had decided — with the particular determination of someone who has not fully thought through the implications — to cook it himself.
-
-"You don't have to cook it yourself," said **Barnaby Beaksworth** when Luca mentioned this.
-
-"I want to," said Luca.
-
-"I can come and—"
-
-"Barnaby." Luca looked at him with the dignity of a lynx who had made a decision. "I would like to feed my friends for once instead of always being fed. I know it will not be your standard. But it will be mine."
-
-Barnaby looked at Luca for a moment. Then he said: "All right. What are you making?"
-
-"Soup," said Luca. "Soup is straightforward."
-
-Barnaby made a face that he turned into a neutral expression before Luca could read it. "Would you like a recipe?"
-
-"Yes. A simple one."
-
-Barnaby wrote him the simplest recipe he knew — the good thick vegetable soup, the one that was hard to ruin if you followed the steps — and gave him a list of what he'd need and where to get it and watched Luca go with the expression of someone who was going to spend the next six hours thinking about stock.
+He had never cooked anything. Not even toast. Toast was a deep mystery to Luca.
 
 ---
 
-The soup took three hours.
+Barnaby Beaksworth poked his beak around the door, sniffing hopefully.
 
-Not because it was complicated. Because Luca was determined to do it right, which meant he consulted the recipe repeatedly, tasted at every stage (he had many opinions about salt as it turned out), and had a fifteen-minute period in the middle where he was convinced the onions were wrong somehow. They were not wrong. They were onions. He continued.
+"I could help," said Barnaby. "Stir a little. Taste a lot."
 
-By the time his six teammates arrived at Upper Lodge, the room smelled wonderful — the good warm smell of a real soup, properly made, sitting on a fire that had been tended carefully all afternoon.
+"Thank you," said Luca, "but I'm always the one being fed. This time I'd like to feed them."
 
-Luca served it himself.
+Barnaby's beak wobbled with feeling. "Then take my soup song. It's easy to remember."
 
-He went around the table and ladled each bowl individually, which took longer than just putting the pot in the middle but which felt, to him, like the right way to do it — to put the food in front of each creature specifically, not just in reach of all of them generally. Pip Starling got an extra piece of bread because she'd mentioned she was hungry. Jobi Yak's bowl went to the warmest end of the table because Jobi always ran cold. Finnegan got a smaller bowl first because Luca knew he'd ask for more and wanted him to enjoy the asking.
+"Carrots for cheer, and onions for flavor, simmer it slow, and share every savor," sang Barnaby.
 
-The table went quiet in the way that tables go quiet when food is genuinely good and everyone knows it.
+He waved from the doorway, still humming, and Luca hummed back, one note flat.
 
-"Luca," said Cleo, after a long moment. "This is very good."
+---
 
-"It's Barnaby's recipe."
+Carrots first. Luca chopped one, and a slice shot up and stuck to the ceiling.
 
-"Barnaby's recipe and your afternoon," said Nora. "Both matter."
+Onions next. His eyes watered so much he cooked the next part by sniffing.
 
-Luca sat down with his own bowl. It was, he admitted to himself, quite good. Not the same as Barnaby's version — different in small ways, more hesitant in some places, accidentally bolder in others — but genuinely good and genuinely his.
+The pot bubbled, then burbled, then bubbled right over, foaming like a bath.
 
-"Why did you want to do this yourself?" said Pip.
+Luca blew on it. The foam blew back and gave him a fluffy soup beard.
 
-Luca thought about it. "I'm always receiving," he said. "Always being taken care of. I wanted to be the one who—" he gestured at the table, the soup, the evening. "I wanted to give something that cost me something."
+So he turned the fire low, the way the song said, and waited. Simmer it slow.
 
-A quiet around the table.
+Slowly the kitchen filled with a warm, golden, carroty smell. Luca's ear tufts stood straight up.
 
-"The bread," said Finnegan, who processed emotions through practical observations, "is also very good. Did you make the bread too?"
+He tasted. He blinked. "Oh," he whispered. "That's actually soup."
+
+---
+
+By evening the long table glowed with candles, and the windows went soft and blue.
+
+Finnegan Flipsworth burst in first, Nora Snowmane glided in after, and Barnaby came sniffing behind.
+
+Luca served each bowl himself, one at a time, holding the ladle very carefully.
+
+Nora got the warm seat by the fire, and her blue shawl steamed gently.
+
+Finnegan got a smaller bowl first, because Luca knew he would ask for more.
+
+"MORE, please!" cried Finnegan, eyebrow-feathers boinging. Luca smiled and filled it right up.
+
+---
+
+At the end of the bench lay a chubby grey tabby cat, tucked up in a perfect loaf.
+
+She looked as if she had been there forever, like a cushion that had decided to stay.
+
+Pusheen blinked slowly at the soup and began to purr. Prrrrrr. The spoons hummed along.
+
+Finnegan scooted over to make room. The cat scooted after him, still a perfect loaf.
+
+"She likes you," whispered Nora, and the purring grew a little louder.
+
+And there Pusheen stayed, loafing and purring, warm as a teapot, all through the meal.
+
+---
+
+Luca lifted a round loaf, broke it in two, and passed the pieces down the table.
+
+Finnegan chewed, thinking hard. "Did you make the bread too?" he asked.
 
 "No," said Luca. "The bread is from Barnaby."
 
-"So Barnaby did help."
+"So Barnaby DID help," said Finnegan, triumphant, crumbs all over his beak.
 
-"Barnaby always helps," said Luca. "But tonight the soup was mine."
+"Barnaby always helps," said Luca softly. "But tonight, the soup was mine."
 
-They ate together as the aurora came up outside the Upper Lodge windows, and Luca went around with the pot a second time, and a third, and by the end everyone was full and warm and the soup was gone and it had been exactly what he'd hoped: a meal that was completely about them, offered freely, made with care.
-
-Love that serves doesn't wait to be in charge before it shows up. It just shows up, puts on an apron, and makes the soup.
+"Love that serves just shows up," said Nora, "puts on an apron, and makes the soup."
 
 ---
 
+Then Luca brought out a row of little bottles, each a **thermos** — a bottle that keeps soup hot.
+
+He filled each one to the brim and twisted the lid on tight.
+
+"Take one home," said Luca. "Whenever you open it, remember tonight. Remember we shared."
+
+Barnaby hugged his thermos like a teddy bear. "I'll remember EVERY spoonful," he said.
+
 ---
 
-## Cozy Landing
+Outside, the night came down, and the aurora rippled green over the snowy roof.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+The friends leaned together on the long bench, warm and full, eyes growing heavy.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Luca looked around at every one of them, and his tufted ears went soft.
 
-- **Inspiration:** The Last Supper — Luke 22
-- **Theme Check:** Love that serves
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Finnegan opened his thermos, peeked inside, and sighed happily. "Still hot."
 
-## Snowy Giggle Check-In
-
-- What made you giggle most in **Story 72: Last Supper Soup Night**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
-
-## Fun Theme Checklist (Revision Pass 1)
-
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
 
 ## Goodnight Blessing
+May you be loved by friends who serve you, and may you serve them right back. Remember the warm things you share. Snuggle in, little one, cozy as soup in a thermos. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a long wooden supper table in a mountain lodge in the blue evening: a lean silver-grey lynx with black ear tufts in a too-big striped apron ladles soup into bowls for a round chinstrap penguin, a scrappy rockhopper penguin with spiky yellow eyebrow-feathers and a calm cream polar bear in a blue shawl, candles glowing, a chubby grey tabby cat loafing at the end of the bench, snow outside soft blue windows, palette of amber, cream and snowy blue.
+2. Character portrait — Luca Lynx: a lean silver-grey lynx with black ear tufts, big soft snowshoe paws and a short bobbed tail, wearing a striped apron three sizes too big, a carrot slice stuck to one ear tuft, holding a wooden ladle and smiling shyly, soft storybook lighting, warm kitchen background.
+3. Closing scene — friends leaning together on a long bench in a lodge at night, each hugging a little soup thermos, a lynx in a big apron with soft drooping ear tufts watching them fondly, green aurora rippling through the window over a snowy roof, a few candles still glowing, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Last Supper Soup Night at Upper Lodge, featuring Luca Lynx in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for team supper in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by The Last Supper — Luke 22; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Upper Lodge as characters gather for team supper; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from The Last Supper — Luke 22, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `LUCA` — Luca Lynx: a lean silver-grey lynx with black ear tufts, big soft snowshoe paws and a short bobbed tail, in a striped apron three sizes too big; voice: quiet, earnest, careful.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+  - `PUSHEEN` — Pusheen: a chubby grey tabby cat with darker stripes, tiny ears and a small smile, loafing on a cushion; voice: a soft purr.
+- **Scenes:**
+  1. The Upper Lodge kitchen on a snowy afternoon: a big iron stove, an empty soup pot, a chopping board, a lynx in a too-big striped apron.
+  2. The kitchen doorway in afternoon light: a round chinstrap penguin peeking in, snow falling past the door.
+  3. The kitchen at the stove: a bubbling soup pot foaming over, onions and carrots, a carrot slice stuck to the ceiling, warm steam.
+  4. The long supper table in the evening: candles glowing, soft blue windows, a fire in the hearth, bowls of soup being ladled.
+  5. The end of the supper bench in the evening: a chubby grey tabby cat loafing like a cushion, friends with soup bowls, candlelight.
+  6. The supper table in candlelight: a round loaf broken in two, pieces passed down the table, crumbs.
+  7. The table in the evening: a row of little soup thermos bottles being filled, steam curling up.
+  8. The lodge at night: friends leaning together on the bench hugging thermoses, green aurora through the window, candles low.
+- **Cameo shot:** beats 25–30, scene 5; speaks: no
+- **Budget:** 658 narrated words · 44 beats · 8 scenes · est. 4:53

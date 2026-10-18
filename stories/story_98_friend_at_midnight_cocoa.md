@@ -1,152 +1,136 @@
 # Story 98: Friend at Midnight Cocoa
-### *Inspired by Friend at Midnight — Luke 11*
-**Characters:** Coco Crow, Barnaby Beaksworth  
-**Setting:** Frostpeak Valley, Midnight Alley  
+
+**Main Character:** Coco Crow
+**Guest Characters:** Barnaby Beaksworth; Cawley Crow, Coco's cousin; his family of four little crows
+**Bible Inspiration:** The Friend at Midnight (Luke 11)
+**Setting:** Midnight Alley, a snowy lane of little cottages in Frostpeak village, on a starry winter night
 **Theme:** Persistent kindness
+**Snow Spotlight:** **hearth** — the stone floor of a fireplace
+**Cameo:** Puss in Boots (Shrek) — turns up at the cocoa door too, turns on his huge pleading eyes, and nobody can resist
 
 ---
 
-## Opening Wink
+In a crooked cottage on Midnight Alley, a glossy black crow peeked into an empty cupboard.
 
-Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
+Coco Crow had surprise guests: cousin Cawley and his family of four, frosty from the long sled ride.
 
-## The Story
+She had fed them everything. One crust. Three peas. A single, very lonely raisin.
 
-**Coco Crow** knocked on Barnaby's door at midnight on a Thursday, which was not a reasonable hour to knock on anyone's door, and she knew it.
+The littlest crow's tummy growled so loudly an icicle fell off the roof. Plink.
 
-She had unexpected guests.
-
-Not unusual guests — unexpected ones. Her cousin from the eastern settlement and his family of four had arrived at her door two hours ago, travel-weary and hungry, having underestimated how long the cross-mountain journey would take in the late-season conditions. They had not been able to send word ahead. They were hungry. Coco had given them everything she had in her cottage — all of it, generously and gladly — and it had not been quite enough, because she had been planning to restock in the morning.
-
-She stood at Barnaby's door at midnight in the cold, feeling deeply awkward about the hour and deeply certain she had no other option.
-
-She knocked.
-
-A light appeared in the window after a moment. Then the sound of careful footsteps. Then the door opened.
-
-**Barnaby Beaksworth** stood in the doorway in his nightcap and an expression that was, first, briefly surprised, and then immediately and genuinely attentive.
-
-"Coco," he said.
-
-"I'm sorry," said Coco. "I know it's midnight. My cousin arrived unexpectedly — family, four of them — I gave them everything I had and it wasn't enough and I—" she stopped. "I'm sorry. I know this is—"
-
-"What do they need?" said Barnaby.
-
-Not *why didn't they plan better* or *this is a strange hour* or *can this wait until morning*. Just: what do they need.
-
-"Something warm," said Coco. "Enough for four adults plus my cousin's young ones. Whatever you have."
-
-Barnaby was already turning back into the cottage.
-
-"Come in," he said. "Give me ten minutes."
+"I'll find something warm," said Coco, wrapping her scarf twice. "Right now. Tonight."
 
 ---
 
-He did not have soup made — he rarely left soup out at midnight unless he was expecting late guests. But he had everything needed to make soup, because Barnaby always had everything needed to make soup, and he had it organized in a way that made ten minutes genuinely achievable.
+Under the moon, she hopped down the lane to Barnaby's round cottage and knocked. Tap, tap.
 
-Coco stood in his kitchen and watched him work: the stock, already warm from the banked fire, the vegetables cut quickly and correctly, the seasoning added with the practiced certainty of someone who had made this soup a hundred times and could do it half-asleep at midnight without compromising the result.
+From inside came a snore so big it rattled the shutters. SNNNRRRK.
 
-"You don't have to—" she started.
+Coco knocked harder. Rap, rap, rap. The snore got louder, like a happy walrus in a tuba.
 
-"I know," said Barnaby. "I want to."
+She rang the bell. She tapped the window. She drummed the door with her beak. Rat-a-tat-tat!
 
-"I feel terrible waking you up."
-
-Barnaby looked at her from the stove. "Coco. Your cousin traveled all day and arrived hungry and you came to get food for them. That is what neighbors are for."
-
-"But at midnight—"
-
-"Need doesn't keep business hours," said Barnaby. "Neither do I."
-
-He said it simply, without drama, as if it were obvious. She thought about how it would have felt to have knocked on any other door in the valley at midnight — the apology that would have been required, the guilt, the sense of imposing. Barnaby's kitchen felt, at midnight with an unexpected soup in progress, like the most ordinary and welcome place she'd been all week.
+Her toes were turning into tiny icicles. Still Coco knocked, again and again, and again.
 
 ---
 
-She carried the soup back to her cottage in three covered pots, warmed by the walk.
+A light bloomed in the window. Thump. Bump. Something tumbled out of bed.
 
-Her cousin's family were sitting in the warm light of her cottage, tired and grateful, and when she set the pots on the table their expressions shifted to something that she recognized as the specific relief of unexpected welcome.
+The door creaked open. There stood Barnaby, nightcap over one eye, waving a wooden spoon.
 
-The youngest one — a very small crow who had been almost asleep in a chair — woke up at the smell of the soup and said "*what is that*" with enormous reverence.
+"Coco?" said Barnaby, blinking. "Is it breakfast? It feels like breakfast."
 
-"Barnaby's soup," said Coco. "From our neighbor."
+"It's midnight, and I'm so sorry," said Coco. "My cousin's family came, and they're hungry."
 
-"At midnight?"
-
-"At midnight," said Coco. "He didn't mind."
-
-She meant this entirely. Barnaby had not minded. He had answered the door and asked what they needed and made the soup and handed it over and said *come back if you need more* in the tone of someone who genuinely meant it.
-
-Persistent kindness doesn't wait for a convenient hour. It answers the door and asks what's needed and starts the soup. It does not keep business hours.
+"What do they need?" said Barnaby, already turning toward his kitchen.
 
 ---
 
+Just then, a small orange tabby cat stepped out of the snow, tall boots crunching.
+
+It was Puss in Boots, in a big feathered hat, and he gazed up with enormous pleading eyes.
+
+"Perhaps, señor," purred Puss, "a little warm cream for a weary traveler?"
+
+Barnaby's knees went wobbly. Those eyes were as big as cocoa saucers. Nobody could resist them.
+
+Barnaby poured a bowl of cream. Puss lapped it up, slurp, and his eyes grew even bigger.
+
+Then Puss leapt onto the windowsill and sat there, posing grandly in the moonlight.
+
 ---
 
-## Cozy Landing
+In the kitchen, coals still glowed on the **hearth** — the stone floor of a fireplace.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Barnaby flapped them awake. Chop-chop went the carrots. Swish went the pot. Bubble went the soup.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"You don't have to do this," said Coco, twisting her scarf.
 
-- **Inspiration:** Friend at Midnight — Luke 11
-- **Theme Check:** Persistent kindness
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"I know," said Barnaby, sniffing the steam. "I want to."
 
-## Snowy Giggle Check-In
+"But it's midnight," said Coco.
 
-- What made you giggle most in **Story 98: Friend at Midnight Cocoa**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+"Need doesn't keep business hours," said Barnaby, stirring. "Neither do I."
 
-## Fun Theme Checklist (Revision Pass 1)
+He slurped a taste, and his chinstrap wiggled. "Midnight soup," sighed Barnaby, "is the very best soup."
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
+
+Coco carried three covered pots up the snowy lane, under a sky full of twinkling stars.
+
+She slipped on an icy patch. Whoops! Pot one, pot two, pot three, all juggled into the air.
+
+Catch. Catch. Catch. She landed with a pot on each wing and one on her head.
+
+---
+
+Back home, Cawley and his family huddled together, sleepy-eyed and hungry, by the cold stove.
+
+Coco lifted the lids. Warm, golden steam curled through the whole cottage.
+
+The littlest crow woke right up. "What IS that?" whispered the littlest crow, eyes shining.
+
+"Barnaby's soup," said Coco. "From our neighbor down the lane."
+
+"At midnight?" gasped Cawley, beak wide open.
+
+"At midnight," said Coco, smiling. "He was glad to."
+
+---
+
+Soon every bowl was licked clean, and six full crows snuggled in a feathery heap.
+
+Coco built a little fire on her own hearth and tucked her scarf around the littlest one.
+
+Far down the lane, a great big snore rattled Barnaby's shutters again. SNNNRRRK.
+
+Coco giggled softly, tucked her beak under her wing, and drifted off to sleep.
+
+---
 
 ## Goodnight Blessing
+Keep knocking, little one, and keep opening. May kind doors swing wide for you at any hour. May your tummy be warm and your sleep be deep. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a starry winter night: the round snowy doorway of a cozy cottage, a round chinstrap penguin in a nightcap holding a wooden spoon with wobbly knees, a small orange tabby cat in a big feathered cavalier hat, a belt and tall leather boots gazing up with enormous pleading eyes, a glossy black crow in a red scarf beside him doing the same, warm light spilling onto the snowy lane, palette of midnight blue, lantern gold and cozy orange.
+2. Character portrait — Coco Crow: a glossy black crow with bright clever eyes and a red knitted scarf wrapped twice, balancing three covered soup pots, one on each wing and one on her head, mid-hop on an icy lane, soft starlight, determined and a little sheepish.
+3. Closing scene — inside a crooked little cottage at night, a small fire glowing on a stone hearth, six full crows snuggled in a feathery heap under a red scarf, licked-clean soup bowls on the table, a snowy lane and stars through the window, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Friend at Midnight Cocoa at Midnight Alley, featuring Coco Crow in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for cocoa delivery run in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Friend at Midnight — Luke 11; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Midnight Alley as characters gather for cocoa delivery run; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Friend at Midnight — Luke 11, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `COCO` — Coco Crow: a glossy black crow with bright clever eyes and a red knitted scarf wrapped twice; voice: quick, polite, earnest.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `CAWLEY` — Cawley Crow: a lanky grey-black crow with frosty tufted head feathers and a patched travel cloak; voice: tired, grateful, gentle.
+  - `CROWS` — Cawley's family: four little fluffy black crows of different sizes, the littlest one smallest and roundest with huge eyes; voice: tiny, sleepy, amazed.
+  - `PUSS` — Puss in Boots: a small orange tabby cat in a big feathered cavalier hat, a belt and tall leather boots, with enormous pleading eyes; voice: suave, Spanish, purring.
+- **Scenes:**
+  1. Inside Coco's crooked cottage on Midnight Alley at night: an empty cupboard, a cold stove, icicles at the window, tired guests.
+  2. Midnight Alley at night under the moon: a snowy lane of little cottages, Barnaby's round cottage with a bell and shuttered windows, all dark.
+  3. Barnaby's front door at night: warm light blooming in the window, the door creaking open onto the snow.
+  4. Barnaby's doorway and windowsill at night: moonlight on the snow, a bowl of cream, warm light from inside.
+  5. Barnaby's kitchen at night: glowing coals on a stone hearth, a big soup pot, carrots, rising steam.
+  6. Midnight Alley at night: a snowy lane, an icy patch, a sky full of twinkling stars, three covered pots.
+  7. Inside Coco's cottage at night: the family huddled by the cold stove, golden soup steam curling up.
+  8. Inside Coco's cottage late at night: a small fire on her stone hearth, empty bowls, a feathery heap of crows, stars in the window.
+- **Cameo shot:** beats 16–21, scene 4; speaks: yes
+- **Budget:** 598 narrated words · 41 beats · 8 scenes · est. 4:27

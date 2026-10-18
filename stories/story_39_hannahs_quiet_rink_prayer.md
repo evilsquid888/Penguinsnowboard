@@ -1,182 +1,129 @@
 # Story 39: Hannah's Quiet Rink Prayer
-### *Inspired by Hannah's Prayer — 1 Samuel 1*
-**Characters:** Hannah Heron, Willa Wobble  
-**Setting:** Frostpeak Valley, Silent Rink  
+
+**Main Character:** Hattie Heron
+**Guest Characters:** Willa Wobble; Finnegan Flipsworth; Cleo Coldwater
+**Bible Inspiration:** Hannah's Prayer (1 Samuel 1)
+**Setting:** Silent Rink, a still, glass-clear rink ringed by pines at the quiet end of the valley, over a week of evenings, plus one afternoon at the Ski Lodge
 **Theme:** Honest prayer
+**Snow Spotlight:** **snowfall** — snow coming down from the sky
+**Cameo:** Rilakkuma (San-X) — wanders onto the rink right before the big skate, lies down in the very middle, and yawns very, very quietly
 
 ---
 
-## Opening Wink
+Silent Rink was the quietest place in Frostpeak Valley. Even the pines seemed to hold their breath.
 
-Some wishes are too big to say out loud -- but that doesn't mean nobody's listening.
+A gentle **snowfall** — snow coming down from the sky — drifted over the ice that evening. Plnk. Plnk.
 
-## The Story
+Willa Wobble glided a careful spiral. A snowflake landed on her beak. She went cross-eyed. Bump.
 
-There was a rink at the far end of Frostpeak Valley that most animals didn't visit very often. It was called Silent Rink, and it earned its name honestly. The ice there was so smooth and so still that when you stepped onto it, the whole world seemed to hold its breath. No wind. No chatter. Just the soft hiss of blades and the occasional *plnk* of a snowflake landing on glass-clear ice.
+Across the ice stood a tall silver heron, wings wrapped tight, her beak moving without a sound.
 
-Willa Wobble loved Silent Rink. She came here on Tuesday evenings when the other penguins were at Barnaby's snack hour, and she practiced her figure skating in perfect, private quiet. Willa was not the fastest skater, or the flashiest. She was a Little Blue Penguin, which meant she was, well, little. And blue. But her edges were clean, her spirals were patient, and she never, ever rushed.
+"Um. Hello?" said Willa. The heron jumped so high her long scarf flew straight up.
 
-Tonight, though, Willa wasn't alone.
-
-She spotted the heron from across the ice -- a tall, graceful bird standing at the far end of the rink with her wings wrapped around herself, swaying slightly. At first Willa thought she was practicing a skating routine. But then she got closer and realized the heron wasn't skating at all. She was just standing there, eyes closed, beak moving without sound.
-
-"Um," said Willa. "Hello?"
-
-The heron's eyes flew open. She was tall and silver-feathered, with a lavender scarf that trailed almost to the ice. "Oh! I'm sorry. I didn't think anyone would be here."
-
-"That's sort of why I come," said Willa. "It's the quietest place in the valley."
-
-"Yes," the heron said softly. "That's why I came too."
-
-Her name was Hannah, and she had recently moved to Frostpeak from a marsh village to the south. She was polite and kind and said "thank you" more than any animal Willa had ever met. But there was something heavy behind her eyes, like a fog that wouldn't lift.
-
-Over the next few evenings, Willa kept finding Hannah at Silent Rink. Always in the same spot. Always swaying. Always with her beak moving silently.
-
-"Is she talking to herself?" Finnegan Flipsworth asked one afternoon, when Willa mentioned it at the lodge. He was hanging upside down from a coat rack, which was his preferred thinking position.
-
-"I don't think so," said Willa.
-
-"Maybe she's practicing a speech," said Piper Paddlefoot. "I practice speeches in the mirror sometimes. Mostly they're about how great I am at snowboarding."
-
-"We know," said everyone.
-
-"Maybe she's singing really, really quietly," offered Cleo Coldwater, who believed most mysteries could be explained by secret art.
-
-Barnaby Beaksworth looked thoughtful. "Maybe," he said, "she's just sad about something and doesn't know how to say it out loud yet."
-
-That night, Willa went to Silent Rink early. She brought two things: her skates and a thermos of Herschel's chamomile cocoa, which was the walrus's special recipe for "hearts that feel a bit crumpled."
-
-Hannah was already there. Swaying. Lips moving. Eyes closed.
-
-Willa sat down on the bench at the edge of the rink, poured two mugs, and waited.
-
-After a long time, Hannah opened her eyes. She saw Willa. She saw the cocoa. And something in her expression cracked open like ice in spring.
-
-"I must look so strange," Hannah whispered.
-
-"You look like someone who's trying really hard to say something important," said Willa. She held out a mug. "Cocoa?"
-
-Hannah glided over and sat down. She wrapped her long wings around the warm mug and breathed in the steam.
-
-"I've been wishing for something," Hannah said quietly. "Something I want so badly it makes my chest ache. Every year at the Winter Festival, the valley gives out the Crystal Feather Award -- for the skater who brings the most beauty to the ice. I've dreamed about it since I was a chick. I've practiced for years. But every time I try to skate in front of others, I freeze. Not ice-freeze. Fear-freeze. My wings lock up and I just... stand there."
-
-She looked down at her cocoa. "So I come here, and I close my eyes, and I ask -- just ask the quiet, or the sky, or whatever listens -- to please, *please* let me be brave enough to try. Just once."
-
-Willa was quiet for a moment. Then she said, "That's not strange at all. That's the most honest thing I've heard all week. And I live with Finnegan, who once told a snowbank his entire life story."
-
-Hannah laughed -- a real laugh, surprised out of her like a bird startled into flight.
-
-"The thing is," Willa continued, "you don't have to be brave all at once. You could be brave in pieces. One edge at a time."
-
-"One edge at a time?" Hannah repeated.
-
-"That's how I learned. I'm the smallest penguin in the valley. My first day on ice, I fell forty-seven times. Barnaby counted. He thought it was a record."
-
-"It was a record!" Barnaby's voice echoed from somewhere behind the snowbank. He had apparently followed Willa with a bag of fish crackers "just in case." Willa sighed. Barnaby waved sheepishly and waddled away.
-
-Over the following week, Willa and Hannah skated together every evening at Silent Rink. Willa didn't coach or correct. She just skated alongside, steady and patient, while Hannah found her edges. At first Hannah wobbled. Then she glided. Then, on the fourth evening, she lifted one wing and traced a slow, beautiful spiral that sent ice crystals floating up like diamond dust.
-
-"Oh," breathed Cleo, who had snuck over to watch from behind a pine tree. "Oh, that was *gorgeous*."
-
-"Shh!" hissed Finnegan, who was also hiding behind the pine tree. "We're being sneaky and supportive!"
-
-"You're being very loud about it," said Willa.
-
-The night of the Winter Festival arrived. Silent Rink was transformed: lanterns hung from every branch, the ice was polished to a mirror shine, and half the valley had turned out bundled in scarves and blankets. Herschel had set up a cocoa station the size of a small ship. Teddy and Tilda Powderpuff were selling "good luck snowballs" for one fish cracker each, which was definitely a scam, but everyone bought one anyway.
-
-When Hannah's name was called, a hush fell over the crowd. The tall heron stepped onto the ice, lavender scarf trailing behind her, and for one terrible moment she stood frozen. Eyes wide. Wings tight.
-
-Willa, sitting in the front row, caught her eye and mouthed two words: *One edge.*
-
-Hannah closed her eyes. Her beak moved silently, just for a second -- that same quiet wish, that same honest asking. Then she opened her eyes, and she *moved*.
-
-She skated like the music had been living inside her all along and was finally allowed out. Her wings swept wide and caught the lantern light. Her spirals carved perfect rings in the ice. She leapt -- actually leapt -- and landed so softly that the ice didn't even whisper. The snow that sprayed from her edges caught the aurora overhead and turned green and purple and gold.
-
-The crowd was silent. Not because they were unimpressed. Because they had forgotten to breathe.
-
-When Hannah finished, standing still at center ice with her wings folded and her eyes bright, the silence broke into the loudest cheer Frostpeak Valley had ever produced. Finnegan was crying. Barnaby was crying. Even Magnus Meltsworth, the grumpiest bear in the valley, was blinking very fast and pretending he had snow in his eye.
-
-Bjorn Bigpaws presented the Crystal Feather Award himself. He placed it gently in Hannah's wing and said, "The ice has been waiting for you."
-
-Later, when the crowd had thinned and the lanterns burned low, Hannah found Willa at the edge of the rink.
-
-"Thank you," Hannah said. "For not thinking I was strange. For the cocoa. For skating beside me."
-
-"You did the hard part," said Willa. "All that quiet asking? That was the bravest skating you did. It just happened before the music started."
-
-Hannah looked up at the aurora, rippling and bright. "Do you think it matters? Asking quietly like that? When nobody can hear you?"
-
-Willa smiled -- the kind of small, sure smile that Little Blue Penguins are secretly famous for. "I think," she said, "that the quiet is exactly where the best listening happens."
-
-And Silent Rink lived up to its name one last time that night, holding the hush like a gift, while two friends sat together and watched the sky.
+"I'm Hattie," said the heron. "I want to skate at the festival. But I freeze when anyone watches."
 
 ---
 
-## Cozy Landing
+Next afternoon, Finnegan hung upside down from a coat rack in the Ski Lodge. His thinking spot.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+"Is she talking to herself?" asked Finnegan, swinging gently. "I talk to myself. I'm great company."
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Maybe it's a secret art thing," said Cleo dreamily, painting a heron on her own flipper.
 
-- **Inspiration:** Hannah's Prayer — 1 Samuel 1
-- **Theme Check:** Honest prayer
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Willa looked out the window. "Maybe she's asking for something too big to say out loud," said Willa.
 
-## Snowy Giggle Check-In
+---
 
-- What made you giggle most in **Story 39: Hannah's Quiet Rink Prayer**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+That evening, Willa brought a thermos of cocoa to Silent Rink and sat on the bench to wait.
 
-## Fun Theme Checklist (Revision Pass 1)
+Hattie was already there, eyes closed, beak moving. At last she opened her eyes and saw the cocoa.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+"I must look so strange," whispered Hattie.
+
+"You look like someone trying hard to say something important," said Willa, holding out a mug.
+
+"I ask the quiet to make me brave enough to try," said Hattie. "Just once. That's all."
+
+"That's the most honest thing I've heard all week," said Willa. "And Finnegan tells snowbanks his life story."
+
+Hattie laughed, a real laugh, surprised out of her like a bird startled into flight.
+
+---
+
+So every evening, Willa skated beside her. "Be brave in pieces," said Willa. "One edge at a time."
+
+"My first day on ice, I fell forty-seven times," said Willa. "Somebody counted."
+
+"It was a RECORD!" shouted Finnegan, popping up from behind a snowbank, flippers high.
+
+Behind a pine, Cleo peeked out too. "We're being sneaky and supportive!" whispered Cleo, very loudly.
+
+Hattie wobbled. Then she glided. Then she traced one slow spiral, and ice sparkles floated up like glitter.
+
+---
+
+On festival night, lanterns hung from every branch, and the whole valley bundled up round Silent Rink.
+
+Out of the pines plodded Rilakkuma, a soft round brown bear with a zipper on his back.
+
+Rilakkuma shuffled to the very middle of the rink, lay down flat on his tummy, and got comfy.
+
+He opened his mouth and yawned. Very, very quietly. Hhhhhaaaaaah. The whole valley held its breath.
+
+Hattie froze, wings tight. Now there was a bear in her rink. Her worst freeze got even bigger.
+
+Finnegan slid him to the edge like a giant fuzzy curling stone. Rilakkuma dozed in a snowbank, smiling.
+
+---
+
+Willa caught Hattie's eye from the front bench and mouthed two words. One edge.
+
+Hattie closed her eyes. Her beak moved, just for a moment, asking quietly. Then she moved.
+
+She glided wide, wings sweeping, catching the lantern light. Her spirals carved perfect rings in the ice.
+
+The snowfall thickened, soft and sparkly, and every flake seemed to dance along with her.
+
+She leapt, really leapt, and landed so softly the ice barely whispered.
+
+For one moment, everyone held their breath. Then came the loudest cheer Silent Rink had ever heard.
+
+---
+
+Later, when the lanterns burned low, Hattie sat beside Willa on the bench, a blanket round them both.
+
+"Does it matter," asked Hattie, "asking quietly like that, when nobody can hear?"
+
+"The quiet is exactly where the best listening happens," said Willa, with her small, sure smile.
+
+Cleo and Finnegan dozed in a heap on the next bench, snoring very supportively.
+
+The rink grew still. The snow fell softly. And the two friends watched the stars come out.
+
+---
 
 ## Goodnight Blessing
+May you always know that quiet, honest words are heard. Whisper what's in your heart, and let the hush hold it gently. Snuggle down, little one, and rest. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a glass-clear rink ringed by snowy pines at night, paper lanterns hanging from every branch, a soft round brown bear with a zipper on his back and a yellow belly patch lying flat on his tummy in the very middle of the ice yawning hugely, a tall silver heron in a long scarf frozen with her wings tight at the edge, a tiny blue penguin in a lavender scarf on the front bench, a rockhopper penguin with spiky yellow eyebrow-feathers tiptoeing toward the bear, gentle snowfall, palette of deep blue, lantern gold, silver and soft brown.
+2. Character portrait — Hattie Heron: a tall graceful silver-grey heron with a long neck, a slim yellow beak and a long dusty-rose scarf trailing almost to the ice, wings sweeping wide mid-spiral on skates, ice sparkles floating up around her, soft storybook lighting, snowy pines behind.
+3. Closing scene — a quiet rink at night with lanterns burning low, a tall silver heron and a tiny blue penguin sharing a blanket on a wooden bench, two penguins dozing in a heap on the next bench, snow falling softly, stars coming out over the pines, deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Hannah's Quiet Rink Prayer at Silent Rink, featuring Hannah Heron in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for solo figure skating in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Hannah's Prayer — 1 Samuel 1; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Silent Rink as characters gather for solo figure skating; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Hannah's Prayer — 1 Samuel 1, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `HATTIE` — Hattie Heron: a tall graceful silver-grey heron with a long neck, a slim yellow beak and a long dusty-rose scarf that trails almost to the ice, on slim silver skates; voice: soft, shy, musical.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `RILAKKUMA` — Rilakkuma: a soft round brown bear with a zipper on his back, a yellow belly patch and sleepy eyes, lying down anywhere; voice: a soft quiet yawn.
+- **Scenes:**
+  1. Silent Rink in the evening: glass-clear ice ringed by still snowy pines, a gentle snowfall, a wooden bench at the edge.
+  2. Inside the Ski Lodge in the afternoon: warm windows, a big hearth, a wooden coat rack, snow falling outside.
+  3. Silent Rink in the evening: the wooden bench, a thermos and two steaming mugs, a heron at the edge of the ice.
+  4. Silent Rink on practice evenings: a snowbank at the edge, a pine with a penguin peeking out, ice sparkles floating up.
+  5. Silent Rink on festival night: paper lanterns in every branch, valley animals bundled up round the rink, a soft brown bear lying in the middle of the ice, a snowbank at the edge.
+  6. Silent Rink on festival night: lanterns glowing, a heron skating wide spirals, snow falling thicker and sparkling.
+  7. Silent Rink late at night: lanterns burning low, two benches, a blanket, snow falling softly, stars over the pines.
+- **Cameo shot:** beats 24–28, scene 5; speaks: no
+- **Budget:** 657 narrated words · 39 beats · 7 scenes · est. 4:49

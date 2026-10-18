@@ -1,216 +1,146 @@
 # Story 30: Frogs on the Halfpipe
-### *Inspired by The Plagues (soft retelling) — Exodus 7–12*
-**Characters:** Finnegan Flipsworth, Phineas Frog  
-**Setting:** Frostpeak Valley, Halfpipe Hollow  
+
+**Main Character:** Finnegan Flipsworth
+**Guest Characters:** Phineas Frog; Willa Wobble; Old Rasmus Reindeer
+**Bible Inspiration:** The Plagues, a soft retelling (Exodus 7–12)
+**Setting:** Halfpipe Hollow, a gleaming snow halfpipe below a pine slope with a little spring pond above it, over one frog-filled winter week
 **Theme:** Let go of stubbornness
+**Snow Spotlight:** **halfpipe** — a U-shaped snow channel with tall curved walls for riding up and down
+**Cameo:** Keroppi (Sanrio) — a whole hop of little frogs bounces onto the halfpipe and rides it like a slide, sweeping Finnegan along
 
 ---
 
-## Opening Wink
+At sunrise, Finnegan Flipsworth zoomed into Halfpipe Hollow, red board under his arm, eyebrow-feathers boinging.
 
-*Revision Pass 3 Spark:* One frog had somehow gotten inside Finnegan's helmet before anyone noticed, and now everyone was taking this more seriously.
+There it was: the **halfpipe** — a U-shaped snow channel with tall curved walls for riding up and down.
 
-Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby. Frostpeak did NOT have a rule for frog invasions, because frog invasions had never happened before, and the valley was doing its best.
-
-## The Story
-
-It started with seventeen frogs in the halfpipe.
-
-Nobody knew where they came from. One morning the halfpipe was empty and beautiful, its curved walls perfectly groomed and gleaming, and the next morning **Finnegan Flipsworth** arrived for his dawn training session to find seventeen green frogs sitting along the top lip of the pipe, blinking at him with the patient, slightly smug expression of creatures who know they have made an excellent choice of location.
+Along its top edge sat seventeen green frogs, blinking at him, very pleased with themselves.
 
 "Oh no," said Finnegan.
 
-"Bwaaap," said the frogs, which seemed to mean yes.
+"Bwaaap," said the frogs, all together.
 
-He tried to shoo them. They hopped in a circle and came back.
-
-He tried to tempt them with snacks. They ate the snacks and stayed.
-
-He got Barnaby to try, because Barnaby had a gift with animals. Barnaby tried for twenty minutes and reported back that the frogs were "unmoved, possibly philosophical, and seemed to have a spokesperson."
-
-The spokesperson was a large frog named **Phineas**, who sat exactly in the center of the halfpipe lip and regarded everyone who approached with the calm of a creature who has made peace with its choices.
-
-"Phineas," said Barnaby, sitting across from him. "What would make you leave?"
-
-"Bwaaap," said Phineas.
-
-"I don't know what that means," said Barnaby.
-
-"I think it means 'no,'" said Finnegan.
-
-"Or 'ask me nicely,'" said Barnaby.
-
-"Or 'I am the frog now,'" said Piper, who had arrived and was looking at the situation with the intense expression of someone who had not had enough coffee yet.
-
-The next morning there were thirty-one frogs.
-
-The halfpipe was officially closed.
+"The big trick contest is in three days," wailed Finnegan. "I need my halfpipe back!"
 
 ---
 
-The frogs spread.
+Finnegan flapped his flippers. "Shoo!" The frogs hopped in a circle, and sat right back down.
 
-By Day Three, there were frogs in Halfpipe Hollow, frogs on the practice slope, frogs sitting on every bench of the Warming Hut's outdoor section. One frog had gotten inside Finnegan's helmet while it was hanging up in the gear room. Finnegan had not checked before putting it on. This was not his best morning.
+He laid out fish crackers. The frogs ate every one, burped politely, and stayed.
 
-"There was a FROG," he announced at breakfast.
+He took a huge breath. "SHOOOOO!" The frogs answered, "BWAAAP!" and blew his eyebrows flat.
 
-"We know," said everyone.
+In the middle sat the biggest frog of all, plump and calm, wearing an expression of great wisdom.
 
-"INSIDE. MY HELMET."
+"I'm Finnegan," said Finnegan. "What would make you leave?"
 
-"Where were you for the last three days?" said Piper.
+"Bwaaap," said Phineas Frog, and blinked slowly.
 
-By Day Five, the frogs were in the equipment room, in the boot dryers, lined up along the window ledges of the Warming Hut as if waiting for a show. The gear room smelled definitively of pond.
-
-A formal meeting was called.
-
-"We need them gone," said Piper.
-
-"We need them gone," agreed Bjorn.
-
-"They seem happy here," said Cleo, who had been sketching them and was experiencing some complicated feelings about the situation.
-
-"Cleo."
-
-"I'm just saying. From an artistic perspective—"
-
-"*Cleo.*"
-
-"Gone," said Cleo. "Yes. They should go."
-
-The trouble was that nobody was sure how to make them go. You couldn't ski them away. You couldn't shoo them away. You couldn't tempt them away. Phineas the spokesman frog sat in his position of honor and blinked at all delegations with complete serenity.
-
-It was Willa who finally said the thing everyone was thinking but hadn't said yet.
-
-"Do they belong to anyone?"
-
-A silence.
-
-"What do you mean?" said Piper.
-
-"Frogs this organized — seventeen of them appearing all at once, a spokesperson, they're *staying* somewhere specific — these are not random frogs. These are frogs with a home. Do they belong to someone who's holding onto something they should let go of?"
-
-Another silence.
-
-Finnegan squinted. "You think someone in the valley is... frog-cursed?"
-
-"I think," said Willa carefully, "that sometimes things pile up in ways that ask us to change."
+"I think that means no," said Finnegan.
 
 ---
 
-The answer came from an unlikely direction.
+The next morning, thirty-one frogs sat on the halfpipe. The morning after, forty-three.
 
-**Old Ramses Reindeer**, who ran the equipment rental booth and was notoriously the most stubborn creature in Frostpeak Valley, had been insisting for three seasons that he had a monopoly on snowboard rental in the entire south section of the mountain. This was not true — Herschel had documentation to the contrary — but Ramses maintained his position with the tenacity of a reindeer who had decided something and would not be un-deciding it.
+At the Warming Hut, a frog sat in every cocoa mug, like a little green marshmallow.
 
-The south section had been without proper rental services because no one could build a new booth while Ramses's claim was unresolved.
+Willa Wobble peered at Finnegan over her mug. "Finnegan. Something's on your head."
 
-On Day Six of the frog invasion, Willa went to see Ramses.
+A frog sat snug among his spiky yellow eyebrow-feathers, like a crown. "Bwaaap."
 
-She sat across from him at his booth and looked at him steadily with her small, serious eyes. "Ramses. The frogs started appearing the same week you filed the exclusion claim."
-
-Ramses harrumphed. "Coincidence."
-
-"There are frogs in Finnegan's helmet."
-
-"That is also a coincidence."
-
-"There are forty-three frogs in Halfpipe Hollow."
-
-Ramses was quiet.
-
-"If you released the claim," Willa said, "everyone could build the booth that the south section needs. Travelers are having to walk an extra mile for rentals. Cubs can't get to equipment. Families are giving up and going home."
-
-Ramses looked at his rental booth. He looked at his paperwork. He looked at Willa.
-
-"Fine," he said. He said it the way large stubborn things say things when they've been waiting for permission to soften. "Fine. I'll withdraw it."
-
-He signed the form. He slid it across the counter.
-
-Willa took it, said "thank you," and left.
-
-The next morning, the halfpipe was empty.
-
-Every single frog: gone. Vanished in the night like a dream of a dream of a pond.
-
-Finnegan arrived for his training session, stared at the empty halfpipe for a long time, and said: "I don't think I'll ever understand this valley."
-
-Piper stood beside him, looking at the clean, frog-free halfpipe. "Did you check your helmet?"
-
-He checked his helmet. It was empty.
-
-"We're good," he said. "We're completely good."
-
-He launched himself down the pipe. The valley was quiet. The frogs were gone. The south-section rental booth opened three weeks later, and the line of grateful travelers wrapped twice around the lodge.
-
-And Phineas — wherever he was — presumably blinked with satisfaction.
+"There's a FROG," shrieked Finnegan, "in my EYEBROWS!"
 
 ---
 
-## Cozy Landing
+Back at the halfpipe, Finnegan dropped in, determined to scare them off with his biggest trick.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Then, kero kero! A whole hop of round green frogs with huge white eyes bounced onto the walls.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Kero kero!" sang Keroppi, pink-cheeked and smiling, leading his identical cousins down the halfpipe like a slide.
 
-- **Inspiration:** The Plagues (soft retelling) — Exodus 7–12
-- **Theme Check:** Let go of stubbornness
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Wheee! Dozens of frogs swooshed down one wall and up the other, sweeping Finnegan along like a leaf.
 
-## Snowy Giggle Check-In
+Up, down, up, down! Finnegan went sideways, then backwards, then frog-first into the bottom. Splot.
 
-- What made you giggle most in **Story 30: Frogs on the Halfpipe**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+Keroppi sat on top of the frog pile, grinning and waving, cousins all around him.
 
-## Fun Theme Checklist (Revision Pass 1)
+---
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Finnegan lay flat under eleven frogs. "I've tried shooing, snacks and shouting," he groaned.
+
+Willa tipped her head. "Maybe these frogs belong somewhere else," she said.
+
+Phineas hopped onto Finnegan's beak and pointed one webbed foot up the pine slope.
+
+---
+
+At the top of the slope lay a little spring pond, shrunk to cracked, dry ice.
+
+Old Rasmus Reindeer had piled a giant snow wall across its stream, for a private rink.
+
+"My rink," said Rasmus, antlers high. "Mine. Nobody else's. I'm keeping it."
+
+"The frogs' pond went dry," said Willa. "So they moved into the halfpipe."
+
+"I've been stubborn all week," said Finnegan. "It only gets you more frogs."
+
+"Holding on too tight squeezes everybody," said Willa gently. "Even you."
+
+Rasmus harrumphed. A frog hopped onto his antler. Another hopped onto his nose. "Bwaaap."
+
+---
+
+Rasmus sighed a huge reindeer sigh. Then he stamped one hoof, and kicked open his snow wall.
+
+Gurgle, gurgle. Warm spring water trickled back, and the little pond filled up, blue and bubbly.
+
+The frogs lined up and hopped home, plop, plop, plop, one long green parade.
+
+Phineas went last. He turned, blinked at Finnegan, and gave one grateful croak. "Bwaaap."
+
+---
+
+That afternoon, the halfpipe gleamed, empty and smooth. Finnegan dropped in and flew up into big air.
+
+He landed, then patted his eyebrows. Empty. "We're good," he said. "Completely good."
+
+Rasmus tried the halfpipe too. He wobbled, tipped, and slid down on his bottom, laughing.
+
+---
+
+That evening, the friends sat by the little spring pond, cocoa warm, and every mug frog-free.
+
+The frogs sang a soft, sleepy song: bwaaap, bwaaap.
+
+Finnegan yawned, and his eyebrows gave one last tiny boing.
+
+---
 
 ## Goodnight Blessing
+When you hold on too tight, it's all right to let go. Open your paws, open your heart, and let good things flow home. Rest now, little one, soft as a frog's lullaby. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter day: a gleaming snow halfpipe in a pine-ringed hollow, dozens of round green frogs with huge white eyes and pink cheeks swooshing down its curved walls like a slide, Finnegan Flipsworth (a scrappy rockhopper penguin with spiky yellow eyebrow-feathers and a red snowboard) swept along sideways in the frog wave, a plump wise frog watching calmly from the top edge, palette of snow white, leaf green and cheerful red.
+2. Character portrait — Phineas Frog: a big plump green frog with a pale belly, heavy-lidded wise eyes and a calm little smile, sitting on the snowy lip of a halfpipe, pointing one webbed foot uphill, soft morning light, storybook lighting.
+3. Closing scene — a little spring pond in a snowy pine grove in the soft evening, frogs sitting on the edge singing, a rockhopper penguin yawning with cocoa, a tiny blue penguin with a lavender scarf and an old reindeer with big antlers resting nearby, the halfpipe gleaming below, first stars, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Frogs on the Halfpipe at Halfpipe Hollow, featuring Finnegan Flipsworth in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for jump-ski festival in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by The Plagues (soft retelling) — Exodus 7–12; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Halfpipe Hollow as characters gather for jump-ski festival; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from The Plagues (soft retelling) — Exodus 7–12, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `PHINEAS` — Phineas Frog: a big plump green frog with a pale belly, heavy-lidded wise eyes and a calm little smile; voice: deep, slow "bwaaap".
+  - `FROGS` — the halfpipe frogs: dozens of small plain green frogs with pale bellies; voice: a chorus "bwaaap".
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `RASMUS` — Old Rasmus Reindeer: a stubborn old brown reindeer with huge branching antlers, a shaggy white neck ruff and a stern frown; voice: gruff, proud, softening.
+  - `KEROPPI` — Keroppi: a small round green frog with huge white eyes, pink cheeks and a little open smile, hopping among a whole hop of identical frog cousins; voice: a happy "kero kero".
+- **Scenes:**
+  1. Halfpipe Hollow at sunrise: a gleaming snow halfpipe in a pine-ringed hollow, seventeen green frogs along its top edge.
+  2. The top edge of the halfpipe in morning light: a penguin flapping, fish crackers on the snow, a big wise frog in the middle.
+  3. The Warming Hut in daytime: cocoa mugs with frogs sitting in them, a frog in a penguin's eyebrow-feathers.
+  4. The halfpipe in bright daylight: a whole hop of round pink-cheeked frogs sliding down the walls, a frog pile at the bottom.
+  5. The bottom of the halfpipe in bright daylight: a penguin under a heap of frogs, a big frog pointing uphill.
+  6. A little spring pond at the top of the pine slope, dried to cracked ice, a giant snow wall across the stream, a reindeer's private rink.
+  7. The spring pond as warm water trickles back and fills it blue, a long line of frogs hopping home.
+  8. The empty gleaming halfpipe in afternoon light: a penguin catching big air, a reindeer sliding down laughing.
+  9. The little spring pond in the evening: frogs singing on the edge, friends with cocoa, first stars.
+- **Cameo shot:** beats 20–24, scene 4; speaks: yes
+- **Budget:** 631 narrated words · 44 beats · 9 scenes · est. 4:43

@@ -1,148 +1,134 @@
 # Story 54: The Valley of Dancing Bones
-### *Inspired by Valley of Dry Bones — Ezekiel 37*
-**Characters:** Zeke Finch, Cleo Coldwater  
-**Setting:** Frostpeak Valley, Rattle Valley  
+
+**Main Character:** Ziggy Finch
+**Guest Characters:** Cleo Coldwater; Bjorn Bigpaws; Willa Wobble
+**Bible Inspiration:** The Valley of Dry Bones (Ezekiel 37)
+**Setting:** Rattle Valley, a long forgotten ski run down a snowy canyon, scattered with old poles, skis and markers, on a bright day
 **Theme:** Hope for dry places
+**Snow Spotlight:** **snow devil** — a little whirl of spinning snow
+**Cameo:** Jack Skellington (The Nightmare Before Christmas) — pops out of the pole pile, dances with the old "bones", and gets his own legs hopelessly mixed up
 
 ---
 
-## Opening Wink
+At the top of Rattle Valley, a small green finch peeked over the edge.
 
-Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
+Down the whole canyon lay old ski poles, skis and markers, tumbled like spilled pick-up sticks.
 
-## The Story
+Ziggy Finch hopped closer. His tiny board shot out from under him. Clack! Beak-first into the pile.
 
-**Rattle Valley** had not been skied in four years.
+"I learned to ride here my very first winter," said Ziggy, popping out wearing a pole.
 
-It had been, once, one of the finest runs in the whole of Frostpeak — a long, sweeping descent through a narrow canyon carved by an ancient glacier, with excellent powder and a view at the bottom that made you stop and stand and breathe for a minute whether you meant to or not. Old creatures in the valley still talked about Rattle Valley the way you talk about a song you can't quite remember but know was beautiful.
-
-Four years ago, a drainage problem had turned the lower run into ice flats — fast and dangerous — and the season after that, the course markers had been damaged in a late storm and not replaced, and the season after *that* the access path had been overgrown, and somewhere in all of those seasons the run had slipped from *deferred* into *forgotten*, which is a harder place to come back from.
-
-**Zeke Finch** was a small green finch who had a very specific relationship with Rattle Valley: he had learned to ski there, on his very first winter in Frostpeak, before the problems started. His first successful carve had happened on the second curve down. He could still close his eyes and feel it — the shift of weight, the board responding, the canyon walls going past in a blur of white.
-
-He thought about Rattle Valley the way you think about something you've lost that nobody else seems to miss.
-
-The dream came on a Tuesday.
-
-It was the kind of dream that's hard to shake — vivid and full of detail and somehow more real-feeling than most waking things. He was standing in Rattle Valley, but it was empty. Not abandoned-empty. Just *waiting*-empty, the way a cleared table is empty before a meal. And something in the dream said: *Speak to it. Tell it to come back.* And in the dream, Zeke did — he called out to the empty valley and the snow shifted and the markers reappeared and the course reformed under a clean sky.
-
-He woke up at four in the morning convinced it was possible.
-
-He called **Cleo Coldwater** at a reasonable hour and told her about the dream.
-
-"Interesting," said Cleo. She got out her sketchbook.
-
-"I know it sounds—"
-
-"No, it doesn't," said Cleo. "Rattle Valley was wonderful. Everyone's just forgotten to do anything about it." She paused. "What would it actually take?"
-
-They worked it out over a week of mornings at the Warming Hut. The drainage problem needed two days of work with the right equipment — Bjorn knew how. The course markers needed to be replaced — Barnaby had a contact in the supply valley. The access path was overgrown but passable; it needed clearing, which meant a volunteer work party. The whole thing was achievable. It was not even particularly expensive. It had just needed someone to make the list.
+"I want to ride Rattle Valley again," said Ziggy. "Just like it used to be."
 
 ---
 
-The work party happened on a Saturday, eleven creatures strong.
+Cleo Coldwater sketched the heap of old poles. "Can these old bones ever dance again?" asked Cleo.
 
-It was cold and a little bit physically demanding and Finnegan got his scarf caught in a drainage channel in a way that took twenty minutes to resolve and was extremely funny, and at one point Beryl the narwhal — who had insisted on coming despite the narrow path being challenging for a narwhal — became briefly stuck between two snow-laden pines and had to be guided through by Willa Wobble talking to her through the branches like an air traffic controller.
+Ziggy hopped onto a rock and puffed up his chest feathers. "OLD BONES!" he chirped. "WAKE UP!"
 
-("Left. More left. Your other left, Beryl. No — actually, turn completely around — that's it — now back up slowly—")
+One pole twitched. It wobbled. Then it fell over with a tiny plink.
 
-By afternoon, the drainage was corrected, the markers were in place, the access path was clear.
-
-Zeke stood at the top of Rattle Valley and looked down.
-
-It looked like it always had. The canyon walls, the gentle first curve, the view of the valley at the bottom framed between the stone walls. Waiting.
-
-He pushed off.
-
-The first carve came at the second curve, the same place it always had, his weight shifting exactly right, the board reading the snow that had been sitting there for four years waiting to be useful again.
-
-He came out at the bottom and stopped and looked back up.
-
-Behind him, the rest of the work party came down in a loose, laughing wave — Bjorn first, then Willa, then Cleo with her sketchbook safely zipped away, then Finnegan extremely fast and loudly triumphant, then Beryl, who came down at a measured pace with complete dignity and arrived to enormous applause.
-
-"Well," said Cleo, arriving beside Zeke and looking up at the canyon walls. "That's still a very good run."
-
-"Yes," said Zeke.
-
-"Who else needs to know about this?"
-
-He thought about everyone in the valley who'd been skiing the same routes for four years without knowing Rattle Valley was waiting.
-
-"Everyone," he said.
-
-Cleo started writing it in her sketchbook. Zeke watched the light in the canyon go gold.
-
-Places that seem finished sometimes just need someone to believe they're not.
+"Up... up... up," went the canyon echo, very politely.
 
 ---
 
+Bjorn Bigpaws and Willa Wobble slid in to help, bringing a sled of fresh snow for packing.
+
+Bjorn planted a marker. It flopped. He planted another. It flopped like a noodle.
+
+He leaned back to think. His skis crossed into an X, wedging him between two pines.
+
+"Left," called Willa, scarf trailing. "More left. Your OTHER left, Bjorn."
+
+Bjorn wiggled left, then backward, then popped free and tumbled into the powder. Poof.
+
 ---
 
-## Cozy Landing
+Then the pole pile rattled, and up popped a tall skinny skeleton in a pinstripe suit.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+"BONES!" sang Jack Skellington, flinging his arms wide. "Oh, my favorite!"
 
-## Allegory Fun Alignment (Revision Pass 2)
+Jack danced among the old poles, clickety-clack, twirling one like a dance partner.
 
-- **Inspiration:** Valley of Dry Bones — Ezekiel 37
-- **Theme Check:** Hope for dry places
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+His long legs tangled with the poles, then with each other, left foot on the right.
 
-## Snowy Giggle Check-In
+Jack Skellington plopped onto a rock, legs tied in a pretzel, grinning ear to ear. "Marvelous!"
 
-- What made you giggle most in **Story 54: The Valley of Dancing Bones**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+---
 
-## Fun Theme Checklist (Revision Pass 1)
+"Well," said Bjorn, looking at the poles. "Now the bones are even messier."
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+Willa's scarf drooped. Cleo's sketch had more scribbles than poles.
+
+Ziggy picked up one pole in his beak and planted it deep. It stood.
+
+He planted another. It stood too. "One at a time," said Ziggy, chest feathers fluffed.
+
+Then the canyon breathed. A soft breeze tickled every feather and every bent ear.
+
+---
+
+Up the canyon came a **snow devil** — a little whirl of spinning snow — dancing and twirling.
+
+It swept through the old poles. They rattled. They clicked. They clacked together.
+
+Then they hopped up and danced into place, a long line of markers down the run.
+
+The old skis hopped into a rack. The fence posts stood shoulder to shoulder, like proud penguins.
+
+The wind brushed over the icy patches and left fresh powder sparkling behind it.
+
+"It's ALIVE!" cried Cleo, flinging her sketchbook up. "The whole run is dancing!"
+
+---
+
+Ziggy pushed off. At the second curve, he leaned, and his board carved a perfect swoosh.
+
+Willa followed, scarf streaming. Then Cleo, laughing, with her satchel bouncing.
+
+Then Bjorn, snowplowing slowly, very grandly, waving to every single marker as he passed.
+
+Clickety-clack went the markers as everyone passed, rattling along like a row of cheering friends.
+
+They swooshed out at the bottom in a giggling heap, and Ziggy looked back up.
+
+---
+
+The canyon walls glowed gold in the late afternoon light.
+
+"That's still a very good run," said Cleo, sitting beside him.
+
+"Places that seem finished," said Ziggy, "sometimes just need someone to believe in them."
+
+Bjorn tried to stand. His skis were in an X again. He sat back down, happily.
+
+Up the run, the little snow devil curled into a drift and settled, dozing.
+
+---
 
 ## Goodnight Blessing
+May every dry and quiet place in your heart wake up and dance again. Hope is a little breeze that never gives up. Breathe slow and soft now, and rest. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a long snowy canyon ski run on a bright day, a little whirl of spinning snow dancing up the middle while old wooden ski poles, skis and markers hop up out of the snow and dance into a long tidy line, a small green finch on a tiny board cheering with his wings up, a macaroni penguin tossing her sketchbook in delight, a tiny blue penguin with a lavender scarf and a huge polar bear with crossed green skis watching amazed. Sky blue, snow white, gold and green palette, joyful and silly, never spooky.
+2. Character portrait — Ziggy Finch: a small round green finch with a fluffy yellow chest, a little tuft of feathers on his head and bright black eyes, standing on a tiny green snowboard with an old ski pole balanced on his head, puffing up his chest proudly. Soft storybook lighting, green and gold palette, hopeful and cheerful.
+3. Closing scene — the bottom of a snowy canyon ski run in warm late afternoon light, golden canyon walls, a long line of old markers standing tall up the run, a finch, two penguins and a big polar bear with crossed skis resting together in the snow, a tiny swirl of snow settled in a drift. Gold, peach and soft blue palette, cozy and peaceful.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Valley of Dancing Bones at Rattle Valley, featuring Zeke Finch in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**
-> Zeke Finch and Cleo Coldwater planning the Rattle Valley restoration over morning cocoa at the Warming Hut, sketchbook open with the list of repairs needed for the abandoned canyon run, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**
-> The volunteer work party tackling the overgrown Rattle Valley access path — Finnegan's scarf caught in a drainage channel, and Beryl the narwhal wedged between two snow-laden pines while Willa Wobble guides her through the branches like an air traffic controller, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to the overgrown, marker-bare entrance of the forgotten Rattle Valley canyon run; Zeke Finch stands at the top looking down at what was once the finest run in the valley; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**
-> The volunteer work party clears the abandoned Rattle Valley run — Finnegan's scarf tangled in the drainage channel, Beryl the narwhal guided through snow-laden pines by Willa's calm instructions — until the markers are back, the drainage fixed, and Zeke leads the whole laughing group down the restored canyon in a clean first run; the valley remembered, hope rewarded.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `ZIGGY` — Ziggy Finch: a small round green finch with a fluffy yellow chest, a tuft of head feathers and bright black eyes, riding a tiny green snowboard; voice: chirpy, hopeful, eager.
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `BJORN` — Bjorn Bigpaws: a huge regal polar bear with one bent ear, a dented red thermos on a strap, on forest-green skis with paw-print edges; voice: deep, dignified, sheepish.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `JACK` — Jack Skellington: a tall skinny skeleton with a round white skull, black eye holes, a wide stitched grin and a black pinstripe suit with a bat bow tie; voice: theatrical, delighted, singing.
+- **Scenes:**
+  1. The top of Rattle Valley on a bright morning: a long snowy canyon run scattered with old wooden ski poles, skis and markers lying every which way.
+  2. A rock above the scattered pole pile in the canyon, bright day, a sketchbook, one pole wobbling.
+  3. Partway down the canyon by two snowy pines, bright day, a sled of packing snow, floppy markers, soft powder.
+  4. The scattered pole pile in the bright canyon, a tall skinny skeleton in a pinstripe suit dancing among the poles, a flat rock.
+  5. The canyon run, bright day, the poles in a messy tangle, the first few poles planted upright.
+  6. The canyon run as a little whirl of spinning snow dances up it: poles hopping into a long line of markers, skis in a rack, fence posts standing, fresh powder.
+  7. The restored Rattle Valley run, bright afternoon, markers lining the curves, riders carving down.
+  8. The bottom of the run in late afternoon gold light, canyon walls glowing, a tiny swirl of snow settled in a drift.
+- **Cameo shot:** beats 15–19, scene 4; speaks: yes
+- **Budget:** 600 narrated words · 40 beats · 8 scenes · est. 4:27

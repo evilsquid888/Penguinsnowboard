@@ -1,162 +1,135 @@
 # Story 81: Peter's Picnic Blanket Surprise
-### *Inspired by Peter and Cornelius — Acts 10*
-**Characters:** Pipin Penguin, Nora Snowmane  
-**Setting:** Frostpeak Valley, Open Table Rink  
+
+**Main Character:** Pipin Penguin
+**Guest Characters:** Nora Snowmane; Theo, a big friendly river otter from Valley East
+**Bible Inspiration:** Peter and Cornelius (Acts 10)
+**Setting:** Open Table Rink and the little Valley East rink, on a bright winter day
 **Theme:** Welcome everyone
+**Snow Spotlight:** **snowbank** — a long heap of snow piled along the edge of a path or rink
+**Cameo:** Shrek (Shrek) — plops onto the middle of the picnic blanket and everybody scoots away from his swamp sandwich
+
+---
+On the shiny ice of Open Table Rink, a small penguin was losing a fight with a blanket.
+
+Pipin Penguin flapped it high. The wind flapped it back. Now Pipin was a penguin burrito.
+
+"Same blanket, same snacks, same friends," said Pipin, poking his beak out. "Perfect."
+
+Nora Snowmane glided over on her white skis, her cocoa mug steaming like a tiny chimney.
+
+"The otters from Valley East could join our picnic," said Nora.
+
+Pipin's crest went stiff. "They skate wiggly. They eat odd snacks. Nora, we have a system."
+
+"A system," said Nora. Her eyebrow rose so slowly it took one whole sip of cocoa.
 
 ---
 
-## Opening Wink
+Pipin flopped onto the **snowbank** — a long heap of snow piled beside the rink — and dozed.
 
-If moonbeams had mittens, this would be the night they came out to clap for the valley.
+Out of the bright sky floated an enormous picnic blanket, gently, like a giant falling leaf.
 
-## The Story
+Piled on it were strange snacks. Purple kelp crackers. Fizzy snow-plums. A wobbling jelly fish.
 
-**Pipin Penguin** had a strong opinion about the Open Table Rink, and the opinion was this: it was for the regular crowd.
+"Yuck," said Pipin, and pushed it back up with both flippers.
 
-Pipin was not mean about it. He didn't say it loudly or post it anywhere. It was just a working assumption that had settled into his habits the way assumptions do — quietly, and with the feeling of being obvious. The Open Table Rink's Friday evening skate was attended by the same crowd every week: Bjorn, Nora, Pete, Willa, Finnegan (chaotically), the Kingfisher Choir (harmoniously), Cleo with her sketchbook, Barnaby with his thermos. The regulars. The people who had been coming since the beginning.
+Down it came again. And again. Three times, wobbling jelly and all.
 
-When **Nora Snowmane** suggested inviting the Valley East community for the midwinter skate — a group of creatures who lived on the far side of the valley and used a different rink entirely — Pipin had said *oh, of course, sure* in the way that meant *I have questions but I won't voice them right now.*
+The third time, a fizzy snow-plum bounced off his head and plopped into his open beak.
 
-He voiced them at the Warming Hut afterward.
+Pipin chewed. His eyes went huge. "Oh," said Pipin. "That is rude. That is delicious."
 
-"They don't skate the same way we do," he said. "Their rink has different culture. Different pacing. It'll change the whole — we have a system."
-
-"A system," said Nora.
-
-"A flow. A rhythm. Things run a certain way on Friday evenings."
-
-Nora looked at him. Not critically — just watching.
-
-"Do you know what they actually do at their rink?" she said.
-
-Pipin thought about it. "Not specifically."
-
-"Have you been?"
-
-"No."
-
-"Have you talked to any of them?"
-
-He had not.
+He jolted awake with a beak full of snow. Somebody was knocking on the rink gate.
 
 ---
 
-Nora took Pipin to Valley East the following Tuesday. Not to announce anything — just to see.
+At the gate stood a big brown otter with frosty whiskers and a striped orange scarf.
 
-The Valley East rink was smaller than the Open Table but warmer-lit, with strings of small colored lanterns around the perimeter. They had a different style of skating — more improvisational, less pattern-based, with a cluster of older creatures in the center who moved slowly and talked while they circled, and younger ones doing something that looked almost like a dance, and a hot cider station at the south end that Pipin had to admit was an excellent idea.
+"I'm Theo, from Valley East!" said the otter. "Come skate at our rink! We have cider!"
 
-A large otter named Theo saw them and skated over.
+Pipin looked at Nora. Nora looked at Pipin. Her cocoa steamed very meaningfully.
 
-"Visitors!" he said, with the genuine warmth of someone for whom visitors are good news. "Come in, come in. Do you skate? Of course you skate — you have skates on. Come."
-
-He swept them into the flow of things so naturally that Pipin barely noticed he was doing it. Within twenty minutes he was doing slow circles with the older creatures in the center, learning three things about the valley's drainage history he hadn't known, and someone had handed him a hot cider.
-
-He skated back to Nora after half an hour.
-
-"They're—" he started.
-
-"Yes," said Nora.
-
-"I thought it would be—"
-
-"Different and wrong?" said Nora.
-
-"I was going to say unfamiliar," said Pipin, with dignity.
-
-"Was it?"
-
-He looked at the rink. At Theo, already waving from across the ice. At the colored lanterns. At the cider station.
-
-"Yes," said Pipin. "And—" he paused "—good."
-
-"Both can be true," said Nora.
+"Fine," said Pipin. "But only to look. Looking is allowed in my system."
 
 ---
 
-The midwinter combined skate at Open Table Rink went more smoothly than Pipin's working assumption had predicted.
+The Valley East rink was small and bright, strung with colored lanterns.
 
-Theo's group brought the hot cider station. Barnaby contributed an upgraded soup. The Kingfisher Choir and the Valley East musicians spent forty-five minutes arguing pleasantly about tempo and then produced something that everyone agreed was better than what either group did alone. Finnegan and a young Valley East otter named Splash spent the entire evening doing increasingly elaborate collaborative spins that were dangerous, technically magnificent, and absolutely unplanned.
+Old otters circled slowly, chatting. Young otters danced. A cider pot bubbled like a happy volcano.
 
-At the end of the evening, Pipin found himself at the cider station talking to Theo about drainage history, trail maintenance, and what made the east-facing slopes different from the west-facing ones, and realized he'd been talking for forty minutes and was genuinely not ready to stop.
+Theo swept Pipin into the circle before he could say system. Round and round they glided.
 
-"Next month?" said Theo, as the lanterns came down.
+An old otter explained snowmelt drainage. Pipin found it, to his horror, fascinating.
 
-"Next month," said Pipin.
+Pipin wobbled back with cider in both flippers, cheeks pink. "I thought it would be..."
 
-He meant it. He was already looking forward to it.
+"Different and wrong?" asked Nora.
 
-The table is open. There's always room. The hardest part, usually, is just deciding that the people coming are actually welcome — and then being surprised by how right it feels when they arrive.
-
----
+"I was going to say unfamiliar," said Pipin, with tremendous dignity. "And good. Very good."
 
 ---
 
-## Cozy Landing
+Next day, everyone shared one huge blanket. Regulars at one end. Otters at the other.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+In the middle lay a wide empty patch, quiet as a held breath.
 
-## Allegory Fun Alignment (Revision Pass 2)
+THUMP. Shrek, a big friendly green ogre in a brown vest, plopped down right in the middle.
 
-- **Inspiration:** Peter and Cornelius — Acts 10
-- **Theme Check:** Welcome everyone
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+"Lovely spot," rumbled Shrek, unwrapping a sandwich that smelled like a swamp in a sock.
 
-## Snowy Giggle Check-In
+Everybody scooted away. The regulars scooted. The otters scooted. Even the kelp crackers scooted.
 
-- What made you giggle most in **Story 81: Peter's Picnic Blanket Surprise**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+The blanket ends tipped up like a taco, with the ogre sitting alone in the fold.
 
-## Fun Theme Checklist (Revision Pass 1)
+"Ogres are like onions," sighed Shrek. "Layers. And a whole blanket to ourselves."
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+He lay back against the snowbank, sandwich on his belly, and dozed off smiling.
+
+---
+
+Pipin looked at the big empty middle. Then he scooted right back into it, wiggle by wiggle.
+
+He patted the blanket with one flipper. "Theo! Over here! Bring the snow-plums!"
+
+Theo belly-slid across the whole blanket and stopped right beside him, whiskers twitching.
+
+One by one, regulars and otters scooted in, until the blanket was one big warm squish.
+
+"There's room for everyone," said Pipin. "The blanket was always this big."
+
+Nora sipped her cocoa. It was the proudest sip in Frostpeak history.
+
+---
+
+The cider bubbled. The crackers crunched. The sky turned soft gold over the rink.
+
+"Next week?" asked Theo, leaning sleepily on Pipin's shoulder.
+
+"Next week," said Pipin, yawning. "Bring the odd snacks. I have grown very fond of odd."
+
+---
 
 ## Goodnight Blessing
+May your blanket always stretch wide enough for one more friend. May new faces feel like warm cider. Scoot over, make room, and rest now in the big love that welcomes you. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration on a bright winter day: a huge checkered picnic blanket on a frozen rink, both ends tipped up like a taco as small penguins, polar bears and river otters scoot away from a big friendly green ogre in a brown vest sitting alone in the middle with a swampy sandwich, colored lanterns strung around the rink, a long snowbank along the edge, palette of ice blue, berry red, grass green and gold.
+2. Character portrait — Pipin Penguin: a small gentoo penguin with a white stripe over his eyes and a bright orange beak, clutching a cider mug in both flippers, cheeks pink, trying very hard to look dignified while secretly delighted, his striped green snowboard propped behind him. Soft storybook lighting, cozy winter palette.
+3. Closing scene — a frozen rink in soft golden afternoon light, one big squished picnic blanket full of penguins, polar bears and otters leaning together, a small penguin and a brown otter in an orange scarf sharing fizzy plums, a cider pot steaming, colored lanterns glowing around the edge, sleepy peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Peter's Picnic Blanket Surprise at Open Table Rink, featuring Pipin Penguin in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for picnic biathlon in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Peter and Cornelius — Acts 10; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Open Table Rink as characters gather for picnic biathlon; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Peter and Cornelius — Acts 10, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `PIPIN` — Pipin Penguin: a small gentoo penguin with a white stripe over his eyes, a bright orange beak and a little upright crest, riding a striped green snowboard; voice: fussy, proper, warm.
+  - `NORA` — Nora Snowmane: a calm polar bear with soft cream fur, a knitted blue shawl and a steaming cocoa mug, on snow-white skis with pale blue patterns; voice: gentle, low, soothing.
+  - `THEO` — Theo: a big friendly brown river otter with frosty whiskers, a round belly and a striped orange scarf; voice: hearty, welcoming, chatty.
+  - `SHREK` — Shrek: a big friendly green ogre with tube-shaped ears, a cream shirt, a brown vest and a belt; voice: gruff, Scottish, grumpy-kind.
+- **Scenes:**
+  1. Open Table Rink on a bright winter morning: shiny ice, a checkered picnic blanket flapping in the wind, snowy pines around the edge.
+  2. The long snowbank beside the rink in bright daylight: Pipin dozing, a giant picnic blanket of strange snacks floating down from a blue sky (a daydream).
+  3. The wooden rink gate in bright daylight, a brown otter in an orange scarf waiting.
+  4. The little Valley East rink by day: strings of colored lanterns, otters skating in circles, a bubbling cider pot.
+  5. Open Table Rink the next day: one huge shared picnic blanket, regulars at one end and otters at the other, the long snowbank behind.
+  6. The same blanket at midday, everyone scooting into the middle, fizzy snow-plums and kelp crackers spread out.
+  7. Open Table Rink in soft golden late-afternoon light, one big squished picnic of friends, a cider pot steaming.
+- **Cameo shot:** beats 29–34, scene 5; speaks: yes
+- **Budget:** 645 narrated words · 43 beats · 7 scenes · est. 4:47

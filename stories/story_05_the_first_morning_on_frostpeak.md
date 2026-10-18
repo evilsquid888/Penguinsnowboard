@@ -1,196 +1,131 @@
 # Story 5: The First Morning on Frostpeak
-### *Inspired by The Creation — Genesis 1–2*
-**Characters:** Cleo Coldwater, Teddy & Tilda Powderpuff, Old Herschel the Walrus
-**Setting:** The whole of Frostpeak Valley — before it had a name
+
+**Main Character:** Cleo Coldwater
+**Guest Characters:** Teddy & Tilda Powderpuff; Herschel the Walrus
+**Bible Inspiration:** The Creation (Genesis 1–2)
+**Setting:** Starwatch Cliff above Frostpeak Valley, from the dark before sunrise to the first stars
 **Theme:** Wonder, gratitude for beauty, rest is part of the gift
+**Snow Spotlight:** **first tracks** — the first marks in new snow
+**Cameo:** Kirby (Kirby) — bounces up the cliff, inhales the first fresh snowflakes and all of Cleo's paper, puffs up round as a snowball, and floats off
 
 ---
 
-> *Lie back. Let your body get heavy. This is the story of how everything beautiful began.*
+Before sunrise, Frostpeak Valley lay hushed and dark blue, as if the whole world were holding its breath.
+
+Up on Starwatch Cliff sat Cleo Coldwater, golden plumes fluffed, her sketch satchel bulging with paper and paint.
+
+Two small lumps of snow beside her sneezed. "ACHOO!" Out popped Teddy and Tilda Powderpuff.
+
+"We sneaked out," squeaked Tilda, shaking snow from her ear-muffs. "We always do."
+
+"Fresh snow fell all night," whispered Cleo. "I'm going to paint the very first morning. All of it."
 
 ---
 
-## Opening Wink
+First came a pale silver line along the highest peaks, like a curtain glowing before it opens.
 
+The silver turned pink, the pink turned gold, and then, over the Eastern Peak, came the sun.
 
-*Revision Pass 3 Spark:* The first sunbeams landed on the snow like glitter tossed by invisible party planners.
+Tilda made a sound that was barely a word. The sound you make when something is too beautiful.
 
-Before there were tracks, trophies, or snack wrappers, there was a hush so bright it practically sparkled.
+Cleo painted the sky, swish, swish, dab. By the time she finished, the sky had changed.
 
-## The Story
+She painted the lake turning blue. The pines catching light. Faster! Faster! Paint flew everywhere.
 
-Before there were slopes, there was silence.
-
-Before there was silence, there was *nothing at all* — not even the dark, because even dark needs space to exist in, and there was no space yet.
-
-And then — *oh then* — something breathtaking happened.
-
-But we'll get to that.
+A blob of blue landed on Teddy's nose. He went cross-eyed looking at it.
 
 ---
 
-**Cleo Coldwater** was a macaroni penguin with spectacular golden-orange feathers above each eye like a tiny crown, and she had a gift that was different from all the other animals in the valley.
+Light poured down the mountain, and the whole valley woke up at once, sparkling and brand new.
 
-Cleo could *see*.
+Frozen waterfalls glittered. Seals popped up through the lake ice. A puffin yawned an enormous yawn.
 
-Not just see with her eyes — all animals did that. She could *really* see: the precise blue of ice two feet deep versus ice three feet deep; the way afternoon light hit fresh powder at exactly 4 o'clock and made every individual snowflake visible for just thirty seconds before the angle changed; the way Bjorn Bigpaws tried to look dignified while secretly watching baby birds.
+Below the cliff lay one long, smooth slope, perfect and white, every snowflake still in place.
 
-Cleo wrote down everything she saw.
+"That slope is waiting for **first tracks** — the first marks in new snow," breathed Cleo.
 
-Every evening, she would find a spot at the Starwatch Cliff and fill her little sketchbook with drawings and words and colors she tried to mix from snow and bark and berries to match exactly what she'd seen that day.
+"Can we ride it?" squeaked Teddy, bouncing on his little skis.
 
-One morning — a morning in late autumn when the whole valley was shifting from gold to white — Cleo arrived at Starwatch Cliff before sunrise and found the two bear cubs, **Teddy and Tilda Powderpuff**, already there.
-
-"We couldn't sleep," said Teddy, snow on his nose.
-
-"We sneaked out," said Tilda, snow in her ears.
-
-"We always do," they said together.
-
-"Sit with me then," said Cleo, making room on the ledge. "Something's about to happen."
+"After I paint it," said Cleo, flipping to a fresh page. "And that. And THAT."
 
 ---
 
-The three of them sat in the dark — one macaroni penguin with her sketchbook open and two small bears pressed in close on either side — and they watched the eastern ridge.
+"POYO!" A round pink puffball with red feet came bouncing up the cliff path. It was Kirby!
 
-First came the light. Not the sun yet — just the *idea* of light, a pale wash of grey along the highest peaks that said: *something is coming.*
+Fresh snowflakes drifted down, gold in the sunrise. Kirby opened his mouth very wide, and inhaled.
 
-"What is that?" whispered Teddy.
+WHOOOSH! Every falling snowflake vanished inside him. So did Cleo's paper. Fwip, fwip, fwip, every page.
 
-"That's the beginning," said Cleo softly.
+Kirby puffed up round and white as a giant snowball, cheeks bulging, little red feet dangling.
 
-Then the grey became silver. The silver became pink. The pink became orange and gold and the most extraordinary red that Cleo had never quite managed to capture in any pigment, though she kept trying. And then — there — *there* — over the edge of the Eastern Peak, the sun.
+"Poyo," said Kirby happily, and floated up off the cliff like a balloon.
 
-Tilda made a sound. It wasn't a word. It was just a sound you make when something is too beautiful for words.
-
-Cleo was already drawing. Her flipper moved fast across the page. But she paused, pencil in the air, and just *looked* for a moment, and it was the looking that mattered more than the drawing.
+He hung over the valley, a round white cloud with feet, and waved one stubby arm goodbye.
 
 ---
 
-Old **Herschel the Walrus** had been watching sunrises over Frostpeak Valley for so many years that he had lost count. His great bristled whiskers had caught snowflakes from every storm the mountain had ever made. He knew the valley the way you know a very old and very dear friend.
+Cleo stared into her empty satchel. Her golden plumes drooped like wet noodles.
 
-That afternoon, he found the three of them — penguin, cub, cub — on the cliff, Cleo still drawing, the bears asleep on either side of her, and he sat down with his usual heaviness and his chamomile and his red hat.
+Herschel the Walrus came huffing up the path, striped cocoa apron flapping, a kettle under one flipper.
 
-"Drawing the valley again?" he asked.
+"Lost your paper?" rumbled Herschel. "Good. Now you can look."
 
-"Always," said Cleo. She showed him the sketchbook. Page after page: the way pine shadows fell long and blue at evening; the exact crystalline structure of the frost on the Warming Hut window; the northern lights reflected in Frozen Mirror Lake.
+"When this valley was first made," said Herschel, "everything was looked at, and called very good."
 
-Herschel turned the pages slowly. His old eyes were very kind.
+"And then came rest," said Herschel. "Rest is part of the gift, little artist. It's no leftover."
 
-"You know," he said, "when this valley was first made — I mean *really* first made, before any of us were here — someone looked at it all and said it was *good*."
-
-"Good?" said Cleo.
-
-"*Very* good," said Herschel. "Each thing as it was finished — the ice, the sky, the peaks, the powder, the creatures — and then at the end, rest." He turned the last page. "The rest was part of it. Not an afterthought. Part of the making."
-
-Cleo looked at the two bears asleep in her sketchbook's warm shadow.
-
-"The rest is part of it," she repeated softly.
-
-"Everything you see," said Herschel, gesturing out over the whole valley — the glittering slopes, the dark pines, the frozen lake, the sky turning its evening shade of violet — "was made on purpose. Every *specific* beautiful thing." He tapped the sketchbook page. "You see them. That matters."
+Cleo sat down. She looked. Just looked. The twins leaned in on either side and looked too.
 
 ---
 
-That evening, Cleo sat at the bottom of the Starwatch Cliff and didn't draw.
+Then Cleo and the twins dropped in together, a teal board between two pairs of yellow mini skis.
 
-She just watched the stars come out — one at a time, then two, then suddenly *all at once* — the whole ridiculous impossible scattered brilliance of them — and she breathed in the cold, pine-scented, mountain-clean air of Frostpeak Valley.
+Three curvy lines appeared on the perfect white slope: their very own first tracks.
 
-*Made on purpose,* she thought.
+Teddy's line went in a loop. Tilda's went in a zigzag. Cleo's went everywhere, happily.
 
-*Every specific beautiful thing.*
+At the bottom, they flopped into a laughing heap under the bright blue sky.
 
-*Including me.*
+"We didn't mean to make it wiggly—" squeaked Tilda.
 
-Teddy woke up just long enough to murmur: "Cleo? Are the stars out?"
-
-"Yes," she said quietly.
-
-"Good," he said, and went back to sleep.
-
-Tilda, still asleep, said: "We didn't mean to—"
-
-Cleo smiled. "I know," she said to no one in particular.
-
-And the valley held them — all the made things, all the on-purpose things — in the blue and silver and quiet of the first stars.
+"—but it was worth it," said Teddy.
 
 ---
 
-## Cozy Landing
+That night, they sat on Starwatch Cliff, full of cocoa, as the stars came out one by one.
 
-Wonder grows best in quiet places—especially the kind where everyone pauses long enough to say, ‘Wow.’
+Cleo held her brush, and painted nothing at all. She just watched, and breathed the cold pine air.
 
-## Allegory Fun Alignment (Revision Pass 2)
+"Made on purpose," she whispered. "Every beautiful thing. Even me."
 
-- **Inspiration:** Creation
-- **Theme Check:** Notice beauty, name goodness, celebrate wonder.
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (penguin wipeout save, seal applause, narwhal cameo, etc.).
+"Are the stars out?" mumbled Teddy, eyes closed.
 
-## Snowy Giggle Check-In
+"Every single one," said Cleo. But the twins were already asleep.
 
-- What was the silliest moment in **5: The First Morning on Frostpeak**?
-- Which character would you want beside you on a snowy adventure tonight?
-- If you could add one funny winter creature to this story (narwhal, seal, puffin, arctic fox, etc.), who would it be and what chaos would they cause?
-
-## Fun Theme Checklist (Revision Pass 1)
-
-- ✅ Theme core: **Wonder and gratitude**
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
 
 ## Goodnight Blessing
+Everything beautiful was made on purpose, and so were you. The looking is a gift, and the rest is a gift too. Let your eyes close softly now. Goodnight.
 
-*Close your eyes, made thing.*
-*You were made on purpose.*
-*Every specific beautiful part of you.*
-*Look around before you sleep —*
-*the darkness, the quiet, the softness —*
-*these are part of the gift too.*
-*Rest is how we finish the day rightly.*
-*Goodnight. You are very good.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a snowy clifftop at sunrise: a round pink puffball with red feet and huge open mouth inhaling golden snowflakes and fluttering sheets of blank paper, already puffed up round and white like a giant snowball, while a macaroni penguin with a sweep of golden-orange head plumes and a blue paint smudge on one flipper gasps beside her empty sketch satchel, and two small polar bear cubs (yellow pom-pom hat, yellow ear-muffs) point and giggle. Pink, gold and pale blue sunrise palette, playful and full of wonder.
+2. Character portrait — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines, looking out at the sunrise with wide wonder, a paintbrush tucked under her flipper. Soft storybook lighting, pink-and-gold dawn background.
+3. Closing scene — the same clifftop at night under a sky full of stars: the macaroni penguin sitting quietly with cocoa, two polar bear cubs asleep against her on either side, below them a moonlit valley with three wiggly tracks on a smooth white slope. Deep blue and silver palette, peaceful bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**
-> Pre-dawn on a mountain cliff: a macaroni penguin with a glowing golden sketchbook sits flanked by two tiny bear cubs. The Eastern Peak glows with the first light of sunrise — pale gold bleeding into pink and violet. Stars still visible overhead. The whole valley spread below in blue shadow. Style: luminous, awe-inspiring watercolor, soft and sacred feeling.
-
-**Scene 1 — The Sunrise:**
-> Three-panel sequence: (1) the dark ridge, one pale silver line; (2) pink and gold spreading; (3) the full sunrise erupting over the peak — the valley lit in warm gold, every snowflake distinct, pine shadows long and blue. The three small figures on the cliff are silhouetted against it all. Style: spectacular color, sense of something enormous and beautiful happening.
-
-**Scene 2 — The Sketchbook Pages:**
-> Close-up of an open sketchbook across two pages. Detailed watercolor sketches: frost patterns, northern lights over a frozen lake, a polar bear cub asleep, pine shadow on snow, a single perfect snowflake. A golden feather serves as a bookmark. Style: detailed, warm, intimate — like looking at something private and precious.
-
-**Scene 3 — The Stars Coming Out:**
-> From above: a small penguin sitting alone on a cliff ledge, two sleeping bears on either side, looking up. The sky above is deep blue-black and filling, star by star, with light. The valley below is dark and peaceful. One small warm lantern from the cliff path. Style: quiet, vast, the most peaceful illustration in the book.
-
----
-
-## Video Prompts
-
-**The Sunrise Sequence:**
-> Real-time animation of a mountain sunrise from a cliff. The sky changes color in slow, deliberate waves. Each stage beautiful. The three small figures are silhouetted and still. No dialogue. Music: gentle strings and single piano, swelling slowly with the light. The climax: full sunrise, the whole valley gold, the bear cub's involuntary sound of wonder. Music becomes full and joyful. Then goes quiet again.
-
-**Herschel's Story:**
-> Herschel sits on the cliff, turning sketchbook pages. As he speaks of the valley being made, brief dream-like sequences: ice forming on a still lake; pines growing from seedlings; northern lights first blooming above empty snowy peaks; animals arriving for the first time and looking around in wonder. Watercolor dream style. Warm, ancient, beautiful.
-
-**The Stars:**
-> Time-lapse but gentle: the sky above Frostpeak Valley dims from violet to dark blue. Stars appear — first one, then in pairs, then in cascades. The camera slowly rotates to show the whole canopy of stars reflected in the frozen lake below. Two skies of stars, one above and one below. Music: a simple, ancient-feeling lullaby melody. Slowly fades to silence and dark.
-
----
-
-*Goodnight. Everything beautiful was made on purpose. Including this moment.*
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-Use these add-ons with every image/video prompt in this story to keep visuals consistent and lively.
-
-- **Character Lock:** Keep **Cleo + twins** visually consistent across shots (same outfit colors, board/ski design, and size relationships).
-- **Style Lock:** cozy storybook fantasy, soft volumetric snowfall, aurora glow, warm rim-light, expressive faces, playful motion arcs.
-- **Camera Mix:** include at least one **wide establishing shot**, one **medium character performance shot**, and one **low-angle action shot**.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, joyful group reactions.
-- **Kid-Safe Tone:** wonder + comedy, never frightening; challenges feel adventurous, not scary.
-- **Negative Prompt (optional):** no horror, no photoreal harshness, no gloomy desaturated palette, no weapons, no realistic peril.
-
+## Animation Notes
+- **Cast:**
+  - `CLEO` — Cleo Coldwater: a macaroni penguin with a sweep of golden-orange head plumes, a smudge of blue paint on one flipper, a little sketch satchel, riding a teal snowboard with gold racing lines; voice: dreamy, artsy, curious.
+  - `TEDDY` — Teddy Powderpuff: a small round polar bear cub with a yellow pom-pom hat, on matching mini yellow skis; voice: squeaky, quick, mischievous.
+  - `TILDA` — Tilda Powderpuff: a small round polar bear cub with yellow ear-muffs, on matching mini yellow skis, always beside her twin Teddy; voice: squeaky, quick, proud.
+  - `HERSCHEL` — Herschel the Walrus: a big round walrus elder with long ivory tusks, a frosty white mustache and a striped cocoa apron; voice: slow, wise, rumbly.
+  - `KIRBY` — Kirby: a round pink puffball with stubby arms, red feet, big oval eyes and pink cheeks, inhaling with a huge open mouth; voice: "Poyo!".
+- **Scenes:**
+  1. Starwatch Cliff in the dark blue before sunrise: a snowy ledge above a hushed, shadowy valley, a bulging sketch satchel.
+  2. The same cliff at sunrise: a silver line, then pink and gold over the Eastern Peak, paint splattering.
+  3. The view from the cliff in early morning light: glittering frozen waterfalls, a lake with seals at the ice holes, one long untouched white slope.
+  4. The cliff in golden sunrise light with fresh snowflakes drifting down, a round pink puffball swelling into a floating white ball over the valley.
+  5. The cliff in bright morning light: an empty satchel, a walrus with a kettle, the valley spread below.
+  6. The long white slope in bright daylight: three curvy lines of tracks, a heap of friends at the bottom.
+  7. Starwatch Cliff at night: stars coming out one by one, cocoa mugs, the valley quiet below.
+- **Cameo shot:** beats 18–23, scene 4; speaks: yes
+- **Budget:** 625 narrated words · 40 beats · 7 scenes · est. 4:37

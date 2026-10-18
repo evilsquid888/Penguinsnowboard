@@ -1,182 +1,133 @@
 # Story 60: Forty Days on Windy Peak
-### *Inspired by Temptation in the Wilderness — Matthew 4*
-**Characters:** Theo Tundra-Wolf, Willa Wobble  
-**Setting:** Frostpeak Valley, Windy Peak  
+
+**Main Character:** Theo Tundra-Wolf
+**Guest Characters:** Willa Wobble; Slink, a sly little stoat with big ideas
+**Bible Inspiration:** Temptation in the Wilderness (Matthew 4)
+**Setting:** Windy Peak, the wildest, windiest summit above Frostpeak Valley, over forty days of hard winter training
 **Theme:** Choosing what is right
+**Snow Spotlight:** **ridge** — the long top edge of a mountain
+**Cameo:** Team Rocket (Pokémon) — float up over the ridge in their cat-face balloon offering a shortcut down, bump Theo into a snowdrift, and blast off again
 
 ---
 
-## Opening Wink
+At the trailhead, Theo Tundra-Wolf clicked into his skis, silver fur ruffling in the wind.
 
-Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
+Willa Wobble had packed his sled. She had packed it so full it slid off downhill without him.
 
-## The Story
+Theo chased it, leaped, and landed on top of it, belly-first. Whump. "Got it," said Theo.
 
-**Theo Tundra-Wolf** had decided to spend forty days on Windy Peak alone.
+"Forty days on Windy Peak," said Theo. "By spring, I want to ski the hardest run perfectly."
 
-Not because he was in trouble, and not because he was running away from anything. Theo was a large, grey-and-silver wolf who had been skiing competitively in Frostpeak Valley for three seasons, and he had a championship qualifier coming in the spring, and he had decided that the best preparation was extended solo training on the mountain's most demanding terrain. Forty days of wind, cold, hard practice, and nobody to compare himself to but himself.
-
-Everyone thought this was a bold plan. Willa Wobble thought it was smart training methodology. Finnegan thought it was the most dramatic thing anyone had ever done and said so loudly and with great admiration.
-
-"I'll be here when you get back," said **Willa Wobble**, handing him a packed sled at the trailhead.
-
-"I know," said Theo. "Thank you."
-
-He went.
+"I'll be here when you get back," said Willa, her lavender scarf flapping.
 
 ---
 
-The first temptation came on day nine.
+On day nine, Theo sat by his little campfire in the evening, cold and very hungry.
 
-Theo was cold and tired — the kind of tired that comes from eleven days of solo camping and hard training without rest days — and his food supply was lower than he'd planned because the cold was burning more calories than expected. He was sitting outside his tent eating his careful dinner ration when a voice spoke at the edge of the firelight.
+His dinner was one small biscuit. It was enough. Just barely.
 
-It was a lean, clever-looking fox with yellow eyes. He appeared from nowhere, which should have been a warning, and sat just outside the fire's warmth, which should have been a second one.
+Out of a snowbank popped Slink the stoat, juggling snowballs. One bonked him on the nose.
 
-"Rough conditions up here," said the fox.
+"The supply hut is unlocked," whispered Slink. "Eat ALL the emergency snacks. Nobody would know."
 
-"Yes," said Theo.
+"I have enough," said Theo, nibbling. "This is enough."
 
-"You know, the supply cache at the mid-mountain depot is unlocked," said the fox. "Emergency supplies. Not monitored this time of year. You could eat well tonight and nobody would know."
+"Enough isn't comfy," said Slink, waggling his eyebrows.
 
-Theo looked at the fox. He looked at his own dinner. It was enough — just enough, measured carefully. The cache was for genuine emergencies.
-
-"I have enough," said Theo. "This is enough."
-
-The fox's yellow eyes were steady. "Enough isn't always comfortable."
-
-"No," said Theo. "But comfortable isn't the point."
-
-The fox went away.
+"Comfy isn't the point," said Theo. And Slink sank back into his snowbank, grumbling.
 
 ---
 
-The second temptation came on day twenty-three.
+On day twenty-three, Theo stood at the top of the **ridge** — the long top edge of a mountain.
 
-Theo was at the summit ridge, training the steepest technical section, and he had fallen twice on the same turn. His form was tired and he knew it. A shadow came across the snow and spoke in a tone that was reasonable and very slightly persuasive.
+The wind howled. Below him, one steep twisting turn dropped down like a slide.
 
-"You know," said the shadow — it seemed to have the shape of a wolf, but the wrong kind — "if you skip the qualifier's technical scoring section and focus only on speed, you'd almost certainly place. Most judges don't watch the technicalities as closely as the overall time."
+He pushed off, leaned, wobbled, and tumbled into the powder. Poof.
 
-Theo stood on his skis at the top of the turn. He looked at the fall line.
-
-"I'm not here to almost win," he said. "I'm here to ski it right."
-
-"Right is harder."
-
-"Yes," said Theo. "That's what practice is for." He pushed off and ran the technical section again, and fell again on the same turn, and got up, and ran it once more.
-
-On the fourth try it was clean.
-
-The shadow was gone.
+He climbed back up, tried again, and tumbled again. Poof. Only his tail stuck out.
 
 ---
 
-The third temptation came on day thirty-nine.
+Then a hot-air balloon shaped like a cat's face floated up over the ridge.
 
-Theo was almost done. He was tired in the deep way that forty days of wind and solo work creates — tired in his bones, in his paws, in the quiet corners of his mind. And the voice this time was gentler and more specific.
+Team Rocket leaned out of the basket, two troublemakers in white uniforms, Meowth grinning between them.
 
-"You've worked so hard," said the voice. "You deserve recognition. Tell the valley what you've done here. Tell them you're already better than everyone who stayed home. Make them impressed before you even get back."
+"Why ski the hard way?" called Meowth. "Hop aboard! We'll float ya straight to the bottom!"
 
-Theo thought about Willa at the trailhead, handing him the sled, saying *I'll be here when you get back*. He thought about what it would feel like to ski the qualifier well — not to be told he was better, but to actually *be* better, in the moment, on the mountain, which was the only place it was real.
+"I'm here to ski it right," said Theo, brushing snow off his ears.
+
+A gust swung the basket. It bumped Theo backward into a snowdrift. Flumpf.
+
+The wind caught the balloon and whisked it up, up, up, into one tiny twinkle. "Blasting off agaaain!"
+
+---
+
+"That," said Theo, digging himself out, "was a very silly shortcut."
+
+He climbed up the ridge one more time. Right is harder. That's what practice is for.
+
+On the third try, he tumbled again. He laughed, shook off the snow, and climbed back up.
+
+On the fourth try, he leaned, carved, and swooshed down the whole turn, clean as a whistle.
+
+Theo threw both paws in the air and whooped so loud an icicle fell off a rock.
+
+---
+
+On day thirty-nine, Theo was tired all the way down to his paws.
+
+Slink popped up again, with a wide sly smile. "Tell the valley you're the best already. Brag!"
 
 "The mountain knows what I did here," said Theo. "That's enough."
 
-He broke camp on day forty and skied home.
+Slink huffed, dove back into his snowbank, and got stuck. Only his tail wiggled out.
 
 ---
 
-**Willa** was at the trailhead. She had brought cocoa, because she was Willa.
+On day forty, at sunset, Theo skied down to the trailhead. Willa was there, holding cocoa.
 
-Theo came down the last section and stopped and stood in the snow looking at the valley spread below him — all the familiar runs, the lights of the Warming Hut in the distance, the ordinary beautiful sight of home.
+"How was it?" asked Willa, handing him the warm mug.
 
-"How was it?" Willa asked.
+"Hard," said Theo. "Very windy. Three times I almost chose the easy wrong thing."
 
-"Hard," said Theo. "Very windy. Three times I almost made the wrong choice."
+"Choosing right when it's hard," said Willa, "is the bravest trick on the whole mountain."
 
-Willa handed him the cocoa. "But you didn't."
+"I got the hard turn on the fourth try," said Theo, grinning.
 
-"No."
-
-"Then the hard part was worth it."
-
-Theo wrapped his cold paws around the mug. He was tired in a way that felt clean now — the right kind of tired, the kind that comes from going through something rather than around it.
-
-"I got the technical section on the fourth try," he said. "On day thirty-nine."
-
-"Show me," said Willa. "Not today. But soon."
-
-"Deal," said Theo.
-
-The qualifier was in spring. He was going to be ready.
+"Show me soon," said Willa, and Theo clinked his mug against hers.
 
 ---
 
+Below them, the Warming Hut windows glowed warm and gold.
+
+High above, the ridge blushed pink in the last light.
+
+Theo sipped his cocoa, and his tired tail thumped happily in the snow.
+
 ---
-
-## Cozy Landing
-
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
-
-## Allegory Fun Alignment (Revision Pass 2)
-
-- **Inspiration:** Temptation in the Wilderness — Matthew 4
-- **Theme Check:** Choosing what is right
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
-
-## Snowy Giggle Check-In
-
-- What made you giggle most in **Story 60: Forty Days on Windy Peak**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
-
-## Fun Theme Checklist (Revision Pass 1)
-
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
 
 ## Goodnight Blessing
+May you choose what is right, even on the windiest days, one step at a time. The good path is worth every climb. Rest your tired paws now, little one, and sleep. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a windy snowy mountain ridge on a bright day, a big grey-and-silver wolf on skis tumbling backward into a fluffy snowdrift, a hot-air balloon shaped like a cat's face being whisked up into the sky by a gust with two anime troublemakers in white uniforms, one with long curved magenta hair and one with short lavender hair, and a cream cat Pokémon with a gold coin charm waving from the basket, swirling snow. Sky blue, snow white, silver, magenta and gold palette, silly and bright.
+2. Character portrait — Theo Tundra-Wolf: a big lean grey-and-silver wolf with bright amber eyes and a fluffy tail, a blue knitted headband over his ears, on long red racing skis, grinning with snow on his nose after a clean run. Soft storybook lighting, silver, blue and red palette, determined and kind.
+3. Closing scene — a snowy trailhead at sunset, a tired grey-and-silver wolf on skis and a tiny blue penguin with a lavender scarf sipping steaming cocoa side by side, a long mountain ridge glowing pink above, warm glowing windows of a round log hut far below. Pink, gold and soft blue palette, cozy and peaceful.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> Forty Days on Windy Peak at Windy Peak, featuring Theo Tundra-Wolf in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for solo ski survival in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Temptation in the Wilderness — Matthew 4; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Windy Peak as characters gather for solo ski survival; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Temptation in the Wilderness — Matthew 4, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `THEO` — Theo Tundra-Wolf: a big lean grey-and-silver wolf with bright amber eyes, a fluffy tail and a blue knitted headband over his ears, on long red racing skis; voice: calm, steady, determined.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `SLINK` — Slink: a small sly white stoat with a black tail tip, bright beady eyes and a very wide grin, popping out of snowbanks; voice: sly, whispery, quick.
+  - `JESSIE` — Team Rocket: `JESSIE` — an anime woman with long curved magenta hair in a white uniform with a plain red badge; `JAMES` — an anime man with short lavender hair in the same uniform; `MEOWTH` — a cream cat Pokémon with a gold coin charm on its forehead, standing between them; all three in a hot-air balloon shaped like a cat's face; voice: theatrical, rhyming, "blasting off again!"
+- **Scenes:**
+  1. The trailhead at the foot of Windy Peak on a bright windy morning: a packed sled, ski tracks, the tall peak above.
+  2. A small campfire in a snowy hollow on Windy Peak in the evening, a little tent, a snowbank.
+  3. The top of the long summit ridge on a bright, howling-windy day: one steep twisting turn dropping below, soft powder.
+  4. The summit ridge on a bright windy day, a cat-face hot-air balloon floating up over the edge, a soft snowdrift.
+  5. The steep twisting turn below the ridge, bright day, an icicle on a rock, fresh carved tracks.
+  6. A snowy hollow on Windy Peak on a bright day, a snowbank with a stoat's tail wiggling out.
+  7. The trailhead at sunset: steaming cocoa, warm peach light, the peak behind.
+  8. The trailhead at last light: the Warming Hut windows glowing gold far below, the long ridge glowing pink above.
+- **Cameo shot:** beats 17–22, scene 4; speaks: yes
+- **Budget:** 595 narrated words · 40 beats · 8 scenes · est. 4:26

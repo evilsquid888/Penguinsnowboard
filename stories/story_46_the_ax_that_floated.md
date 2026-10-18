@@ -1,186 +1,128 @@
 # Story 46: The Axe That Floated
-### *Inspired by Floating Axe Head — 2 Kings 6*
-**Characters:** Axel Beaver, Piper Paddlefoot  
-**Setting:** Frostpeak Valley, Workshop Pond  
+
+**Main Character:** Finnegan Flipsworth
+**Guest Characters:** Piper Paddlefoot; Willa Wobble; Barnaby Beaksworth
+**Bible Inspiration:** The Floating Axe Head (2 Kings 6)
+**Setting:** Workshop Pond, a frozen pond where the valley builds things, with birch trees and a rope of lanterns, from afternoon into evening
 **Theme:** God cares about little losses
+**Snow Spotlight:** **auger** — a corkscrew drill for making ice holes
+**Cameo:** Squirtle (Pokémon) — dives into the ice hole after the lost axe in round sunglasses and pops up proudly holding a boot
 
 ---
 
-## Opening Wink
+Finnegan Flipsworth belly-slid into Workshop Pond so fast he knocked over a whole stack of snow blocks.
 
-Here's a secret: the smallest lost things sometimes get the most miraculous finding.
+"I'm building the fanciest birdhouse ever!" said Finnegan, popping out. "Shaped like a snowboard!"
 
-## The Story
+There was one problem. To shape ice blocks, he needed a little ice axe, and he had none.
 
-The trouble started because Finnegan Flipsworth wanted to build a birdhouse.
+"Borrow mine," said Piper, holding out a little ice axe with a maple handle. "It was my grandmother's."
 
-Not just any birdhouse. A birdhouse shaped like a snowboard, with a tiny front porch shaped like a ski, and a chimney shaped like a fish cracker. "It'll be the fanciest birdhouse in the whole valley!" Finnegan declared, bouncing from foot to foot with the kind of energy that made everyone around him both excited and slightly nervous.
+"Careful is my middle name!" said Finnegan.
 
-There was only one problem. Finnegan did not own a snow-saw.
+"Your middle name is Danger," said Barnaby, munching a fish cracker.
 
-A snow-saw was a special tool used in Frostpeak Valley for cutting blocks of packed snow and ice into building shapes. They were beautifully made—carved wooden handles, bright steel blades with frost-resistant edges—and they were not cheap. Finnegan had spent all his savings on a set of glow-in-the-dark ski wax that turned out to just be regular wax with glitter in it.
-
-"You can borrow mine," said Piper Paddlefoot, handing over her snow-saw without hesitation. It was a beauty—maple handle, blade sharp enough to cut clean lines through packed powder, with Piper's initials carved into the grip. "Just be careful with it. My grandmother gave it to me."
-
-"Careful is my middle name!" Finnegan announced.
-
-"Your middle name is Danger," Barnaby Beaksworth pointed out, not looking up from his fish crackers.
-
-"Careful Danger Flipsworth," Finnegan amended. "I'll guard it with my life."
-
-He tucked the snow-saw into his belt and waddled off to Workshop Pond, a wide, flat area near the frozen creek where everyone in the valley came to build things. The snow there was packed firm from years of use, perfect for cutting. Stumps served as workbenches. A row of lanterns hung from a rope strung between two birch trees, casting wobbling circles of gold light across the workspace.
-
-Cleo Coldwater was already there, sculpting a snow statue of a narwhal playing a violin. Willa Wobble sat nearby, carefully measuring a snow-brick with a tiny ruler. The Powderpuff twins were attempting to build a snow fort, though they seemed to be mostly throwing snow at each other and calling it "structural testing."
-
-Finnegan set to work. He drew his birdhouse design in the snow with a stick, muttering measurements that were mostly wrong ("Twelve inches... or maybe twelve feet... same difference..."). He picked up Piper's snow-saw and began cutting his first block.
-
-The work was satisfying—the saw bit into the packed snow with a clean whisper, and curls of white powder fell away like wood shavings. Finnegan hummed as he worked, rocking the saw back and forth with increasing enthusiasm.
-
-Too much enthusiasm, as it turned out.
-
-On a particularly vigorous stroke, the saw jumped out of the groove, flew out of Finnegan's flippers, arced through the lantern light in a graceful, spinning trajectory, and landed—*plunk*—right in the middle of Workshop Pond.
-
-Workshop Pond was not frozen solid. The center was a deep, dark circle of open water, cold and clear, and Piper's grandmother's snow-saw sank into it like a stone dropping into ink.
-
-Finnegan stared at the spot where the saw had vanished. A single bubble rose to the surface and popped.
-
-"Oh no," he whispered. "Oh no, oh no, oh NO."
-
-Cleo looked up from her narwhal. Willa set down her ruler. Even the Powderpuff twins stopped their structural testing.
-
-"Was that Piper's saw?" Willa asked gently.
-
-Finnegan's crest drooped flat against his head. His lower beak wobbled. "It was borrowed," he said miserably. "It was her grandmother's. And I lost it. I lost it in the pond."
-
-He sat down on a stump and put his head in his flippers. "She trusted me and I lost it. I can't buy a new one—it was special. It was *hers*."
-
-"Maybe we can fish it out!" Teddy Powderpuff suggested. He grabbed a long stick and poked it into the pond. The stick was about three feet too short. "Never mind."
-
-"We could drain the pond," Tilda offered.
-
-"We absolutely cannot drain the pond," Willa said firmly.
-
-Finnegan looked up. His eyes were wet, and not from the cold. "I have to tell Piper," he said. "I have to tell her the truth."
-
-This, everyone agreed, was the right thing to do. But it was also the hardest thing, which is usually how right things work.
-
-They found Piper at the main lodge, waxing her snowboard by the fire. She looked up with a grin when she saw Finnegan, and the grin faded when she saw his face.
-
-"What happened?" she asked.
-
-"I lost your snow-saw," Finnegan said. All in one breath, no excuses, no funny stories to soften it. "I was cutting too fast and it flew out of my flippers and went into Workshop Pond. Into the deep part. I'm so sorry, Piper. I know it was your grandmother's. I know I can't replace it."
-
-Piper was quiet for a moment. The fire crackled. A log shifted and sent a little fountain of sparks up the chimney.
-
-"Show me," she said.
-
-They all walked back to Workshop Pond together—Piper, Finnegan, Willa, Cleo, Barnaby (who had joined the group because he smelled the possibility of a story worth snacking through), and the twins. The moon was high now, and the pond shone like a dark mirror rimmed with frost lace.
-
-Piper stood at the edge and looked into the water. It was deep and black and still. The saw was nowhere to be seen.
-
-"I know you didn't mean to," Piper said quietly. "I could tell the second I saw your face. You came and told me the truth instead of hiding it, and that matters more than any tool."
-
-"But it was your grandmother's—"
-
-"My grandmother," Piper said, "would have said that honesty is worth more than a hundred snow-saws."
-
-She knelt at the edge of the pond, and—though nobody could explain what happened next, not then and not later—she placed one flipper gently on the surface of the water. Not reaching in. Just touching it, the way you might rest your hand on a friend's shoulder.
-
-The water shivered. A ripple spread outward from her flipper in a perfect circle, silver in the moonlight. Then another ripple, coming back inward, as if the pond were breathing. The dark surface began to glow—faintly at first, then brighter, a soft blue-white light rising from the deep.
-
-And then, slowly, impossibly, the snow-saw floated to the surface.
-
-It rose through the water like a leaf falling upward, turning gently, the maple handle catching the moonlight. It broke the surface without a splash and bobbed there, steady as a little boat, right in front of Piper's flipper.
-
-Nobody breathed.
-
-Piper lifted the saw from the water. It was dry. It was warm. The blade gleamed as if it had just been polished, and her grandmother's initials on the handle seemed to glow faintly, like embers.
-
-"How..." Finnegan started.
-
-"I don't know," Piper said. She was smiling—not her usual wild, full-throttle grin, but something softer. Something wondering. "I think... I think sometimes when you tell the truth about a little thing you lost, something bigger than you helps you find it again."
-
-Willa nodded slowly, as if this was a piece of wisdom she'd always known but had been waiting to see proved. "Small losses matter," she said. "Every single one."
-
-Finnegan looked at the saw, then at Piper, then at the pond, which had gone still and dark again as if nothing had happened. "I promise I'll never borrow anything without being triple careful again," he said.
-
-"Double careful is fine," Piper said. "Triple careful would slow you down too much, and then you'd never build anything."
-
-Finnegan laughed—a watery, relieved, grateful laugh. Barnaby handed him a fish cracker, which is the chinstrap penguin equivalent of a hug.
-
-Later that night, back at the workshop, Finnegan finished his birdhouse. It was lopsided. The porch was crooked. The chimney looked more like a pretzel than a fish cracker. But he built it with borrowed tools and honest flippers, and when Piper saw it, she said it was the most beautiful birdhouse in the whole valley.
-
-She was probably exaggerating. But Finnegan hung it in the birch tree by the workshop anyway, and by morning, a tiny snow bunting had moved in and was singing from the crooked porch like it was a palace.
-
-And Piper's snow-saw sat safe on its hook in the lodge, dry and warm and gleaming, as if it had never been lost at all—or as if being lost and found again had made it just a little bit more precious than before.
+"Careful Danger Flipsworth," said Finnegan, saluting so hard he toppled over backward into the snow.
 
 ---
 
-## Cozy Landing
+Out on the pond, Willa was cranking the **auger** — a corkscrew drill for making ice holes.
 
-When life feels slippery, you can always slow down, choose love, and take the next brave step together.
+Round and round went the handle. Up came a curly spiral of ice, like a frozen noodle.
 
-## Allegory Fun Alignment (Revision Pass 2)
+Plop! A neat round hole opened, deep and dark, right in the middle of the pond.
 
-- **Inspiration:** Floating Axe Head — 2 Kings 6
-- **Theme Check:** God cares about little losses
-- **Winter Silly Hook:** Keep at least one playful snow-creature beat (seal applause, narwhal cameo, penguin wobble-save, etc.).
+Meanwhile, Finnegan chopped ice blocks, tink-tink-tink, humming faster and faster.
 
-## Snowy Giggle Check-In
+Too fast. On one mighty swing, the little axe zipped right out of his flippers.
 
-- What made you giggle most in **Story 46: The Axe That Floated**?
-- Which character would you bring on your snowy adventure tonight?
-- What winter sport would you add to this story next time?
+It sailed through the air, twinkling, and dropped straight down Willa's hole. Plunk.
 
-## Fun Theme Checklist (Revision Pass 1)
+One bubble rose up and popped. Finnegan's eyebrow-feathers drooped flat. "Oh no," whispered Finnegan.
 
-- ✅ Theme core is clear
-- ✅ Winter fun element present
-- ✅ Silly moment included
-- ✅ Cozy ending preserved
-- ✅ Bedtime-safe tone maintained
+---
+
+Then a small blue turtle in round black sunglasses popped up out of the snowbank.
+
+"Squirtle!" said Squirtle, and dove headfirst into the hole with a mighty sploosh.
+
+Bubbles. More bubbles. Finnegan leaned so far over the hole his beak touched the water.
+
+Up popped Squirtle, sunglasses dripping, proudly holding up an old, soggy boot.
+
+"Squirtle?" said Squirtle, holding the boot out to Finnegan, very hopefully.
+
+Then it tucked into its brown shell right there on the ice, sunglasses peeking out, extremely pleased.
+
+---
+
+Finnegan hugged the soggy boot. "I have to tell Piper," said Finnegan. "The whole truth."
+
+At the Ski Lodge, Piper was waxing her board by the hearth. Her grin wobbled.
+
+"I lost your axe," said Finnegan, all in one breath. "I chopped too fast. It's in the pond."
+
+"I know it was your grandmother's," said Finnegan, "and I'm so, so sorry."
+
+"Why are you holding a boot?" asked Piper.
+
+"Long story," said Finnegan. "Turtle."
+
+Piper went quiet. "You told me the truth," said Piper. "That matters more than any axe."
+
+---
+
+Back at Workshop Pond, the lanterns on their rope glowed gold, and the sky turned evening violet.
+
+Piper knelt by the hole and rested one flipper on the dark water, as gentle as a hug.
+
+The water shivered. A silver ripple spread out in a perfect circle. The hole began to glow.
+
+And slowly, slowly, the little axe floated up, like a leaf falling upward.
+
+It bobbed at the surface, steady as a tiny boat, its maple handle shining in the lantern light.
+
+Piper lifted it out. It was warm and dry, gleaming as if someone had just polished it.
+
+Barnaby gasped and dropped his fish cracker. It fell down the hole. Plunk. "Worth it," said Barnaby.
+
+---
+
+"How?" breathed Finnegan, his eyebrow-feathers boinging straight up.
+
+"Even little lost things are cared for," said Willa softly. "Every single one."
+
+Finnegan finished his birdhouse by lantern light. The porch was crooked. The chimney looked like a pretzel.
+
+"Most beautiful birdhouse in the valley," said Piper, and hung it in the birch tree herself.
+
+Willa leaned on the auger beside the birch, yawning, as the first stars came out.
+
+A tiny snow bunting fluttered onto the crooked porch, fluffed its feathers, and settled in to sleep.
+
+---
 
 ## Goodnight Blessing
+May you tell the truth about the little things you lose. Every small worry is held and cared for, even yours. Rest now, like a bunting on a crooked porch. Goodnight.
 
-*May your heart stay brave and gentle.*  
-*May your words be warm like cocoa.*  
-*May your dreams be full of bright snow and brighter kindness.*  
-*Goodnight, little rider. Sleep soft.*
+## AI Image Prompts
+1. Key scene — warm whimsical storybook illustration of a frozen pond on a bright afternoon: a small blue turtle with a brown shell and round black sunglasses pops up out of a round ice hole proudly holding an old soggy boot, while a scrappy rockhopper penguin with spiky yellow eyebrow-feathers leans over the hole in dismay, a tiny blue penguin in a lavender scarf beside a corkscrew ice drill, birch trees and a rope of lanterns behind, palette of ice blue, birch white, red and gold.
+2. Character portrait — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, standing on his red snowboard with fish and lightning-bolt stickers, hugging a soggy boot with a sheepish, honest face. Soft storybook lighting, snowy pond behind.
+3. Closing scene — evening at a lantern-lit frozen pond: a lopsided snowboard-shaped birdhouse with a crooked porch hanging in a birch tree, a tiny snow bunting tucked on the porch, a tall emperor penguin holding a small maple-handled ice axe, a rockhopper penguin, a chinstrap penguin with a fish-shaped snack pouch and a tiny blue penguin gathered beneath, first stars in a violet sky. Deeply cozy bedtime mood.
 
----
-
-## Image Prompts
-
-**Cover Illustration:**  
-> The Axe That Floated at Workshop Pond, featuring Axel Beaver in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
-
-**Scene 1 — Winter Challenge Begins:**  
-> Friends preparing for pond hockey in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
-
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story challenge moment inspired by Floating Axe Head — 2 Kings 6; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
-
-**Scene 3 — Cozy Victory Circle:**  
-> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
-
----
-
-## Video Prompts
-
-**Opening Sequence:**  
-> Establishing aerial of Frostpeak Valley at twilight, then push-in to Workshop Pond as characters gather for pond hockey; whimsical orchestral music, cozy cinematic animation.
-
-**Challenge + Heart Turn:**  
-> The group faces a playful setback, remembers the lesson from Floating Axe Head — 2 Kings 6, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
-
-**Triumphant Bedtime Close:**  
-> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
-
-## Cinematic Prompt Enhancers (Phase 3)
-
-- **Character Lock:** Keep recurring Frostpeak characters visually consistent (board colors, scarf colors, size relationships).
-- **Style Lock:** cozy storybook fantasy, aurora glow, warm rim light, expressive faces, playful winter motion.
-- **Camera Mix:** include one wide establishing shot, one medium character shot, and one low-angle action shot.
-- **Motion Cues:** snow spray, scarf flutter, tiny slips + recoveries, cheering crowd reactions.
-- **Kid-Safe Tone:** adventurous but never frightening; wonder over peril.
-- **Negative Prompt (optional):** no horror, no weapons, no harsh realism, no gloomy desaturated palette.
+## Animation Notes
+- **Cast:**
+  - `FINNEGAN` — Finnegan Flipsworth: a scrappy rockhopper penguin with spiky yellow eyebrow-feathers that boing, red eyes and an orange beak, riding a red snowboard with fish and lightning-bolt stickers; voice: loud, zippy, giggly.
+  - `PIPER` — Piper Paddlefoot: a tall sleek emperor penguin with a golden-orange neck patch and a little upswept crest of head feathers, riding a glittery blue snowboard with silver snowflakes; voice: bright, bold, breathless.
+  - `WILLA` — Willa Wobble: a tiny little blue penguin with slate-blue feathers and big round eyes, a long lavender scarf wrapped four times with a tail that trails, riding a tiny purple snowboard; voice: small, steady, brave.
+  - `BARNABY` — Barnaby Beaksworth: a round chinstrap penguin with a thin black chinstrap line under his beak, a fish-shaped snack pouch on a strap, riding an orange snowboard painted like a pizza; voice: warm, dramatic, hungry.
+  - `SQUIRTLE` — Squirtle: a small blue turtle with a brown shell and curly tail, pulling into its shell shyly, sometimes in round black sunglasses; voice: "Squirtle!".
+- **Scenes:**
+  1. The building yard beside Workshop Pond on a bright afternoon: stacked snow blocks, tree-stump workbenches, birch trees, a rope of unlit lanterns.
+  2. Out on frozen Workshop Pond in the afternoon: a corkscrew ice drill, a curly spiral of ice, one neat round hole of dark water.
+  3. The ice hole on the pond in afternoon light: a snowbank beside it, a small turtle in sunglasses, splashes of water.
+  4. Inside the Ski Lodge in late afternoon: a big stone hearth with a warm fire, a snowboard on a waxing bench.
+  5. Workshop Pond at evening: the rope of lanterns glowing gold, a violet sky, the round ice hole glowing silver.
+  6. Workshop Pond in the lantern-lit evening, first stars over the birch trees, a crooked snowboard-shaped birdhouse hanging from a branch.
+- **Cameo shot:** beats 15–20, scene 3; speaks: yes
+- **Budget:** 608 narrated words · 40 beats · 6 scenes · est. 4:31
