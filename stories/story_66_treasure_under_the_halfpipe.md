@@ -8,64 +8,77 @@
 
 ## Opening Wink
 
-The moon wore a silver halo, the cocoa kettles hissed cheerfully, and somewhere in the dark a seal clapped for absolutely no reason.
+Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Halfpipe Hollow** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Trey Trout tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+They were digging out the old halfpipe at Halfpipe Hollow — the deep maintenance dig that happened every three years, clearing the packed layers of ice that built up in the walls — when **Trey Trout** found the box.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Trey was a brook trout who had come to Frostpeak Valley from somewhere colder and smaller, with iridescent scales that caught the light and a talent for noticing things others missed. He'd volunteered for the dig crew because he liked the physical work and because he was curious about the halfpipe's structure, which was older than most creatures in the valley.
 
-Tonight's valley activity was a playful **sled sprint**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Piper Paddlefoot handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+The box was buried in the right wall, about four feet down. Small, wooden, waterproofed with pine tar. He called Piper Paddlefoot over — she was digging nearby — and they pulled it out together.
 
-Then, naturally, things got wobbly.
+Inside: a rolled-up map, ink preserved in the cold, showing Halfpipe Hollow and the surrounding area in detail. And in the upper corner of the map, a notation that made Trey go very still.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+**Piper Paddlefoot** leaned over his shoulder. "What does it say?"
 
-Finnegan announced a brilliant plan, forgot the middle of the plan, then improvised a finale involving three cones and a fish cracker.
+"It says," said Trey carefully, "that there's a natural spring directly beneath the northwest slope of this hollow. Which, if it's still active, would mean—"
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Trey Trout took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Treasure in the Field — Matthew 13:44**.
+"Warm water," said Piper. "In the ground. Under the snow."
 
-"Wait," Trey Trout said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Which would explain why the northwest section of the halfpipe always has better snow consistency even in hard cold. Why the wall there holds shape better."
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"Better pipe," said Piper. "For twenty meters in each direction from that wall."
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Piper Paddlefoot called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+They looked at each other.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"This map is from the original hollow survey," said Trey. "Before the current halfpipe was built. The survey found the spring. But the halfpipe was built centered on the hollow, not on the spring — probably because nobody from the survey was around anymore to explain why the northwest side was better."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"So the best halfpipe surface in this valley has been right there for decades," said Piper, "and nobody knew why?"
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **True treasure**.
+"Somebody knew," said Trey. "They put it in a box."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+---
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+**Piper** wanted to announce it immediately. Put up a sign. Share the news with the committee.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+Trey held the map and thought about it for a while.
 
-As stars brightened overhead, Trey Trout looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"If we announce it," he said, "the committee will use it for the competition pipe — the main event pipe. Which would be great. But they'll also extend the high-use area into the northwest section, and the spring area gets damaged from heavy compaction."
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"So we protect the area?"
 
-No one promised that part, but everyone smiled.
+"We could. But that means limiting use — restricting access to the best part of the hollow to preserve what makes it best." He looked at the map. "Or we find a way to build the permanent competition pipe *centered* on the spring like the survey originally recommended. Which means rebuilding, not just adjusting."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"That costs money."
 
+"Yes."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"And time."
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"Yes."
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Trey Trout slowed beside Piper Paddlefoot and smiled. "The old stories are still alive," Trey Trout said. "They just wear snow boots now." Piper Paddlefoot laughed softly. "And sometimes a helmet with a pom-pom."
+Piper looked at the box, the map, the notation in the corner. She thought about all the seasons the northwest wall had been quietly better without anyone knowing why.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"The true treasure," said Trey, "isn't the spring. It's knowing what you're actually standing on."
+
+"We rebuild," said Piper.
+
+"It's going to take three seasons to fundraise and plan."
+
+"Then it takes three seasons." She was already thinking about who to talk to — the committee, the maintenance crew, the valley fund. "This is worth doing right."
+
+They put the map back in its box — carefully, reverently, because things that have been waiting patiently in the cold deserve to be treated well — and they carried it out of the dig and started making a different kind of plan. Not the easy one. The true one.
+
+The kind of treasure that matters most is usually underneath everything else you thought was the point.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +90,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 66: Treasure Under the Halfpipe**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +102,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Treasure Under the Halfpipe in Frostpeak Valley, Halfpipe Hollow, with Trey Trout and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Treasure Under the Halfpipe at Halfpipe Hollow, featuring Trey Trout in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a sled sprint; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for halfpipe dig race in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Treasure in the Field — Matthew 13:44; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Treasure in the Field — Matthew 13:44; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Halfpipe Hollow as friends gather for a sled sprint; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Halfpipe Hollow as characters gather for halfpipe dig race; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Treasure in the Field — Matthew 13:44, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Treasure in the Field — Matthew 13:44, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

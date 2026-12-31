@@ -8,64 +8,123 @@
 
 ## Opening Wink
 
-It was one of those glittering nights when mittens went missing, friends found them anyway, and everything felt possible.
+*Revision Pass 3 Spark:* When Finnegan woke up, he could still feel the warmth of a very large and very kind presence, like a blanket that had covered the whole mountain.
+
+Tonight's forecast: 30% snowfall, 70% wonder, and a 100% chance that the loneliest place in the valley turns out to be the most watched-over. Finnegan Flipsworth did not know this when he fell asleep in the snow. He found out the interesting way.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **North Pass** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Finnegan Flipsworth tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+**Finnegan Flipsworth** had been running away from something.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+He hadn't meant to. He'd just started heading north after the argument — it was a small argument, the kind that feels enormous when you're in the middle of it — and kept walking past the Warming Hut, past the practice slope, past the first marker post on the North Pass trail, and just... kept going. His red snowboard was strapped to his back and his crest was bouncing and his feet were moving and his brain was doing the specific thing it did when he was upset: generating excuses, explanations, and alternative histories in which he had not said the wrong thing.
 
-Tonight's valley activity was a playful **ski slalom**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Whistlewick handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+"I didn't mean it that way," he told the trees.
 
-Then, naturally, things got wobbly.
+The trees did not respond.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"I just — it came out wrong. That happens. Things come out wrong." He kicked a snow clump. "I *always* say the wrong thing."
 
-Herschel the Walrus claimed he was only there for safety oversight, but everyone noticed the safety oversight looked exactly like a cocoa cart.
+The path climbed and narrowed. The valley lights fell away behind him. Around him, the forest went from familiar to unfamiliar to somewhere he'd technically never been, which Finnegan only noticed about thirty minutes in when the trail markers stopped and the trees started looking at him funny.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Finnegan Flipsworth took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Jacob's Ladder — Genesis 28:10–22**.
+He stopped.
 
-"Wait," Finnegan Flipsworth said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+He looked around.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+The path had... diverged. Somewhere. Into approximately four equally plausible options, all heading in different directions, none of them marked.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Whistlewick called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"Right," said Finnegan. "Okay. This is fine. This is a classic Finnegan situation, and I handle these all the time."
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+He did not, statistically, handle them that well.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+He picked a direction and walked for ten minutes and found himself in a hollow he didn't recognize, ringed by ice-heavy pines, with the sky going from blue-grey to deep navy above him. The temperature had dropped a tooth-chattering degree. His breath made clouds.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **God is near in lonely places**.
+He tried to backtrack and couldn't find the path he'd come in on.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"WOOOHOOOOO—" he started, then stopped himself because he was alone and it seemed wrong to be enthusiastic about being lost.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+He sat down in the snow against a large flat rock. He pulled his snowboard around for warmth. He wrapped his scarf approximately four times around his head, which helped.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+The thing about being alone in the dark, away from everything, is that it gives you nowhere to look except inward, and inward was where the argument still sat, sharp-edged and uncomfortable. He thought about what he'd said. He thought about the face that had looked back at him. He thought about all the times words had flown out of his beak before his brain had checked them over.
 
-As stars brightened overhead, Finnegan Flipsworth looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+The sky above the pines went fully dark. Stars appeared — more than he usually noticed, this far from the valley lights. The cold bit at his nose.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+Finnegan Flipsworth — who was always loud, always moving, always arriving places like a small and enthusiastic explosion — felt very small.
 
-No one promised that part, but everyone smiled.
+*You are not as alone as you feel*, said something.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+Not in words exactly. More like the feeling you get when someone puts a warm blanket around your shoulders — the sense of something present and large and completely, specifically concerned with you.
 
+Finnegan went still.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+He hadn't heard it. He'd *felt* it. The way you feel warmth from a fire before you see the flame.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+He looked at the sky. The aurora had appeared — green and quiet, barely more than a suggestion, threading between the stars. And above it, impossibly, he seemed to see — or imagine, or half-dream in the cold and the loneliness — a brightness, like something enormous and warm and high up, its light reaching all the way down to where he was.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Finnegan Flipsworth slowed beside Whistlewick and smiled. "The old stories are still alive," Finnegan Flipsworth said. "They just wear snow boots now." Whistlewick laughed softly. "And sometimes a helmet with a pom-pom."
+Like a ladder of light from the sky to the snow.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+*You are here. And I am here. And you are not lost in any way that matters.*
+
+---
+
+Finnegan fell asleep sitting up against the flat rock, which was neither planned nor comfortable, and woke up with the first grey light of dawn showing through the pines.
+
+**Whistlewick the Arctic Fox** was standing three feet away, bright eyes watching him with the patient alertness of a creature who had been there a while.
+
+"Finnegan Flipsworth," Whistlewick said, "you have been asleep in the snow for several hours, which is impressive even by Frostpeak standards."
+
+"I got lost," Finnegan said.
+
+"I know. I've been watching the trail. When you didn't come back, I came looking." Whistlewick tilted his head. "Are you all right?"
+
+Finnegan thought about the feeling — the warmth, the light, the presence that had made the cold feel less cold and the alone feel less alone.
+
+"Yes," he said, and meant it in a way he didn't quite have words for.
+
+"You should have left a note," Whistlewick said, which was very Whistlewick.
+
+"I know. I'll leave a note next time."
+
+"Or you could just not run off into North Pass after an argument."
+
+Finnegan looked at the scout fox. "I said the wrong thing. To Bjorn. I said the wrong thing and I felt bad about it and I walked here instead of fixing it."
+
+Whistlewick said nothing for a moment. Then: "That's a long way to walk for a problem that has a shorter solution."
+
+"Yeah."
+
+"Bjorn is fine, by the way. He wants to talk to you. He sent me to find you."
+
+Finnegan blinked. "He *sent* you?"
+
+"Said to tell you: 'What you said isn't why I'm worried. The leaving is.'"
+
+The cold air suddenly felt warmer. Finnegan pulled himself to his feet, shook snow off his coat, and looked back through the pines at the trail home.
+
+"I had the strangest dream," he said. "Or I saw something. Or felt something. I don't know how to explain it."
+
+Whistlewick looked at him calmly. "Maybe you don't have to explain it. Maybe you just get to carry it."
+
+Finnegan adjusted his snowboard. He looked at the flat rock where he'd slept, ordinary and grey in the morning light, with no sign of ladders or light or warm presences — just stone and snow and pine needles.
+
+He touched it once, lightly, with one flipper.
+
+"Thank you," he said quietly. He wasn't entirely sure who he was talking to.
+
+Then he turned toward home.
+
+"WOOOHOOOOO—wait, which way—"
+
+"*Left*," said Whistlewick.
+
+"Left! Perfect! I knew that!"
+
+He didn't, but that was fine. Whistlewick knew, and Whistlewick was here, and the valley was that way, and home was that way, and the ladder of light had shown him — even in the loneliest, coldest place on the mountain — that he had never really been alone at all.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +136,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 24: Jacob's Icy Ladder Dream**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +148,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Jacob's Icy Ladder Dream in Frostpeak Valley, North Pass, with Finnegan Flipsworth and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Jacob's Icy Ladder Dream at North Pass, featuring Finnegan Flipsworth in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a ski slalom; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for night snowshoe trek in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Jacob's Ladder — Genesis 28:10–22; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Jacob's Ladder — Genesis 28:10–22; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, North Pass as friends gather for a ski slalom; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to North Pass as characters gather for night snowshoe trek; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Jacob's Ladder — Genesis 28:10–22, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Jacob's Ladder — Genesis 28:10–22, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

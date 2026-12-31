@@ -8,64 +8,79 @@
 
 ## Opening Wink
 
-If bedtime had a sound, it would be this: ski edges whispering on powder, distant laughter, and one happy narwhal doing dramatic twirls.
+Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Upper Lodge** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Luca Lynx tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+**Luca Lynx** did not know how to cook.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+This was, in most circumstances, not a problem — Frostpeak Valley had Barnaby, who cooked better than anyone and seemed to genuinely enjoy feeding creatures, and there were plenty of other options. But this season, Luca had decided to host the team supper for his crew at Upper Lodge, and he had decided — with the particular determination of someone who has not fully thought through the implications — to cook it himself.
 
-Tonight's valley activity was a playful **curling scramble**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Barnaby Beaksworth handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+"You don't have to cook it yourself," said **Barnaby Beaksworth** when Luca mentioned this.
 
-Then, naturally, things got wobbly.
+"I want to," said Luca.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"I can come and—"
 
-Captain Prism the narwhal surfaced through a lake-hole, bowed to nobody in particular, and declared, 'Proceed with heroic snack-energy!'
+"Barnaby." Luca looked at him with the dignity of a lynx who had made a decision. "I would like to feed my friends for once instead of always being fed. I know it will not be your standard. But it will be mine."
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Luca Lynx took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **The Last Supper — Luke 22**.
+Barnaby looked at Luca for a moment. Then he said: "All right. What are you making?"
 
-"Wait," Luca Lynx said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Soup," said Luca. "Soup is straightforward."
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+Barnaby made a face that he turned into a neutral expression before Luca could read it. "Would you like a recipe?"
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Barnaby Beaksworth called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"Yes. A simple one."
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+Barnaby wrote him the simplest recipe he knew — the good thick vegetable soup, the one that was hard to ruin if you followed the steps — and gave him a list of what he'd need and where to get it and watched Luca go with the expression of someone who was going to spend the next six hours thinking about stock.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+---
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Love that serves**.
+The soup took three hours.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Not because it was complicated. Because Luca was determined to do it right, which meant he consulted the recipe repeatedly, tasted at every stage (he had many opinions about salt as it turned out), and had a fifteen-minute period in the middle where he was convinced the onions were wrong somehow. They were not wrong. They were onions. He continued.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+By the time his six teammates arrived at Upper Lodge, the room smelled wonderful — the good warm smell of a real soup, properly made, sitting on a fire that had been tended carefully all afternoon.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+Luca served it himself.
 
-As stars brightened overhead, Luca Lynx looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+He went around the table and ladled each bowl individually, which took longer than just putting the pot in the middle but which felt, to him, like the right way to do it — to put the food in front of each creature specifically, not just in reach of all of them generally. Pip Starling got an extra piece of bread because she'd mentioned she was hungry. Jobi Yak's bowl went to the warmest end of the table because Jobi always ran cold. Finnegan got a smaller bowl first because Luca knew he'd ask for more and wanted him to enjoy the asking.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+The table went quiet in the way that tables go quiet when food is genuinely good and everyone knows it.
 
-No one promised that part, but everyone smiled.
+"Luca," said Cleo, after a long moment. "This is very good."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"It's Barnaby's recipe."
 
+"Barnaby's recipe and your afternoon," said Nora. "Both matter."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Luca sat down with his own bowl. It was, he admitted to himself, quite good. Not the same as Barnaby's version — different in small ways, more hesitant in some places, accidentally bolder in others — but genuinely good and genuinely his.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"Why did you want to do this yourself?" said Pip.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Luca Lynx slowed beside Barnaby Beaksworth and smiled. "The old stories are still alive," Luca Lynx said. "They just wear snow boots now." Barnaby Beaksworth laughed softly. "And sometimes a helmet with a pom-pom."
+Luca thought about it. "I'm always receiving," he said. "Always being taken care of. I wanted to be the one who—" he gestured at the table, the soup, the evening. "I wanted to give something that cost me something."
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+A quiet around the table.
+
+"The bread," said Finnegan, who processed emotions through practical observations, "is also very good. Did you make the bread too?"
+
+"No," said Luca. "The bread is from Barnaby."
+
+"So Barnaby did help."
+
+"Barnaby always helps," said Luca. "But tonight the soup was mine."
+
+They ate together as the aurora came up outside the Upper Lodge windows, and Luca went around with the pot a second time, and a third, and by the end everyone was full and warm and the soup was gone and it had been exactly what he'd hoped: a meal that was completely about them, offered freely, made with care.
+
+Love that serves doesn't wait to be in charge before it shows up. It just shows up, puts on an apron, and makes the soup.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +92,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 72: Last Supper Soup Night**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +104,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Last Supper Soup Night in Frostpeak Valley, Upper Lodge, with Luca Lynx and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Last Supper Soup Night at Upper Lodge, featuring Luca Lynx in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a curling scramble; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for team supper in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by The Last Supper — Luke 22; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by The Last Supper — Luke 22; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Upper Lodge as friends gather for a curling scramble; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Upper Lodge as characters gather for team supper; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from The Last Supper — Luke 22, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from The Last Supper — Luke 22, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

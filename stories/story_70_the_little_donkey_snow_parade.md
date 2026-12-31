@@ -8,64 +8,95 @@
 
 ## Opening Wink
 
-Tonight the snow fell in slow swirls, like the sky was carefully sprinkling powdered sugar over every rooftop in Frostpeak Valley.
+Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Palm Pass** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Dottie Donkey tightened a scarf, looked up at the tiny crystal flurries, and grinned like tonight might be the best story-night yet.
+The Annual Palm Pass Parade was the most anticipated procession of the winter, and this year the committee had chosen the most unexpected possible leader: **Dottie Donkey**.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Dottie was a small, steady donkey with big ears and a gentle, unhurried way of moving through the world. She had been hauling supply sleds between the warming huts for four seasons, which meant she knew every path and pass in Frostpeak Valley better than almost anyone — she had walked them all, in every weather, carrying things for other creatures, without any fanfare or announcement.
 
-Tonight's valley activity was a playful **snowboard relay**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Aurora Frostholm handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+Nobody had nominated her for the parade lead. **Aurora Frostholm** had.
 
-Then, naturally, things got wobbly.
+"Dottie?" said the parade committee chairperson, Aldric the beaver, peering at Aurora's nomination form. "The supply donkey?"
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"The creature who knows every inch of Palm Pass," said Aurora, "has never once missed a delivery in four winters, and is kind to every single creature she meets along her route, including the difficult ones and the ones who forget to say thank you."
 
-Teddy and Tilda attempted synchronized snow-angels in their boots and accidentally made what looked like two giant pancakes.
+"The parade lead is ceremonial," said Aldric. "Usually we choose—"
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Dottie Donkey took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Triumphal Entry — Matthew 21**.
+"Someone important-looking?" said Aurora.
 
-"Wait," Dottie Donkey said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Someone prominent," said Aldric. "Someone with a certain—"
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"Dottie," said Aurora. "Final answer."
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Aurora Frostholm called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+---
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+Dottie found out about the nomination on a Tuesday.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+She found out because Pip Starling came running up the supply path to tell her, out of breath, with the quality of someone who has exciting news and cannot contain it.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Gentle leadership**.
+"You're leading the Palm Pass Parade," said Pip.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Dottie stopped. She set down the supply sled she was pulling. She looked at Pip.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"That doesn't seem right," said Dottie.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"Aurora nominated you. The committee agreed."
 
-As stars brightened overhead, Dottie Donkey looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"They usually choose someone much more—" Dottie gestured broadly in the direction of spectacular.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"More flashy?" said Pip.
 
-No one promised that part, but everyone smiled.
+"I was going to say prominent."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Aurora said you were the right choice." Pip looked at her with the clear eyes of someone who found this obvious. "You know the whole route. You've been on every path in the pass. You'll lead it correctly."
 
+"A parade isn't about correct," said Dottie. "It's about—" she tried to think of the word "—grand."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"Maybe this year it's about kind," said Pip.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+---
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Dottie Donkey slowed beside Aurora Frostholm and smiled. "The old stories are still alive," Dottie Donkey said. "They just wear snow boots now." Aurora Frostholm laughed softly. "And sometimes a helmet with a pom-pom."
+On the day of the parade, Dottie led the procession through Palm Pass at a steady, unhurried pace.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+She did not gallop. She did not perform. She moved along the route the way she always moved — paying attention, checking the path, making way for the smallest members of the procession to stay comfortable, stopping once when she noticed a young snow hare at the side of the path who'd been jostled out of position, and waiting while someone helped the hare find a better spot.
+
+The crowd on either side of Palm Pass cheered. Not the roaring cheer of championship events — something gentler, warmer, more sustained.
+
+Aurora walked beside her partway through.
+
+"Why are they cheering?" Dottie asked, genuinely puzzled. "I'm not doing anything extraordinary."
+
+"You're doing it exactly right," said Aurora. "That's rarer than you'd think."
+
+"I'm just walking the path I always walk."
+
+"Yes," said Aurora. "But you're walking it in front of everyone, and everyone can see how you do it. And the way you do it is — it's the right way to go through Frostpeak Valley." She paused. "Some creatures lead by being the most magnificent thing in the room. You lead by showing what it actually looks like to be good."
+
+Dottie considered this for several steps.
+
+"The small hare," she said. "Who got jostled."
+
+"Yes."
+
+"Someone needed to wait. So I waited."
+
+"Yes," said Aurora. "That's the part."
+
+The procession came through the far end of Palm Pass as the afternoon light turned the snow gold, and the whole valley felt, for the length of the walk, exactly like it was supposed to — warm and attended to and led with care by someone who'd been learning the route for four winters without ever knowing she was practicing for this.
+
+Dottie returned to the supply route the next morning. Third delivery of the day, first good snow of the week, same paths she'd always taken. She said hello to everyone she passed, which was also what she'd always done.
+
+It is possible to lead by being exactly and genuinely yourself. Not louder, not grander — just that. Just yourself, done well.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +108,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 70: The Little Donkey Snow Parade**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +120,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Little Donkey Snow Parade in Frostpeak Valley, Palm Pass, with Dottie Donkey and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Little Donkey Snow Parade at Palm Pass, featuring Dottie Donkey in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a snowboard relay; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for parade run in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Triumphal Entry — Matthew 21; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Triumphal Entry — Matthew 21; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Palm Pass as friends gather for a snowboard relay; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Palm Pass as characters gather for parade run; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Triumphal Entry — Matthew 21, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Triumphal Entry — Matthew 21, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

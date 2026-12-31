@@ -8,64 +8,147 @@
 
 ## Opening Wink
 
-Tonight the snow fell in slow swirls, like the sky was carefully sprinkling powdered sugar over every rooftop in Frostpeak Valley.
+*Revision Pass 3 Spark:* One frog had somehow gotten inside Finnegan's helmet before anyone noticed, and now everyone was taking this more seriously.
+
+Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby. Frostpeak did NOT have a rule for frog invasions, because frog invasions had never happened before, and the valley was doing its best.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Halfpipe Hollow** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Finnegan Flipsworth tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+It started with seventeen frogs in the halfpipe.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Nobody knew where they came from. One morning the halfpipe was empty and beautiful, its curved walls perfectly groomed and gleaming, and the next morning **Finnegan Flipsworth** arrived for his dawn training session to find seventeen green frogs sitting along the top lip of the pipe, blinking at him with the patient, slightly smug expression of creatures who know they have made an excellent choice of location.
 
-Tonight's valley activity was a playful **snowboard relay**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Phineas Frog handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+"Oh no," said Finnegan.
 
-Then, naturally, things got wobbly.
+"Bwaaap," said the frogs, which seemed to mean yes.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+He tried to shoo them. They hopped in a circle and came back.
 
-Teddy and Tilda attempted synchronized snow-angels in their boots and accidentally made what looked like two giant pancakes.
+He tried to tempt them with snacks. They ate the snacks and stayed.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Finnegan Flipsworth took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **The Plagues (soft retelling) — Exodus 7–12**.
+He got Barnaby to try, because Barnaby had a gift with animals. Barnaby tried for twenty minutes and reported back that the frogs were "unmoved, possibly philosophical, and seemed to have a spokesperson."
 
-"Wait," Finnegan Flipsworth said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+The spokesperson was a large frog named **Phineas**, who sat exactly in the center of the halfpipe lip and regarded everyone who approached with the calm of a creature who has made peace with its choices.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"Phineas," said Barnaby, sitting across from him. "What would make you leave?"
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Phineas Frog called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"Bwaaap," said Phineas.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"I don't know what that means," said Barnaby.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"I think it means 'no,'" said Finnegan.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Let go of stubbornness**.
+"Or 'ask me nicely,'" said Barnaby.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"Or 'I am the frog now,'" said Piper, who had arrived and was looking at the situation with the intense expression of someone who had not had enough coffee yet.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+The next morning there were thirty-one frogs.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+The halfpipe was officially closed.
 
-As stars brightened overhead, Finnegan Flipsworth looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+---
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+The frogs spread.
 
-No one promised that part, but everyone smiled.
+By Day Three, there were frogs in Halfpipe Hollow, frogs on the practice slope, frogs sitting on every bench of the Warming Hut's outdoor section. One frog had gotten inside Finnegan's helmet while it was hanging up in the gear room. Finnegan had not checked before putting it on. This was not his best morning.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"There was a FROG," he announced at breakfast.
 
+"We know," said everyone.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"INSIDE. MY HELMET."
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"Where were you for the last three days?" said Piper.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Finnegan Flipsworth slowed beside Phineas Frog and smiled. "The old stories are still alive," Finnegan Flipsworth said. "They just wear snow boots now." Phineas Frog laughed softly. "And sometimes a helmet with a pom-pom."
+By Day Five, the frogs were in the equipment room, in the boot dryers, lined up along the window ledges of the Warming Hut as if waiting for a show. The gear room smelled definitively of pond.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+A formal meeting was called.
+
+"We need them gone," said Piper.
+
+"We need them gone," agreed Bjorn.
+
+"They seem happy here," said Cleo, who had been sketching them and was experiencing some complicated feelings about the situation.
+
+"Cleo."
+
+"I'm just saying. From an artistic perspective—"
+
+"*Cleo.*"
+
+"Gone," said Cleo. "Yes. They should go."
+
+The trouble was that nobody was sure how to make them go. You couldn't ski them away. You couldn't shoo them away. You couldn't tempt them away. Phineas the spokesman frog sat in his position of honor and blinked at all delegations with complete serenity.
+
+It was Willa who finally said the thing everyone was thinking but hadn't said yet.
+
+"Do they belong to anyone?"
+
+A silence.
+
+"What do you mean?" said Piper.
+
+"Frogs this organized — seventeen of them appearing all at once, a spokesperson, they're *staying* somewhere specific — these are not random frogs. These are frogs with a home. Do they belong to someone who's holding onto something they should let go of?"
+
+Another silence.
+
+Finnegan squinted. "You think someone in the valley is... frog-cursed?"
+
+"I think," said Willa carefully, "that sometimes things pile up in ways that ask us to change."
+
+---
+
+The answer came from an unlikely direction.
+
+**Old Ramses Reindeer**, who ran the equipment rental booth and was notoriously the most stubborn creature in Frostpeak Valley, had been insisting for three seasons that he had a monopoly on snowboard rental in the entire south section of the mountain. This was not true — Herschel had documentation to the contrary — but Ramses maintained his position with the tenacity of a reindeer who had decided something and would not be un-deciding it.
+
+The south section had been without proper rental services because no one could build a new booth while Ramses's claim was unresolved.
+
+On Day Six of the frog invasion, Willa went to see Ramses.
+
+She sat across from him at his booth and looked at him steadily with her small, serious eyes. "Ramses. The frogs started appearing the same week you filed the exclusion claim."
+
+Ramses harrumphed. "Coincidence."
+
+"There are frogs in Finnegan's helmet."
+
+"That is also a coincidence."
+
+"There are forty-three frogs in Halfpipe Hollow."
+
+Ramses was quiet.
+
+"If you released the claim," Willa said, "everyone could build the booth that the south section needs. Travelers are having to walk an extra mile for rentals. Cubs can't get to equipment. Families are giving up and going home."
+
+Ramses looked at his rental booth. He looked at his paperwork. He looked at Willa.
+
+"Fine," he said. He said it the way large stubborn things say things when they've been waiting for permission to soften. "Fine. I'll withdraw it."
+
+He signed the form. He slid it across the counter.
+
+Willa took it, said "thank you," and left.
+
+The next morning, the halfpipe was empty.
+
+Every single frog: gone. Vanished in the night like a dream of a dream of a pond.
+
+Finnegan arrived for his training session, stared at the empty halfpipe for a long time, and said: "I don't think I'll ever understand this valley."
+
+Piper stood beside him, looking at the clean, frog-free halfpipe. "Did you check your helmet?"
+
+He checked his helmet. It was empty.
+
+"We're good," he said. "We're completely good."
+
+He launched himself down the pipe. The valley was quiet. The frogs were gone. The south-section rental booth opened three weeks later, and the line of grateful travelers wrapped twice around the lodge.
+
+And Phineas — wherever he was — presumably blinked with satisfaction.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +160,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 30: Frogs on the Halfpipe**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +172,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Frogs on the Halfpipe in Frostpeak Valley, Halfpipe Hollow, with Finnegan Flipsworth and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Frogs on the Halfpipe at Halfpipe Hollow, featuring Finnegan Flipsworth in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a snowboard relay; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for jump-ski festival in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by The Plagues (soft retelling) — Exodus 7–12; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by The Plagues (soft retelling) — Exodus 7–12; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Halfpipe Hollow as friends gather for a snowboard relay; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Halfpipe Hollow as characters gather for jump-ski festival; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from The Plagues (soft retelling) — Exodus 7–12, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from The Plagues (soft retelling) — Exodus 7–12, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

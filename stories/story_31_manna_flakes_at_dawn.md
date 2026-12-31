@@ -8,64 +8,123 @@
 
 ## Opening Wink
 
-The moon wore a silver halo, the cocoa kettles hissed cheerfully, and somewhere in the dark a seal clapped for absolutely no reason.
+*Revision Pass 3 Spark:* The flakes tasted different to each creature — Finnegan tasted fish crackers, Cleo tasted something like cinnamon warmth, and nobody asked Magnus what his tasted like because he was crying a little.
+
+Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing. The manna flakes only appeared once. They only needed to.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Dawn Flats** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Tovi Ptarmigan tightened a scarf, looked up at the sparkling moon frost, and grinned like tonight might be the best story-night yet.
+The storm had trapped them for three days.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+It had come in from the north with no warning and no apology, a wall of white that turned Dawn Flats into a blank, directionless white room. **Tovi Ptarmigan** — a calm, round bird who ran the Flats Trail supply depot — had sent out the emergency signal the moment visibility dropped: three short flare-bursts, which in Frostpeak meant *come to me, I have shelter, do not ski in this.*
 
-Tonight's valley activity was a playful **cross-country challenge**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Barnaby Beaksworth handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+By the end of the first day, fourteen creatures had found their way to the depot and piled in: penguins, a polar bear family, two snow foxes, **Barnaby Beaksworth** (who had been on a delivery run and had fortunately been carrying his full supply cart), and Tovi herself, who had stocked the depot carefully at the start of winter and was now doing rapid mental mathematics.
 
-Then, naturally, things got wobbly.
+The mathematics were not encouraging.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"We have," Tovi said, looking at the shelves, "enough for two more days. Three if we're careful."
 
-Finnegan announced a brilliant plan, forgot the middle of the plan, then improvised a finale involving three cones and a fish cracker.
+"How long might the storm last?" asked the larger of the two snow foxes.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Tovi Ptarmigan took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Manna in the Wilderness — Exodus 16**.
+Tovi looked out the frosted window at the absolute whiteness. "Unknown. This type of system can run four days. Or seven."
 
-"Wait," Tovi Ptarmigan said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+A quiet settled over the depot. Not panic — the creatures of Frostpeak were good at not panicking — but a particular kind of quiet that meant everyone was doing their own version of Tovi's mathematics.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"Barnaby has the supply cart," said a young polar bear cub.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Barnaby Beaksworth called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"I do," said Barnaby. "It's already in the count. We're sharing everything equally."
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"What if we—" started Finnegan, who had also made it to the depot and was now wedged between a flour sack and a set of trail markers.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"If you say we should ration extra for the fast skiers," said Piper, "I will personally—"
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Daily trust**.
+"I was going to say we should probably eat the fish crackers first because they'll go stale fastest."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"Oh," said Piper. "That's actually smart."
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"I have occasional smart moments," said Finnegan, with dignity.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+They ate carefully on day three. They ate more carefully on day four. On the morning of day five, Tovi looked at the remaining supplies and said, quietly, so only Barnaby heard: "We'll be very short tomorrow."
 
-As stars brightened overhead, Tovi Ptarmigan looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"I know," Barnaby said.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"I packed for emergencies but not for a week."
 
-No one promised that part, but everyone smiled.
+"I know."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Are you worried?" she asked.
 
+Barnaby thought about this. "Yes," he said honestly. "But I'm also — I don't know how to explain it. I feel like we'll have what we need, even if I can't see exactly how yet."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Tovi looked at him sideways. "That's either faith or delusion."
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"Sometimes," said Barnaby, "those are two words for the same sunrise."
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Tovi Ptarmigan slowed beside Barnaby Beaksworth and smiled. "The old stories are still alive," Tovi Ptarmigan said. "They just wear snow boots now." Barnaby Beaksworth laughed softly. "And sometimes a helmet with a pom-pom."
+---
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+On the morning of the sixth day, **Cleo** woke up first.
+
+She went to the window and scraped a circle of frost away to see through it, expecting more white — the same featureless wall of storm — and stopped.
+
+The storm had broken.
+
+The sky was that particular shade of pale gold that only happens in the first minutes of dawn, before the sun has fully committed to being up. Dawn Flats lay perfectly still beneath it, freshly blanketed in untouched snow.
+
+And across the surface of the snow, catching the early light, were flakes.
+
+Not snowflakes — the snow had stopped. Something else. Pale, translucent, scattered across the Flats in a thin layer, catching the light like tiny prisms. They lay on top of the snow the way frost sometimes does — delicately, deliberately.
+
+"Cleo?" said Barnaby, coming to look.
+
+They woke everyone up.
+
+The whole group stood at the depot door and looked at the Flats in the golden dawn light.
+
+"What is it?" said Tovi.
+
+"I don't know," said Cleo.
+
+Barnaby walked out first, crouched down, and touched the nearest flake. It was real — solid, slight, with a faint warmth that didn't make sense in the cold. He tasted it.
+
+His eyes went wide.
+
+"Fish," he said. "It tastes — it's like the best sardine I've ever had, but lighter. Like a sardine got made into a cloud."
+
+Finnegan ran out and tasted one. He made the face of someone being surprised by an important flavor. "Mine tastes like fish crackers. The fancy kind."
+
+Cleo tasted one and went very still. "Mine tastes like warmth," she said. "Like sunlight on snow. Like the feeling of finishing a drawing and it's exactly right."
+
+Tovi tasted one and sat down in the snow. "It tastes like the first season I ran this depot and everything went well. Like proof that I was in the right place."
+
+Magnus, who had emerged last and grumpily, tasted one and said nothing for a long moment.
+
+Then, very quietly, so the cubs wouldn't hear: "It tastes like home."
+
+---
+
+They gathered what they needed. They couldn't stockpile — Barnaby tried to collect extra and they dissolved before he made it inside, as though they could only be used in the moment. But there were enough. They ate. They were full. And when the sun fully rose over Dawn Flats, the flakes were gone, leaving only unblemished snow and the memory of an impossible breakfast.
+
+The path home was clear. By midday, they were back in the valley.
+
+That evening, in the Warming Hut, everyone had a different story about what the flakes had tasted like, and every version was different, and every version was right.
+
+"It gave everyone what they needed," said Willa, listening. "Not what they had saved. Not what they could store. Just enough for the day."
+
+"Every day?" said one of the fox cubs.
+
+"I think," said Willa, "that if you're ever in Dawn Flats again and you need them, you'll find them."
+
+"How do you know?"
+
+Willa smiled. "Because that's what they were made for."
+
+Outside, the aurora bloomed over Frostpeak Valley, green and bright, and somewhere at the depot, Tovi restocked her shelves for next time — carefully, faithfully, and with a little more trust than before that the mathematics of need and provision are sometimes calculated differently than they appear.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +136,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 31: Manna Flakes at Dawn**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +148,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Manna Flakes at Dawn in Frostpeak Valley, Dawn Flats, with Tovi Ptarmigan and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Manna Flakes at Dawn at Dawn Flats, featuring Tovi Ptarmigan in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a cross-country challenge; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for snowshoe breakfast run in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Manna in the Wilderness — Exodus 16; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Manna in the Wilderness — Exodus 16; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Dawn Flats as friends gather for a cross-country challenge; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Dawn Flats as characters gather for snowshoe breakfast run; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Manna in the Wilderness — Exodus 16, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Manna in the Wilderness — Exodus 16, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

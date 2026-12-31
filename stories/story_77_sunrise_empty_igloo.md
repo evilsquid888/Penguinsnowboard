@@ -8,64 +8,73 @@
 
 ## Opening Wink
 
-If bedtime had a sound, it would be this: ski edges whispering on powder, distant laughter, and one happy narwhal doing dramatic twirls.
+If moonbeams had mittens, this would be the night they came out to clap for the valley.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Garden Igloo** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Risa Rabbit tightened a scarf, looked up at the gold-and-violet sunset haze, and grinned like tonight might be the best story-night yet.
+**Risa Rabbit** ran to the Garden Igloo before the sun was fully up.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+She had been there three days before, when the igloo had been occupied — when it had been warm inside and full of the presence of the creature who had been her teacher and her friend. Three days ago the valley had felt like a different place: heavy, and dark, and full of a grief she did not quite know how to carry.
 
-Tonight's valley activity was a playful **hockey passing drill**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Piper Paddlefoot handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+**Piper Paddlefoot** had run beside her, both of them hurrying through the early-morning blue, through the spruce grove and down the hill and around the curve of the path, because someone had said *come see, come see* in the particular voice of something important.
 
-Then, naturally, things got wobbly.
+The igloo was empty.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+Not abandoned-empty — not broken or disturbed. Just empty in the way a shell is empty: completely and purposefully, as if whatever had been inside had not left but had *departed*, which is different. The lamp was still burning. The sleeping blanket was folded.
 
-Captain Prism the narwhal surfaced through a lake-hole, bowed to nobody in particular, and declared, 'Proceed with heroic snack-energy!'
+Risa stood in the doorway and looked at the folded blanket.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Risa Rabbit took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Resurrection — John 20**.
+She did not understand yet. She understood that he had been there, and that whatever had been wrong was no longer wrong in the way she'd thought it was, and that the grief she'd been carrying had a crack in it through which something entirely unexpected was beginning to come in.
 
-"Wait," Risa Rabbit said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"He's not here," said Piper.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"No," said Risa.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Piper Paddlefoot called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"Where—"
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"I don't know. But — Piper — look at the lamp. Look at the blanket."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+Piper looked. She understood, slowly, what Risa was understanding: that whoever had folded the blanket had folded it with care. That someone in a hurry doesn't fold a blanket. That a folded blanket is a message: *I was here, I am whole, I left in order, I am not gone in the way you feared.*
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Hope returns**.
+---
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+They went home. They did not know what to say, or to whom. They sat with the not-yet-knowing for a while, which is something humans and animals both have to do when they encounter something larger than their current understanding.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+And then — later that day, as the sun came fully up and the valley went about its ordinary morning work — there were sightings.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+Not dramatic ones. Just: Cleo, sketching at the lake, who said quietly that she had felt, while working, as if someone was looking over her shoulder in the warm way a good teacher stands behind you. Not a ghost, not a frightening thing — just *presence*, familiar and kind.
 
-As stars brightened overhead, Risa Rabbit looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+And Bjorn, at the Warming Hut, who said he had been sitting alone at the corner table when the particular quality of the light shifted and he'd felt, very briefly but absolutely certainly, as if someone had sat down across from him and was glad he was there.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+And Pete Penguin, who had been carrying his shame from the Rink Gate mistake for days, who said that he had been standing at the water's edge at dawn and heard his name called — not loudly, just his name — in a voice he recognized, and had felt, through the shame, something that was the precise shape of forgiveness.
 
-No one promised that part, but everyone smiled.
+---
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+**Risa** went back to the Garden Igloo that evening and sat beside it in the snow for a while.
 
+The lamp inside was still burning. She had been back three times and it was always burning. She didn't think it would go out.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+She thought about the folded blanket. She thought about the crack in the grief and what was coming through it.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"He came back," she said quietly to Piper, who was there beside her.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Risa Rabbit slowed beside Piper Paddlefoot and smiled. "The old stories are still alive," Risa Rabbit said. "They just wear snow boots now." Piper Paddlefoot laughed softly. "And sometimes a helmet with a pom-pom."
+"Yes," said Piper.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"Not in the way I expected."
+
+"Hope never comes back the way you expect. It comes back in the way that fits the shape of the world as it actually is, not as you pictured it." Piper paused. "Which is better, usually. Even when it's surprising."
+
+The lamp burned on in the Garden Igloo. The stars came out one by one over the valley. The night was cold and completely full.
+
+Hope returns. It keeps its own timing, and it does not go out.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +86,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 77: Sunrise at the Empty Igloo**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +98,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Sunrise at the Empty Igloo in Frostpeak Valley, Garden Igloo, with Risa Rabbit and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Sunrise at the Empty Igloo at Garden Igloo, featuring Risa Rabbit in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a hockey passing drill; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for dawn sprint ski in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Resurrection — John 20; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Resurrection — John 20; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Garden Igloo as friends gather for a hockey passing drill; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Garden Igloo as characters gather for dawn sprint ski; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Resurrection — John 20, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Resurrection — John 20, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

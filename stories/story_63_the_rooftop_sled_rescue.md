@@ -8,64 +8,157 @@
 
 ## Opening Wink
 
-The valley lights glowed amber and soft, and the mountain wind sounded almost like a lullaby humming through pine trees.
+Sometimes the bravest thing you can do on a snowy night is not ride a mountain -- it's carry a friend up one.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Roofline Village** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Rory Reindeer tightened a scarf, looked up at the playful crosswind, and grinned like tonight might be the best story-night yet.
+The trouble started with a patch of black ice and a very surprised reindeer.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Rory Reindeer had been trotting along the path to Herschel's Warming Hut -- the big one near Roofline Village with the stone chimney and the door that stuck -- when his left front hoof hit a slick of ice hidden under fresh powder. His legs went four different directions. He heard a *crack* that turned out to be his favorite ski pole snapping clean in half, and then he was on the ground, his right rear leg twisted under him at an angle that made his stomach flip.
 
-Tonight's valley activity was a playful **biathlon loop**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Finnegan Flipsworth handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+"Ow," Rory said to nobody in particular. "Ow, ow, *ow*."
 
-Then, naturally, things got wobbly.
+He tried to stand. His leg screamed at him. He tried again. Nope. He lay back in the snow, breathing hard, the cold seeping through his fur.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+That was when Finnegan Flipsworth found him.
 
-Nibbles and Splash tried to judge the event with tiny scorecards that were mostly doodles of fish wearing helmets.
+Finnegan had been doing what Finnegan usually did on a Thursday evening -- bouncing down the ridge trail at twice the recommended speed, his red-and-gold scarf streaming behind him like a tiny flame. He nearly rockhopped right over Rory before he noticed the lump in the snow.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Rory Reindeer took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Friends Lower a Man Through Roof — Mark 2**.
+"Rory?" Finnegan skidded to a stop, spraying powder everywhere. "What are you doing down there?"
 
-"Wait," Rory Reindeer said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Interpretive dance," Rory said through gritted teeth. "What does it *look* like?"
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+Finnegan crouched. His wild eyebrows knitted together, which was the Finnegan version of deep concern. "Can you walk?"
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Finnegan Flipsworth called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"If I could walk, I wouldn't be making snow angels against my will."
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"Right. Okay. Don't move." Finnegan stood up. "I'm getting help."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+He was gone before Rory could point out that *not moving* was very much the only option.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Friends who carry each other**.
+Finnegan tore through Roofline Village like a small feathery comet. He found Piper Paddlefoot waxing her snowboard outside the gear shed. "Piper! Rory's hurt on the ridge trail. He can't walk. We have to get him to the warming hut."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Piper dropped her wax brick immediately. "How bad?"
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"Bad enough that he made a joke, which means he's trying not to cry."
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+Piper nodded. She knew exactly what that meant. "Get Barnaby and Willa. I'll grab sleds."
 
-As stars brightened overhead, Rory Reindeer looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+Seven minutes later, the four of them stood in a circle on the ridge trail while Rory looked up at them with an expression that was equal parts grateful and embarrassed.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"You really don't have to --"
 
-No one promised that part, but everyone smiled.
+"Shush," said Willa Wobble, already inspecting his leg with her small, careful flippers. "It's not broken, but it's badly twisted. He needs to be warm, and he needs to stay off it."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"The warming hut is just down there." Barnaby pointed. Through the trees, they could see the amber glow of Herschel's big stone chimney, smoke puffing from the top like a friendly dragon breathing in its sleep.
 
+"Perfect," Piper said. "Let's get him on the sled."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+They eased Rory onto the widest toboggan, padding it with scarves and Barnaby's emergency blanket (Barnaby always carried an emergency blanket and an emergency sandwich; tonight both proved critical). The four friends pulled and pushed the sled down the slope, navigating between pine trees, Finnegan calling out directions that were only sometimes accurate.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"Left! No, my left! No, *actual* left! The one with the tree!"
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Rory Reindeer slowed beside Finnegan Flipsworth and smiled. "The old stories are still alive," Rory Reindeer said. "They just wear snow boots now." Finnegan Flipsworth laughed softly. "And sometimes a helmet with a pom-pom."
+"Finnegan, there are trees on BOTH sides," Piper said.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"Then go between them! Slide into it!"
+
+They made it to the warming hut in one piece, which felt like a miracle. But when Piper grabbed the door handle and pulled, it didn't budge. She pulled harder. Nothing.
+
+"It's frozen shut," she said.
+
+Barnaby tried. He threw his whole chinstrap-penguin body weight against it. The door didn't even rattle.
+
+"The ice storm last night," Willa said. "The whole frame must be sealed. It happens when the temperature drops that fast."
+
+Rory, shivering on the sled, pulled the blanket tighter. "Guys, it's okay. You can just leave me out here. I'll be fine. Probably."
+
+"We are absolutely not leaving you out here," Finnegan said, sounding offended by the very idea.
+
+"The windows?" Piper tried every window. Frozen solid, every one.
+
+The four friends stood in the snow, breath puffing in silver clouds, staring at the locked-up warming hut with its cheerful smoke and its glowing windows and its absolutely useless door. Inside, they could see the fireplace blazing, the blankets stacked on the bench, Herschel's cocoa pot sitting on the stove. Everything Rory needed, sealed behind ice.
+
+Willa looked up. Way up.
+
+"The roof hatch," she said.
+
+Everyone followed her gaze. There, on the sloped roof of the warming hut, was the ventilation hatch -- a square panel that Herschel used in summer to let out heat. It was above the main room, directly over the big braided rug in front of the fireplace.
+
+"That's... on the *roof*," Barnaby said.
+
+"And Rory can't climb," Piper said.
+
+"No," Willa agreed. "But we can. And we have sleds. And ropes."
+
+The plan came together the way Frostpeak plans always did -- half engineering, half chaos, and entirely fueled by stubbornness.
+
+Piper scaled the pine tree next to the hut and leaped to the roof, landing with the sure-footed confidence of a penguin who had never met a slope she didn't like. Finnegan followed, slipping twice and grabbing the chimney once, but making it. Willa, the lightest, scrambled up a snowdrift that had piled against the back wall and rolled herself onto the eaves. Barnaby stayed below with Rory.
+
+On the roof, the three penguins pried open the hatch. Warm air rushed out, smelling of pine smoke and cinnamon, and Finnegan nearly fell in from sheer longing.
+
+"Focus," Piper said, grabbing his scarf.
+
+They lashed two sleds together with their scarves and Willa's emergency rope (Willa also carried emergency supplies, though hers tended toward rope, bandages, and a very tiny first-aid book). The result was a wobbly but surprisingly sturdy platform -- a sled stretcher.
+
+"Barnaby!" Piper called down. "Get him on the stretcher!"
+
+Below, Barnaby helped Rory roll onto the sled platform. "This is the most ridiculous thing that's ever happened to me," Rory said.
+
+"The night is young," Barnaby replied cheerfully, tucking the blanket around him.
+
+"Ready?" Piper called.
+
+"Ready!" Barnaby called back.
+
+The three penguins on the roof hauled on the rope. The sled stretcher rose off the ground, swaying gently, Rory gripping the sides with all four hooves. He rose past the window, where he caught a glimpse of the cocoa pot and thought, *almost there*. He rose past the eaves, where a little icicle broke off and bonked him on the nose.
+
+"Sorry!" Finnegan squeaked.
+
+Higher. Higher. The rope creaked. Piper's flippers burned. Willa wedged her tiny feet against the chimney base for leverage. Finnegan pulled with every ounce of rockhopper determination he had, making a face so scrunched it looked like he was trying to sneeze and lift a boulder at the same time.
+
+The sled cleared the hatch.
+
+"Swing him in!" Willa commanded.
+
+They guided the stretcher through the opening, and Rory descended gently -- well, mostly gently; there was one bump against the hatch frame and a small *oof* -- into the warming hut. He landed on the braided rug in front of the fireplace with a soft *whump*.
+
+Warmth. Glorious, bone-deep, toe-tingling warmth. Rory lay on the rug and felt the fire's heat soak into his fur, and his eyes went blurry with something that wasn't just from the smoke.
+
+The three penguins dropped through the hatch after him, one by one -- Piper graceful, Willa careful, Finnegan in a tumbling heap that ended with him sitting in the kindling box. Barnaby came last, hauled up on the rope by the other three, arriving on the rug like a very dignified penguin-shaped package.
+
+Willa wrapped Rory's leg with bandages from her kit. Barnaby put the cocoa pot on to heat. Piper stacked extra blankets around Rory until he looked like a reindeer burrito. Finnegan tried to help and mostly knocked things over, but his enthusiasm was its own kind of medicine.
+
+When the cocoa was ready, they sat in a circle around the fire -- four penguins and one very loved reindeer -- and Rory held his mug in both hooves and said, very quietly, "You came through the *roof* for me."
+
+"Well," Finnegan said, "the door was locked."
+
+"You could have gone home. You could have said it was too hard."
+
+Piper shook her head. "That was never an option."
+
+"Not even slightly," Willa agreed.
+
+Barnaby just handed him the emergency sandwich and said, "Eat. You look cold."
+
+Rory took a bite. It was peanut butter and honey, slightly squished, and it was the best sandwich he had ever tasted in his entire life.
+
+Outside, the snow fell soft and steady, filling in their tracks, covering the place where Rory had fallen, smoothing the world into something clean and new. Inside, the fire crackled, the cocoa steamed, and four friends sat with the one they'd carried, not because it was easy, not because anyone asked them to, but because that is simply what friends *do*.
+
+"Finnegan?" Rory murmured, his eyes getting heavy.
+
+"Yeah?"
+
+"Next time, maybe check the door *before* you climb the roof."
+
+Finnegan grinned. "Where's the fun in that?"
+
+They laughed. The fire popped. The snow kept falling. And every creature in that warm little hut slept safe and sound, knowing that no door -- frozen or otherwise -- could ever stop the kind of friends who would climb a roof for you.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +170,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 63: The Rooftop Sled Rescue**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +182,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Rooftop Sled Rescue in Frostpeak Valley, Roofline Village, with Rory Reindeer and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Rooftop Sled Rescue at Roofline Village, featuring Rory Reindeer in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a biathlon loop; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for rescue sled rig in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Friends Lower a Man Through Roof — Mark 2; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Friends Lower a Man Through Roof — Mark 2; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Roofline Village as friends gather for a biathlon loop; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Roofline Village as characters gather for rescue sled rig; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Friends Lower a Man Through Roof — Mark 2, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Friends Lower a Man Through Roof — Mark 2, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

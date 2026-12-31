@@ -8,64 +8,63 @@
 
 ## Opening Wink
 
-Tonight the snow fell in slow swirls, like the sky was carefully sprinkling powdered sugar over every rooftop in Frostpeak Valley.
+Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Stadium Loop** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Hebe Heron tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+**Hebe Heron** could not see the crowd during the Stadium Loop, but she could hear them.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+The Stadium Loop was an unusual race: the course wound through a natural stone amphitheater on the valley's east slope, where the stone walls caught sound and amplified it in every direction. When you were running the course, you could hear the crowd constantly but see them only at the start and finish — the middle sections ran through carved passages in the stone where the sound came from everywhere and nowhere at once.
 
-Tonight's valley activity was a playful **snowboard relay**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Bjorn Bigpaws handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+Hebe was a tall grey heron with long legs and exceptional cross-country form, and she was running the Stadium Loop in the third most difficult thing she had done in her athletic life. The first was finishing her qualifying season after a bad knee. The second was returning to competition at all. The third was this race, which required things from her she wasn't sure she had.
 
-Then, naturally, things got wobbly.
+At kilometer four, in the stone passages where the sound carried from every direction, she began to hear individual voices.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+Not voices she could see. Just voices — people she'd trained with, creatures from the valley's history of racing that she'd studied, her old coach's specific way of saying *keep the hips forward* when she was flagging. She didn't know if they were real or memory or something the stone walls were doing with sound. She kept moving.
 
-Teddy and Tilda attempted synchronized snow-angels in their boots and accidentally made what looked like two giant pancakes.
+**Bjorn Bigpaws** was at kilometer eight — the last visible section before the final stone passage — and he was one of the loudest things Hebe had ever heard.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Hebe Heron took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Hebrews 12**.
+"HEBE," Bjorn announced to the entire valley, "YOU TRAINED FOR THIS. YOU HAVE BEEN TRAINING FOR SEVEN MONTHS. YOUR FORM IS EXCELLENT. THE LAST KILOMETER IS STRAIGHT AND YOU ARE VERY GOOD AT STRAIGHT."
 
-"Wait," Hebe Heron said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+Hebe ran past him. She was grinning.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+At kilometer nine, in the second stone passage, the amplified voices were very loud — the whole crowd, somewhere above and behind, all their voices mixed together and bounced off ancient stone until they arrived from every direction at once, surrounding her.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Bjorn Bigpaws called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+She did not feel alone.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+This was the unexpected part. She had expected the stadium loop to feel lonely — the stone passages isolated you from visual contact with anyone, and she had run the training circuits practicing what to do when it was just her and the course. But in the actual race, with the crowd above and around and the sound amplified and bounced, it felt the opposite of lonely. It felt like running surrounded.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+She thought about Bjorn at kilometer eight. She thought about her old coach's voice, which had stayed with her through seven months of training. She thought about every creature she'd run beside, trained with, learned from. They were all there somehow — not in person, but in her form, in her habit, in the muscle memory of seven months.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Encouragement**.
+A cloud of witnesses, she thought. Everyone who had ever run before her, and everyone who was watching now.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+She came out of the final passage into the stadium end, where the full crowd was visible at last — two hundred creatures lining the finish corridor, the Kingfisher Choir hitting something triumphant, Finnegan somewhere near the front making a spectacular amount of noise.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+She ran the last hundred meters with her whole heart.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+She crossed the finish line and stopped and stood and let the noise come over her. Bjorn arrived with a blanket. Barnaby arrived with soup. The crowd arrived with itself, warm and present and loud.
 
-As stars brightened overhead, Hebe Heron looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"The stone passages," she said to Bjorn, when she'd caught her breath.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"What about them?"
 
-No one promised that part, but everyone smiled.
+"You can hear the crowd everywhere. The whole time. Even when you can't see anyone."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Good acoustics," said Bjorn.
 
+"It felt like—" she tried to find the right word "—like running surrounded. Like everyone who ever cheered for anyone was cheering for me."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Bjorn thought about this. "Maybe they were," he said.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Encouragement that has been given before doesn't disappear. It echoes. You can hear it when the walls are right.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Hebe Heron slowed beside Bjorn Bigpaws and smiled. "The old stories are still alive," Hebe Heron said. "They just wear snow boots now." Bjorn Bigpaws laughed softly. "And sometimes a helmet with a pom-pom."
-
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +76,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 90: Cloud of Snowy Witnesses**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +88,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Cloud of Snowy Witnesses in Frostpeak Valley, Stadium Loop, with Hebe Heron and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Cloud of Snowy Witnesses at Stadium Loop, featuring Hebe Heron in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a snowboard relay; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for stadium lap in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Hebrews 12; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Hebrews 12; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Stadium Loop as friends gather for a snowboard relay; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Stadium Loop as characters gather for stadium lap; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Hebrews 12, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Hebrews 12, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

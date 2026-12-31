@@ -8,64 +8,77 @@
 
 ## Opening Wink
 
-Tonight the snow fell in slow swirls, like the sky was carefully sprinkling powdered sugar over every rooftop in Frostpeak Valley.
+Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **White Mountain Hall** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Wendy Weasel tightened a scarf, looked up at the gold-and-violet sunset haze, and grinned like tonight might be the best story-night yet.
+**Barnaby Beaksworth** had been planning the White Mountain Hall banquet for three weeks, and things were not going according to plan.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+The banquet was the valley's midwinter celebration — a lavish feast at the Hall, the most beautiful venue in Frostpeak, with a long table that could seat sixty and an open invitation to the whole community. Every year the guest list was drawn up, invitations sent, preparations made.
 
-Tonight's valley activity was a playful **ice-dance parade**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Barnaby Beaksworth handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+This year, half the invited guests had sent regrets.
 
-Then, naturally, things got wobbly.
+Not with bad reason — the year had been a busy one and several families had other commitments, and some creatures had travel conflicts, and one notable family had sent a very apologetic note explaining that their sled had broken down. But by three days before the event, Barnaby was looking at a full feast prepared for sixty and a confirmed guest list of thirty.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+**Wendy Weasel** had been helping him organize. She was a small, quick weasel with excellent logistics instincts and the ability to pivot faster than almost anyone in the valley.
 
-Teddy and Tilda attempted synchronized snow-angels in their boots and accidentally made what looked like two giant pancakes.
+"We have sixty places set," said Barnaby. He said it as a fact, not a complaint, because Barnaby did not complain.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Wendy Weasel took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Wedding Banquet — Matthew 22**.
+"We have thirty confirmed," said Wendy.
 
-"Wait," Wendy Weasel said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Yes."
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"And thirty empty seats."
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Barnaby Beaksworth called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"Yes."
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"And soup for sixty."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"And soup for sixty," said Barnaby. "Also the bread. And the roasted vegetables. And the three desserts."
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Everyone invited**.
+Wendy looked at him. "What do you want to do?"
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Barnaby thought for about five seconds, which was longer than he usually needed.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"Fill the seats," he said.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+---
 
-As stars brightened overhead, Wendy Weasel looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+They went out with invitations.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+Not written invitations — there wasn't time. They went in person, through the valley, and they invited everyone they could find. Creatures who hadn't been included in the original guest list because they were newer to the valley or hadn't been thought of or had been considered perhaps unlikely to come. The Valley East community. Wida Wren, who never expected to be invited to the big events. The young narwhal's family, who had just arrived and didn't yet know many creatures. The Nestling Flock, all seventeen of them. Matty Mink from the checkpoint booth, who almost said no until Wendy said *Barnaby specifically wants you there*.
 
-No one promised that part, but everyone smiled.
+By the time the Hall opened that evening, fifty-eight seats were filled.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+The table was extraordinary. Barnaby's soup was the best version he'd ever made, which happened when he was cooking for creatures he genuinely wanted to feed. The bread was warm. The desserts were distributed generously. The Kingfisher Choir sang, and the Valley East musicians joined them, and the result was considerably better than last year.
 
+Wendy Weasel sat at the far end of the table between Wida Wren and Matty Mink, and at some point she looked down the length of the table at sixty creatures eating together — old residents, new arrivals, the formal guest list and the additions, all of them present and fed and warm — and felt the specific satisfaction of a plan that went wrong in a way that ended up being better.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"Was this the plan?" Matty Mink asked her, somewhere between the soup and the bread.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"The plan was different," said Wendy. "This is better."
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Wendy Weasel slowed beside Barnaby Beaksworth and smiled. "The old stories are still alive," Wendy Weasel said. "They just wear snow boots now." Barnaby Beaksworth laughed softly. "And sometimes a helmet with a pom-pom."
+"Better how?"
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+Wendy thought about the empty seats, and the going out, and the filling of them with everyone they could find.
+
+"More real," she said. "The first guest list was the expected people. This is the whole valley."
+
+Matty looked at the table. He looked at Wida beside him, who was laughing at something Pip Starling had said. He looked at Barnaby, moving through the room with quiet joy, making sure every cup was full.
+
+"Someone wanted all of us here," he said.
+
+"Yes," said Wendy. "He always did."
+
+The feast was abundant, and everyone was there, and the warm glow of the Hall lasted until very late. Everyone invited. Everyone fed.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +90,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 95: Wedding Feast on White Mountain**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +102,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Wedding Feast on White Mountain in Frostpeak Valley, White Mountain Hall, with Wendy Weasel and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Wedding Feast on White Mountain at White Mountain Hall, featuring Wendy Weasel in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a ice-dance parade; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for banquet glide in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Wedding Banquet — Matthew 22; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Wedding Banquet — Matthew 22; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, White Mountain Hall as friends gather for a ice-dance parade; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to White Mountain Hall as characters gather for banquet glide; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Wedding Banquet — Matthew 22, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Wedding Banquet — Matthew 22, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

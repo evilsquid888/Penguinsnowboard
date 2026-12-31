@@ -8,64 +8,113 @@
 
 ## Opening Wink
 
-It was one of those glittering nights when mittens went missing, friends found them anyway, and everything felt possible.
+If moonbeams had mittens, this would be the night they came out to clap for the valley.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Lift Line Ridge** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Kingfisher Choir tightened a scarf, looked up at the sparkling moon frost, and grinned like tonight might be the best story-night yet.
+The Chairlift Singalong was **Barnaby Beaksworth's** idea, which meant it was simultaneously wonderful and slightly chaotic from the very beginning.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+The concept was simple: as riders rode the chairlift up Lift Line Ridge, the Kingfisher Choir — seven brightly colored kingfishers who lived in the valley's spruce grove and had very strong opinions about harmony — would be stationed at intervals along the lift line, each perched on a wooden platform installed specially for the event. As your chair passed each platform, the kingfisher there would start a different song, and you were encouraged — not required, *encouraged* — to sing along.
 
-Tonight's valley activity was a playful **figure-skating showcase**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Barnaby Beaksworth handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+"It will be a moving musical experience," said Barnaby. "Literally moving. Because of the chairs."
 
-Then, naturally, things got wobbly.
+"What if people don't want to sing?" said Nora.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"Then they hum," said Barnaby. "Or they listen. The point is the music meets you wherever you are."
 
-Herschel the Walrus claimed he was only there for safety oversight, but everyone noticed the safety oversight looked exactly like a cocoa cart.
+---
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Kingfisher Choir took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Psalms**.
+The first rider up the lift on the morning of the Singalong was **Magnus Meltsworth**, the large polar bear, and he was in a mood.
 
-"Wait," Kingfisher Choir said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+Not a bad mood exactly — more of a grey mood. The kind that sits on your shoulders like wet snow. He'd been inside for three days during the storm, he'd run out of reading material, and the cabin had felt very small.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+He settled into his chair. The lift began to move.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Barnaby Beaksworth called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+At the first platform, **Twill** the kingfisher — bright cerulean blue, tiny, with an expression of extreme professionalism — opened her beak and sang something in a minor key. Low and patient, like a river under ice. A song for the grey days.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+Magnus's eyebrows, which had been doing their furrowed thing, shifted slightly.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+He did not sing. But he listened.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Praise in every mood**.
+At the second platform, **Crispin** was singing something completely different — quick and bright and silly, with a verse about a goose who fell into a snowbank and came out wearing the snowbank as a hat. Three riders in the chairs ahead of Magnus were already laughing.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+At the third platform, **Melodia** sang something that sounded like the feeling of the first warm day in spring — hopeful and reaching upward, the musical equivalent of a crocus pushing through frozen ground.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+By the fourth platform, Magnus had stopped frowning.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+By the fifth, he was humming. Quietly, to himself, barely audible. But humming.
 
-As stars brightened overhead, Kingfisher Choir looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+---
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+The chaos started — predictably — with **Finnegan Flipsworth**.
 
-No one promised that part, but everyone smiled.
+Finnegan arrived at the lift line bursting with energy, as Finnegan always did, and he was loaded for sound: he had learned all seven of the Kingfisher Choir's songs in advance (he'd asked them to teach him, and they had, regretfully, agreed) and he was planning to sing every single one simultaneously, or at least as simultaneously as one creature could manage.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"I'll blend them," he explained to his chairlift seatmate, an elderly narwhal named Beryl who had simply wanted a quiet ride.
 
+"That's not how harmony works," said Beryl.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"I've reinvented harmony," said Finnegan.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+What happened next was that Finnegan, upon passing the first platform, began singing Twill's minor-key song but also trying to remember the silly goose verse from Crispin's song at the same time, which resulted in a minor-key song about a goose falling into a snowbank in a way that seemed somehow both sad and hilarious.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Kingfisher Choir slowed beside Barnaby Beaksworth and smiled. "The old stories are still alive," Kingfisher Choir said. "They just wear snow boots now." Barnaby Beaksworth laughed softly. "And sometimes a helmet with a pom-pom."
+"That's actually good," said Beryl, despite herself.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+Finnegan immediately fell off his side of the chair trying to bow.
+
+The chair lurched. The safety bar held. Beryl held the safety bar with both flippers.
+
+"SORRY, BERYL. I'M FINE. THE MUSIC LIVES ON."
+
+---
+
+Midway through the morning, **Barnaby** rode up himself.
+
+He had been too busy organizing to take a turn earlier, and now he sat in the slowly moving chair with his feet dangling and his ears open, and the valley spread below him in its full winter magnificence — white bowls and dark pines and the smoke from the Warming Hut and the ribbon of the lift line climbing toward the ridge — and the Kingfisher Choir's songs came to him one by one as he moved through them.
+
+The grey song. The silly song. The hopeful song. A fourth one he hadn't heard yet, which turned out to be almost wordless, just pure sound, the musical shape of gratitude. A fifth that was quick and brave. A sixth that was tender. And at the very top, where **Sable** the oldest kingfisher sat on the highest platform, a song that seemed to hold all the others inside it somehow — the grey and the silly and the hopeful and the grateful — all at once.
+
+Barnaby got off at the top and stood in the snow for a moment.
+
+A praise, he thought, for every mood. Not just the happy ones. All of them. The grey ones too. The silly ones especially.
+
+He thought of Magnus humming on the lift.
+
+He thought of Finnegan nearly falling off the chair.
+
+He thought of Beryl, who had come for a quiet ride and gotten quite a different experience and had nonetheless been seen humming the goose verse on her second trip up.
+
+A song for wherever you are.
+
+That, thought Barnaby, was the whole point.
+
+He had his cocoa thermos ready. He poured a cup, watched the chairlift carry creatures up through the music, and felt — quietly, simply — that this had been exactly the right idea.
+
+---
+
+"Slide into it!" shouted someone from the crowd, and that was all the invitation anybody needed.
+
+But just as the event began, a surprise problem showed up. A marker flag vanished, a route felt confusing, and Finnegan announced three different plans at once. The valley got noisy in the way only excited animals can—half cheering, half panicking, and fully dramatic.
+
+That was when the old story came to mind: **Psalms**.
+
+Instead of forcing a quick fix, the crew slowed down and chose the heart of the story. They listened. They shared. They told the truth. They helped the smallest riders first. Bjorn steadied the line, Willa checked details, Barnaby passed emergency fish crackers, and Cleo spotted beauty even in the mess.
+
+Soon the mood changed. What felt like chaos became teamwork. Skis carved clean arcs, snowboards sprayed sparkling powder, and even the seals kept rhythm with their flippers like tiny Olympic judges.
+
+By sundown, the challenge was solved and everyone learned the same cozy lesson: **Praise in every mood**.
+
+Under the aurora, the friends sat in a circle of warm lantern light. Somebody yawned. Somebody else yawned louder. Then they all laughed, tucked scarves around their necks, and promised to keep practicing kindness on and off the slopes.
+
+"Tomorrow," said Barnaby, lifting a cocoa mug, "we do it again—only with fewer accidental faceplants."
+
+No one promised that part.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +126,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 49: The Psalm-Song Lift**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +138,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Psalm-Song Lift in Frostpeak Valley, Lift Line Ridge, with Kingfisher Choir and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Psalm-Song Lift at Lift Line Ridge, featuring Kingfisher Choir in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a figure-skating showcase; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for chairlift singalong in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Psalms; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Psalms; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Lift Line Ridge as friends gather for a figure-skating showcase; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Lift Line Ridge as characters gather for chairlift singalong; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Psalms, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Psalms, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

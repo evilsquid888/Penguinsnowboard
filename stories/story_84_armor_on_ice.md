@@ -8,64 +8,91 @@
 
 ## Opening Wink
 
-It was one of those glittering nights when mittens went missing, friends found them anyway, and everything felt possible.
+Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Defense Dome** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Arma Arctic-Hare tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+**Arma Arctic-Hare** came to **Magnus Meltsworth** with a question, and it was the best kind of question: a real one.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+She was preparing for the Defense Dome ice hockey trials — the annual tryouts for the valley's competitive team — and she was scared. Not of failing the drills, which she'd practiced until she could do them without thinking. Not of the ice or the speed or the physical demands, which she was ready for. She was scared of the voices.
 
-Tonight's valley activity was a playful **ski slalom**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Magnus Meltsworth handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+Not real voices. The inner ones. The ones that said *you're not good enough* and *you'll choke at the key moment* and *everyone is watching* and *you don't belong here* in the particular tone that has nothing to do with reality and everything to do with fear.
 
-Then, naturally, things got wobbly.
+Magnus had been Arma's coach for two winters. He had also, famously, spent a hard season when his own inner voices had gotten very loud — the one documented in Ari Arctic-Fox's lake concerts, which most of the valley knew about because most of the valley had eventually heard the story. He had come through it. He was known for coming through it.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"The voices aren't going away," he told her, in the direct way he told all things. "They don't. You're going to have them during the tryouts. That's just true."
 
-Herschel the Walrus claimed he was only there for safety oversight, but everyone noticed the safety oversight looked exactly like a cocoa cart.
+"That's not very reassuring," said Arma.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Arma Arctic-Hare took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Armor of God — Ephesians 6**.
+"I'm getting there," said Magnus. "The voices aren't going away. But you can be armored against them. Not by silencing them — by being more prepared than they are."
 
-"Wait," Arma Arctic-Hare said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+He showed her what he meant.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+---
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Magnus Meltsworth called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+Over the next two weeks, they worked on what Magnus called the **armor**: not gear, not drills, but habits of mind that held firm when the voices got loud.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+Truth first. Every morning, Arma said three things out loud that were true: *I have worked hard. I know these drills. I have earned my place in this tryout.* Not because they made the doubt disappear, but because truth spoken aloud is sturdier than truth only thought.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+Steadiness under pressure. They practiced the drills at the Defense Dome under every condition Magnus could create — noise, distraction, deliberately timed bad moments when he would make a loud noise just as she was executing a technique. She learned to keep her form when she was rattled, which is different from never being rattled.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Inner strength**.
+Knowing what she stood for. "Why do you play?" Magnus asked her once, two days before the tryouts.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"Because I love it," said Arma.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"Not to be on the team?"
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"That too. But underneath that — I love it. The ice, the movement, the team around me, the way a good play feels when everything connects." She paused. "The voices never talk about that. They talk about failing. They don't mention that I love the thing."
 
-As stars brightened overhead, Arma Arctic-Hare looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"Remember that," said Magnus. "When they start — remember why you're there."
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+---
 
-No one promised that part, but everyone smiled.
+The tryouts at Defense Dome were loud, cold, and highly observed.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+Arma's inner voices were present. They were exactly as she'd expected: loud, specific, personal. *Your turn is late. That pass was weak. Everyone saw.*
 
+She heard them. She kept moving.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Truth: I have worked hard. I know these drills.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Steadiness: Keep the form. Don't react to the noise.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Arma Arctic-Hare slowed beside Magnus Meltsworth and smiled. "The old stories are still alive," Arma Arctic-Hare said. "They just wear snow boots now." Magnus Meltsworth laughed softly. "And sometimes a helmet with a pom-pom."
+Purpose: I love this. I am here because I love this.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+The voices were present through the whole tryout. They did not prevent her from doing anything. She was posted to the team that evening.
+
+---
+
+Magnus met her after, with the quiet satisfaction of someone who had known she was ready and was glad to be right.
+
+"The voices?" he said.
+
+"Loud," said Arma. "The whole time."
+
+"But?"
+
+"I was armored," she said. It sounded simple. It had not been simple. But there it was.
+
+Magnus nodded. "Keep the armor on even when it's not tryout season," he said. "The voices don't take breaks."
+
+"Do they get quieter?"
+
+He thought about it honestly. "Some of them. The ones that are just about inexperience go quieter as you get more experience. The ones that are about fear—" he paused "—those stay around. But you get better at being armored."
+
+Arma pulled on her jacket. "Thank you," she said.
+
+"Good season," said Magnus. "You're ready for it."
+
+She was. Inner strength isn't the absence of difficult voices. It's being more prepared than they are.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +104,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 84: Armor on Ice**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +116,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Armor on Ice in Frostpeak Valley, Defense Dome, with Arma Arctic-Hare and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Armor on Ice at Defense Dome, featuring Arma Arctic-Hare in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a ski slalom; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for hockey defense drills in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Armor of God — Ephesians 6; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Armor of God — Ephesians 6; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Defense Dome as friends gather for a ski slalom; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Defense Dome as characters gather for hockey defense drills; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Armor of God — Ephesians 6, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Armor of God — Ephesians 6, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

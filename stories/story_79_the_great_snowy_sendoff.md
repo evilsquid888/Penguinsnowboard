@@ -8,64 +8,85 @@
 
 ## Opening Wink
 
-It was one of those glittering nights when mittens went missing, friends found them anyway, and everything felt possible.
+Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Trailhead Peak** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Comet Crane tightened a scarf, looked up at the sparkling moon frost, and grinned like tonight might be the best story-night yet.
+**Comet Crane** was leaving Frostpeak Valley at the end of the season, and nobody was quite ready.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+She had been here for seven winters. In that time she had become the valley's most respected snowboard coach, the creature who had taught everyone from Willa Wobble's first carves to Finnegan's increasingly improbable but somehow successful trick variations to Pip Starling's junior competition prep. She knew the mountain the way a musician knows a beloved instrument — every run, every quirk, every condition that made it sing.
 
-Tonight's valley activity was a playful **figure-skating showcase**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Aurora Frostholm handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+She was going north. There was a settlement there, newer than Frostpeak, with young riders and no coaches and snow conditions that everyone agreed were excellent but nobody was fully using. She had been asked to come. She had thought about it all season. She had said yes.
 
-Then, naturally, things got wobbly.
+**Aurora Frostholm** had been the one who encouraged her to go.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"The valley can find another coach," Aurora had said. "That settlement can't find another you."
 
-Herschel the Walrus claimed he was only there for safety oversight, but everyone noticed the safety oversight looked exactly like a cocoa cart.
+"I've been here seven winters," said Comet. "Everything I know is here."
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Comet Crane took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Great Commission — Matthew 28:18–20**.
+"Everything you know is *in you*," Aurora corrected gently. "That's the point of knowing things. They go where you go."
 
-"Wait," Comet Crane said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+---
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+The send-off at Trailhead Peak happened on the last Sunday before she left.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Aurora Frostholm called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+Not a small send-off. The whole valley came — because Comet was a person who had given seven winters to this place, and the valley knew how to honor that. There were lanterns on the trailhead posts. Barnaby had made a traveling pack of food for the journey. The Kingfisher Choir sang something warm and unhurried. The Nestling Flock, who had learned their rhythm-skating from Comet, gave her a joint handmade card with their footprints on it, which she folded very carefully and put in her jacket's inside pocket.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+Comet stood at the trailhead and looked out at the assembled faces and felt the fullness of seven winters in her chest.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"Go everywhere," said Aurora.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Share good news**.
+"I'll come back," said Comet.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"Come back *and* go everywhere. Both."
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+Finnegan was sniffling. He was not pretending he wasn't. "COMET," he announced, loudly and emotionally, "YOU TAUGHT ME THE HALF-INVERTED THING AND I HAVE A LOT OF FEELINGS ABOUT THAT."
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"I know," said Comet. "You're very good at it."
 
-As stars brightened overhead, Comet Crane looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"THANK YOU."
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"Finnegan."
 
-No one promised that part, but everyone smiled.
+"YES?"
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Stop doing it for fun on the beginner slopes. Safety."
 
+"UNDERSTOOD. MOSTLY."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+She skied the first section of the trailhead run one last time — not fast, not demonstratively, just clean and present, the way she always skied — and at the bottom of the first section she took the fork that led north, the one that went up and over the pass to the other side of the range.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+The valley watched her go.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Comet Crane slowed beside Aurora Frostholm and smiled. "The old stories are still alive," Comet Crane said. "They just wear snow boots now." Aurora Frostholm laughed softly. "And sometimes a helmet with a pom-pom."
+At the top of the pass she stopped and looked back for a moment — the whole bowl of Frostpeak spread below her, the dots of her friends at the trailhead, the lanterns just beginning to glow as the light shifted. She raised a wing. Probably too far to see. But she raised it anyway.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+---
+
+A week later, the first message arrived: a short note with a pressed juniper sprig, from the settlement up north. *Arrived safely. Eleven young riders who've never had a coach. First session tomorrow. Wish me luck.*
+
+**Aurora** read it aloud at the Warming Hut.
+
+"She didn't ask us to wish her luck," said Bjorn. "She said wish me luck."
+
+"There's a difference?" said Pip.
+
+"She asked," said Bjorn. "She let us be part of it."
+
+He raised his cocoa mug. Everyone raised theirs.
+
+"Good luck, Comet," said Aurora.
+
+The valley drank cocoa and thought about the settlement up north, where eleven young riders were about to learn what good coaching looked like, which is to say what it looked like to be taught by someone who fully believed the good thing was worth passing on.
+
+Share what you know. Go where you're needed. Come back if you can. The good news is the kind that doesn't run out when you give it away — it multiplies.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +98,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 79: The Great Snowy Send-Off**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +110,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Great Snowy Send-Off in Frostpeak Valley, Trailhead Peak, with Comet Crane and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Great Snowy Send-Off at Trailhead Peak, featuring Comet Crane in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a figure-skating showcase; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for relay dispatch in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Great Commission — Matthew 28:18–20; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Great Commission — Matthew 28:18–20; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Trailhead Peak as friends gather for a figure-skating showcase; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Trailhead Peak as characters gather for relay dispatch; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Great Commission — Matthew 28:18–20, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Great Commission — Matthew 28:18–20, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

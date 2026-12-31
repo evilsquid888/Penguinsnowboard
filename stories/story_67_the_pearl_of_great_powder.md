@@ -8,64 +8,73 @@
 
 ## Opening Wink
 
-If bedtime had a sound, it would be this: ski edges whispering on powder, distant laughter, and one happy narwhal doing dramatic twirls.
+Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Market Square** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Pearla Penguin tightened a scarf, looked up at the sparkling moon frost, and grinned like tonight might be the best story-night yet.
+**Pearla Penguin** had been searching for the perfect powder run for three seasons.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+She was a penguin with a collector's soul — specific, thorough, and deeply particular. Most creatures in Frostpeak Valley looked for good snow when they rode; Pearla looked for *perfect* snow — the specific combination of temperature, depth, texture, and slope angle that produced what old riders called "pearl powder": weightless, uniform, so responsive under the board that you almost didn't feel the mountain, just the movement.
 
-Tonight's valley activity was a playful **hockey passing drill**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Cleo Coldwater handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+She'd found close to it three times. She'd written them all down in a little book with illustrations. But each time there was something: the angle was slightly off, or the run ended too soon, or the temperature changed after the first two laps and the consistency went ordinary.
 
-Then, naturally, things got wobbly.
+She found it on the last Tuesday of February, on an unmarked stretch of the north face above Market Square.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+She almost didn't go that way. She was headed somewhere else, took a wrong turn in the morning fog, and came down a line she'd never skied before — and the snow was *exactly* right. Every element, simultaneously, perfectly calibrated. She did four laps before she could bring herself to stop, and by the fourth one she was crying slightly, which was embarrassing but also just honest.
 
-Captain Prism the narwhal surfaced through a lake-hole, bowed to nobody in particular, and declared, 'Proceed with heroic snack-energy!'
+She went to the valley's Market Square gear exchange — the big twice-yearly event where riders traded and sold equipment — with a specific purpose.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Pearla Penguin took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Pearl of Great Price — Matthew 13:45–46**.
+**Cleo Coldwater** found her there, sitting in the middle of the exchange with a look of calculation on her face and her entire collection of specialty equipment laid out around her: the competition board she'd spent two seasons saving for, the set of handmade poles from the eastern craftsman, the racing suit she'd only worn twice, the altitude goggles with the rose tint.
 
-"Wait," Pearla Penguin said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"What are you doing?" said Cleo.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"Trading," said Pearla. "All of it."
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Cleo Coldwater called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"For what?"
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"There's a parcel of the north face above this square. Small — about twenty meters wide, accessible from the unmarked traverse. The valley holds it in a scenic reserve but doesn't actively maintain it." Pearla looked at her equipment spread on the snow. "You can purchase the maintenance rights and usage designation from the valley fund. It costs a specific amount."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"The amount of all your equipment."
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Choosing what matters most**.
+"About that, yes."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Cleo sat down. "Pearla. Your competition board—"
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"I can get another board. They make more boards. They don't make more of *that* snow." Pearla met Cleo's eyes. "I found the pearl powder. Real pearl powder — all five conditions at once. I'm not going to discover it and then leave it unsecured."
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"What does the maintenance designation do?"
 
-As stars brightened overhead, Pearla Penguin looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"Gives me the right to keep the access clear and the surface conditions managed. And to decide who knows about it." She paused. "I'll tell people. But carefully. The right people, at the right times."
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+Cleo looked at the equipment, then at the north face above them, then at Pearla.
 
-No one promised that part, but everyone smiled.
+"You've thought about this," she said.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Since Tuesday morning."
 
+"And you're sure."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"I skied it four times," said Pearla, "and cried on the last one. Yes. I'm sure."
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+She sold the equipment across the course of the morning — the board first, to a young snow leopard who needed a first good board and would use it well; the poles to a racer who'd broken hers last week; the racing suit to the Nestling Flock's Pip Starling, who lit up when she tried it on. Each piece went to someone who needed it. By afternoon, the collection was gone.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Pearla Penguin slowed beside Cleo Coldwater and smiled. "The old stories are still alive," Pearla Penguin said. "They just wear snow boots now." Cleo Coldwater laughed softly. "And sometimes a helmet with a pom-pom."
+She took the accumulated proceeds to the valley fund, filled out the paperwork, and walked home with nothing but her everyday board, her everyday poles, and the maintenance rights to twenty meters of the most perfect snow in the mountain.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+Cleo walked with her.
+
+"How do you feel?" said Cleo.
+
+"Lighter," said Pearla, which was true in more ways than one. "And correctly placed."
+
+Some things are worth having so much that you'll trade everything else to secure them. The art is knowing which things those are.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +86,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 67: The Pearl of Great Powder**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +98,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Pearl of Great Powder in Frostpeak Valley, Market Square, with Pearla Penguin and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Pearl of Great Powder at Market Square, featuring Pearla Penguin in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a hockey passing drill; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for gear swap slalom in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Pearl of Great Price — Matthew 13:45–46; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Pearl of Great Price — Matthew 13:45–46; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Market Square as friends gather for a hockey passing drill; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Market Square as characters gather for gear swap slalom; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Pearl of Great Price — Matthew 13:45–46, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Pearl of Great Price — Matthew 13:45–46, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

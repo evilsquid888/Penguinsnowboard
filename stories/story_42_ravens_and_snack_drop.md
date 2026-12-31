@@ -8,64 +8,115 @@
 
 ## Opening Wink
 
-If bedtime had a sound, it would be this: ski edges whispering on powder, distant laughter, and one happy narwhal doing dramatic twirls.
+*Revision Pass 3 Spark:* Nibbles and Splash were the most dramatic delivery service in Frostpeak Valley, and they were fully aware of this.
+
+Eli Elk had been alone on Raven Ridge for six days, and nobody was supposed to know where he was, and somehow the ravens knew anyway. The ravens always know.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Raven Ridge** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Eli Elk tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+**Eli Elk** had gone to Raven Ridge to be alone.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Not in the sad way — just in the necessary way. He was a large, quiet elk who needed space between himself and the world sometimes, the way a fire needs air. He had been going to Raven Ridge in the deep-cold weeks every winter since he'd come to Frostpeak Valley: setting up his small camp by the frozen stream, skiing the empty backcountry trails, reading his books by lamplight. No company, no conversation, no obligations.
 
-Tonight's valley activity was a playful **curling scramble**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Nibbles & Splash handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+This year, though, the deep cold had arrived before Eli had finished his preparations, and he'd set off with a lighter pack than intended. By day three, his food supply was significantly lower than it should be. By day five, he was eating very small portions and trying not to think about it. By day six, he stood in his camp in the bright cold morning and looked at his remaining supplies and accepted that he had a problem.
 
-Then, naturally, things got wobbly.
+He couldn't turn back early — the trail was iced over in a way that would be dangerous to ski alone without his full energy. He couldn't make it to the valley on reduced rations without risking something. And nobody knew exactly where he was, because Eli always went alone and nobody thought to track his route.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+He made his small breakfast with great care and sat on his camp stool and looked at the mountain around him.
 
-Captain Prism the narwhal surfaced through a lake-hole, bowed to nobody in particular, and declared, 'Proceed with heroic snack-energy!'
+The ravens came on the afternoon of the sixth day.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Eli Elk took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Elijah Fed by Ravens — 1 Kings 17**.
+There were two of them — large ones, glossy black, with the particular confident quality of ravens who have been places. They landed on a pine branch about ten feet from Eli's camp and looked at him.
 
-"Wait," Eli Elk said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Hello," said Eli.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+The ravens looked at each other.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Nibbles & Splash called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+Then — in a scene Eli would describe to every creature in Frostpeak Valley for years afterward with declining hopes of being believed — they flew away, came back twenty minutes later, and *dropped things*.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+The first raven dropped a wrapped parcel of dried fish. It landed in the snow two feet from Eli's camp stove with a heavy, purposeful thump.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+The second raven dropped a small package of pressed grain cakes wrapped in bark cloth.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Provision in lonely seasons**.
+Then they flew away.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Eli stared at the snow.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+He looked up at the sky.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+He looked at the parcel.
 
-As stars brightened overhead, Eli Elk looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+He opened it. The fish was dried and well-preserved, enough for three or four meals. The grain cakes were dense and sweet and still slightly warm.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"How," said Eli to the empty sky.
 
-No one promised that part, but everyone smiled.
+The sky did not elaborate.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+He ate. He felt better. He went to bed full and warm.
 
+---
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+The next morning they came again.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+The same two ravens, same confident bearing, same purposeful drops: a paper cone of dried berries and something in a small clay pot with a fitted lid that turned out to be soup — *actual soup*, still warm, which should have been impossible but was absolutely real. He ate it sitting in the snow with his back against a pine tree and it tasted exactly like the soup Barnaby Beaksworth made at the Warming Hut.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Eli Elk slowed beside Nibbles & Splash and smiled. "The old stories are still alive," Eli Elk said. "They just wear snow boots now." Nibbles & Splash laughed softly. "And sometimes a helmet with a pom-pom."
+Which is how it began to make sense.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+When Eli returned to the valley four days later, well-fed and genuinely puzzled, he found **Nibbles and Splash** — the seal siblings who were known throughout Frostpeak for their slapstick grace and occasional unexpected wisdom — sitting at the Warming Hut in an attitude of exaggerated innocence.
+
+"Nibbles," said Eli. "Splash. Do you know anything about ravens delivering food to Raven Ridge?"
+
+Nibbles looked at the ceiling.
+
+Splash studied her flippers with great interest.
+
+"The ravens on Raven Ridge sometimes carry things for us," Nibbles said carefully. "When we ask them nicely. They are very cooperative ravens."
+
+"You trained the ravens."
+
+"We have a *relationship* with the ravens."
+
+"How did you know I needed food?"
+
+"We know everyone's usual routes," said Splash, still studying her flippers. "When your route hadn't changed after day five and we know you pack light, we thought you might appreciate some company in a non-present form."
+
+Eli stood in the doorway and looked at the two seals.
+
+"The soup tasted like Barnaby's soup," he said.
+
+"Barnaby made the soup," said Nibbles. "He also did not ask too many questions. He just made the soup."
+
+"And the ravens—"
+
+"Love dried fish," said Nibbles. "We have an understanding."
+
+Eli sat down. He was not entirely sure what to feel, which was unusual for an elk who always knew what to feel.
+
+"You helped me," he said, "without asking, without announcement, from a distance, using ravens as intermediaries."
+
+"Yes," said Splash.
+
+"Why?"
+
+The two seals looked at each other with the expression they always had when the answer seemed obvious.
+
+"Because you were alone and we knew you needed something," said Nibbles, "and sometimes provision comes from exactly the direction you weren't looking."
+
+Eli was quiet for a long moment.
+
+"Thank you," he said. And he meant it in the way you mean something when it has landed somewhere very deep.
+
+"Next time," said Splash, "you could pack heavier."
+
+"I know," said Eli. "I also know the ravens now. So."
+
+He smiled. Nibbles and Splash clapped their flippers — once, together, like a tiny applause — and Barnaby appeared with three mugs of soup and not a single question, which was exactly right.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +128,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 42: Ravens and the Snack Drop**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +140,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Ravens and the Snack Drop in Frostpeak Valley, Raven Ridge, with Eli Elk and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Ravens and the Snack Drop at Raven Ridge, featuring Eli Elk in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a curling scramble; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for backcountry ski camp in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Elijah Fed by Ravens — 1 Kings 17; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Elijah Fed by Ravens — 1 Kings 17; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Raven Ridge as friends gather for a curling scramble; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Raven Ridge as characters gather for backcountry ski camp; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Elijah Fed by Ravens — 1 Kings 17, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Elijah Fed by Ravens — 1 Kings 17, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

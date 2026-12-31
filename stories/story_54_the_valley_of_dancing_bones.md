@@ -8,64 +8,79 @@
 
 ## Opening Wink
 
-It was one of those glittering nights when mittens went missing, friends found them anyway, and everything felt possible.
+Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Rattle Valley** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Zeke Finch tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+**Rattle Valley** had not been skied in four years.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+It had been, once, one of the finest runs in the whole of Frostpeak — a long, sweeping descent through a narrow canyon carved by an ancient glacier, with excellent powder and a view at the bottom that made you stop and stand and breathe for a minute whether you meant to or not. Old creatures in the valley still talked about Rattle Valley the way you talk about a song you can't quite remember but know was beautiful.
 
-Tonight's valley activity was a playful **ski slalom**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Cleo Coldwater handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+Four years ago, a drainage problem had turned the lower run into ice flats — fast and dangerous — and the season after that, the course markers had been damaged in a late storm and not replaced, and the season after *that* the access path had been overgrown, and somewhere in all of those seasons the run had slipped from *deferred* into *forgotten*, which is a harder place to come back from.
 
-Then, naturally, things got wobbly.
+**Zeke Finch** was a small green finch who had a very specific relationship with Rattle Valley: he had learned to ski there, on his very first winter in Frostpeak, before the problems started. His first successful carve had happened on the second curve down. He could still close his eyes and feel it — the shift of weight, the board responding, the canyon walls going past in a blur of white.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+He thought about Rattle Valley the way you think about something you've lost that nobody else seems to miss.
 
-Herschel the Walrus claimed he was only there for safety oversight, but everyone noticed the safety oversight looked exactly like a cocoa cart.
+The dream came on a Tuesday.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Zeke Finch took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Valley of Dry Bones — Ezekiel 37**.
+It was the kind of dream that's hard to shake — vivid and full of detail and somehow more real-feeling than most waking things. He was standing in Rattle Valley, but it was empty. Not abandoned-empty. Just *waiting*-empty, the way a cleared table is empty before a meal. And something in the dream said: *Speak to it. Tell it to come back.* And in the dream, Zeke did — he called out to the empty valley and the snow shifted and the markers reappeared and the course reformed under a clean sky.
 
-"Wait," Zeke Finch said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+He woke up at four in the morning convinced it was possible.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+He called **Cleo Coldwater** at a reasonable hour and told her about the dream.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Cleo Coldwater called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"Interesting," said Cleo. She got out her sketchbook.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"I know it sounds—"
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"No, it doesn't," said Cleo. "Rattle Valley was wonderful. Everyone's just forgotten to do anything about it." She paused. "What would it actually take?"
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Hope for dry places**.
+They worked it out over a week of mornings at the Warming Hut. The drainage problem needed two days of work with the right equipment — Bjorn knew how. The course markers needed to be replaced — Barnaby had a contact in the supply valley. The access path was overgrown but passable; it needed clearing, which meant a volunteer work party. The whole thing was achievable. It was not even particularly expensive. It had just needed someone to make the list.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+---
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+The work party happened on a Saturday, eleven creatures strong.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+It was cold and a little bit physically demanding and Finnegan got his scarf caught in a drainage channel in a way that took twenty minutes to resolve and was extremely funny, and at one point Beryl the narwhal — who had insisted on coming despite the narrow path being challenging for a narwhal — became briefly stuck between two snow-laden pines and had to be guided through by Willa Wobble talking to her through the branches like an air traffic controller.
 
-As stars brightened overhead, Zeke Finch looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+("Left. More left. Your other left, Beryl. No — actually, turn completely around — that's it — now back up slowly—")
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+By afternoon, the drainage was corrected, the markers were in place, the access path was clear.
 
-No one promised that part, but everyone smiled.
+Zeke stood at the top of Rattle Valley and looked down.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+It looked like it always had. The canyon walls, the gentle first curve, the view of the valley at the bottom framed between the stone walls. Waiting.
 
+He pushed off.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+The first carve came at the second curve, the same place it always had, his weight shifting exactly right, the board reading the snow that had been sitting there for four years waiting to be useful again.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+He came out at the bottom and stopped and looked back up.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Zeke Finch slowed beside Cleo Coldwater and smiled. "The old stories are still alive," Zeke Finch said. "They just wear snow boots now." Cleo Coldwater laughed softly. "And sometimes a helmet with a pom-pom."
+Behind him, the rest of the work party came down in a loose, laughing wave — Bjorn first, then Willa, then Cleo with her sketchbook safely zipped away, then Finnegan extremely fast and loudly triumphant, then Beryl, who came down at a measured pace with complete dignity and arrived to enormous applause.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"Well," said Cleo, arriving beside Zeke and looking up at the canyon walls. "That's still a very good run."
+
+"Yes," said Zeke.
+
+"Who else needs to know about this?"
+
+He thought about everyone in the valley who'd been skiing the same routes for four years without knowing Rattle Valley was waiting.
+
+"Everyone," he said.
+
+Cleo started writing it in her sketchbook. Zeke watched the light in the canyon go gold.
+
+Places that seem finished sometimes just need someone to believe they're not.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +92,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 54: The Valley of Dancing Bones**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +104,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Valley of Dancing Bones in Frostpeak Valley, Rattle Valley, with Zeke Finch and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Valley of Dancing Bones at Rattle Valley, featuring Zeke Finch in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
-**Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a ski slalom; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+**Scene 1 — Winter Challenge Begins:**
+> Zeke Finch and Cleo Coldwater planning the Rattle Valley restoration over morning cocoa at the Warming Hut, sketchbook open with the list of repairs needed for the abandoned canyon run, cinematic wide shot.
 
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Valley of Dry Bones — Ezekiel 37; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+**Scene 2 — The Wobbly Problem:**
+> The volunteer work party tackling the overgrown Rattle Valley access path — Finnegan's scarf caught in a drainage channel, and Beryl the narwhal wedged between two snow-laden pines while Willa Wobble guides her through the branches like an air traffic controller, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
-**Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Rattle Valley as friends gather for a ski slalom; soft orchestral music, whimsical family animation.
+**Opening Sequence:**
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to the overgrown, marker-bare entrance of the forgotten Rattle Valley canyon run; Zeke Finch stands at the top looking down at what was once the finest run in the valley; whimsical orchestral music, cozy cinematic animation.
 
-**Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Valley of Dry Bones — Ezekiel 37, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+**Challenge + Heart Turn:**
+> The volunteer work party clears the abandoned Rattle Valley run — Finnegan's scarf tangled in the drainage channel, Beryl the narwhal guided through snow-laden pines by Willa's calm instructions — until the markers are back, the drainage fixed, and Zeke leads the whole laughing group down the restored canyon in a clean first run; the valley remembered, hope rewarded.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

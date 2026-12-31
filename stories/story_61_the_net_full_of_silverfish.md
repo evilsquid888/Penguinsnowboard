@@ -8,64 +8,109 @@
 
 ## Opening Wink
 
-The moon wore a silver halo, the cocoa kettles hissed cheerfully, and somewhere in the dark a seal clapped for absolutely no reason.
+If moonbeams had mittens, this would be the night they came out to clap for the valley.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Silverfish Cove** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Pete Penguin tightened a scarf, looked up at the sparkling moon frost, and grinned like tonight might be the best story-night yet.
+**Pete Penguin** had been ice fishing at Silverfish Cove since before dawn, and he had caught nothing.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+This was not, on its own, unusual — ice fishing required patience and the Silverfish Cove had lean days. But Pete had been here yesterday too, and caught nothing. And the day before, and caught almost nothing — a single small silverfish that barely counted. He had been fishing the same holes in the same spots with the same equipment he'd used for four successful seasons, and for three days in a row the fish were simply not there.
 
-Tonight's valley activity was a playful **cross-country challenge**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Bjorn Bigpaws handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+He pulled his line up and drilled another hole and lowered his line and waited.
 
-Then, naturally, things got wobbly.
+Nothing.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+He was tired. His flippers were cold in the specific way that happens after hours on ice. His back was sore. He had eaten his packed lunch already and it was only mid-afternoon. He was thinking about packing up and going home and whether this meant the silverfish had migrated early and whether that meant the whole coming season would be—
 
-Finnegan announced a brilliant plan, forgot the middle of the plan, then improvised a finale involving three cones and a fish cracker.
+"How's it going?" said **Bjorn Bigpaws**, appearing at the cove in a large orange jacket with a thermos.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Pete Penguin took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Calling the First Disciples — Luke 5**.
+"Empty," said Pete. "Nothing. All morning."
 
-"Wait," Pete Penguin said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+Bjorn sat down on a camp stool he'd brought and looked out across the cove. He had, unlike Pete, not been fishing all morning — he had been helping with an equipment delivery and had come by on his way home because he passed Silverfish Cove and had noticed Pete's tent earlier.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"You've been fishing the south end," said Bjorn.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Bjorn Bigpaws called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"I always fish the south end. That's where the silverfish are."
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"They might have moved," said Bjorn. "After the cold snap last week, the temperature stratification under the ice changes. The deep channel on the north side — I went out there in years past when the fish went quiet, and there was usually a good concentration further in."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+Pete looked at the north side of the cove. It was further than he usually went — needed a longer ski out and a longer drill hole through thicker ice.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Calling and trust**.
+"I've been fishing here all day," said Pete. "I'm tired."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"I know," said Bjorn. "Try the north side."
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"Bjorn—"
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"Just once. If it's empty, I'll carry your equipment back and you can be annoyed at me over cocoa."
 
-As stars brightened overhead, Pete Penguin looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+Pete looked at his empty hole. He looked at the north side of the cove, where the deep channel ran.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+He stood up.
 
-No one promised that part, but everyone smiled.
+"Fine," he said. "But if I drill through three feet of ice for nothing, you're buying the cocoa."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Deal," said Bjorn.
 
+---
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+The north side ice was indeed thicker — two and a half feet, which meant a full twenty minutes of drilling that Pete did grumbling, steam coming up from the work, Bjorn handing him the auger when his arms got tired.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+When the hole finally broke through, Pete lowered his line into the dark water.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Pete Penguin slowed beside Bjorn Bigpaws and smiled. "The old stories are still alive," Pete Penguin said. "They just wear snow boots now." Bjorn Bigpaws laughed softly. "And sometimes a helmet with a pom-pom."
+The line went taut almost immediately.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+Not just taut — *pulling*. Something heavy below, and then more somethings, the line jerking in a way that meant more than one fish. Pete's eyes went wide. He started pulling.
+
+The silverfish came up in a glittering cascade — not one, not three, but so many that Pete's net was straining by the time he got it up through the hole, a great silvery mass of fish catching the afternoon light, more than he'd caught in any single day in four seasons.
+
+He stared at the net.
+
+He stared at Bjorn.
+
+"How did you know?" he said.
+
+Bjorn shrugged. "I didn't know. I thought it was worth trying."
+
+"There are — there are *so many*."
+
+"There are a lot of fish," Bjorn agreed, inspecting the net with satisfaction.
+
+Pete sat back on the ice. The net of silverfish was genuinely extraordinary. His hands were shaking slightly — not from cold, from the simple shock of abundance when you'd spent all day expecting nothing.
+
+"Come on," said Bjorn, already pulling out the second net. "Let's get them all. The light won't hold long."
+
+They worked together as the afternoon went golden, Pete pulling and Bjorn managing the haul, and by the time the sun touched the ridge they had more silverfish than Pete could carry alone and Bjorn's thermos of cocoa was very welcome indeed.
+
+"I almost went home," said Pete, holding his mug.
+
+"I know. You were going to go home and tell yourself the fish were gone."
+
+"They *were* gone. From where I was looking."
+
+"Right," said Bjorn. "That's the thing about trying somewhere new." He handed Pete a fish cracker from his jacket pocket. "You trust the call and then you see what's there."
+
+Pete looked at the full nets, the extraordinary abundance sitting on the ice in the last light of the afternoon.
+
+"I would have gone home empty," he said.
+
+"You didn't," said Bjorn.
+
+Pete ate his fish cracker. He thought about the deep channel, the thick ice, the twenty minutes of drilling when he was already tired and ready to quit. He thought about saying *fine* when he mostly meant *I don't believe you but I'll try*.
+
+"Next time," said Pete, "I'll trust faster."
+
+"Next time," said Bjorn, "I'll show you the channel from the start."
+
+They loaded the sleds and skied back to the valley as the first stars appeared, Pete's sled heavy and well-stocked and himself feeling something he hadn't felt all day: the particular warmth of being genuinely glad he'd stayed.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +122,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 61: The Net Full of Silverfish**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +134,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Net Full of Silverfish in Frostpeak Valley, Silverfish Cove, with Pete Penguin and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Net Full of Silverfish at Silverfish Cove, featuring Pete Penguin in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a cross-country challenge; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for ice-fishing sprint in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Calling the First Disciples — Luke 5; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Calling the First Disciples — Luke 5; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Silverfish Cove as friends gather for a cross-country challenge; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Silverfish Cove as characters gather for ice-fishing sprint; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Calling the First Disciples — Luke 5, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Calling the First Disciples — Luke 5, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

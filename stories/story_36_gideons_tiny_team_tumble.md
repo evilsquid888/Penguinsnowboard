@@ -8,64 +8,137 @@
 
 ## Opening Wink
 
-The moon wore a silver halo, the cocoa kettles hissed cheerfully, and somewhere in the dark a seal clapped for absolutely no reason.
+*Revision Pass 3 Spark:* When Gideon said "fewer is better," nobody expected him to mean THREE, and yet here they were — three creatures, one banner, and the most improbable victory in Frostpeak Valley history.
+
+The annual Moon Basin relay was the most prestigious team race in the valley. Everyone wanted to win it. The trick was that winning it with a ridiculous small team nobody believed in turned out to be way more fun.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Moon Basin** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Gideon Goose tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+The Moon Basin Night Relay was the race everyone in Frostpeak Valley wanted to win.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+It happened every winter on the longest night — six teams of ten racers each, skiing a relay circuit around the full basin by torchlight, passing a glowing baton from paw to flipper to hoof in a long, looping chain that lit the mountain like a moving necklace of fire. The team that got all ten members around first won. Simple, grand, and deeply competitive.
 
-Tonight's valley activity was a playful **sled sprint**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Willa Wobble handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+**Gideon Goose** had been trying to enter a team for three years.
 
-Then, naturally, things got wobbly.
+Gideon was a lanky goose with overlapping skis and a slightly crooked trail pass who nevertheless had the most determined expression in Frostpeak Valley. He believed, with the conviction of someone who had been laughed at a specific number of times and planned to be proved right, that size was not the point. Strategy was the point.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"I'm registering a team of three," he announced at the Warming Hut registration table, where Herschel was signing up participants.
 
-Finnegan announced a brilliant plan, forgot the middle of the plan, then improvised a finale involving three cones and a fish cracker.
+Herschel looked up slowly. His walrus whiskers twitched. "Teams are ten racers."
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Gideon Goose took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Gideon's Small Army — Judges 7**.
+"The rules say a minimum of three."
 
-"Wait," Gideon Goose said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+Herschel checked the rule sheet. He checked it again. "They do say that," he said, in the tone of someone who had written the rules years ago and now regretted a choice.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"Team Tiny," said Gideon. "Three members. Myself, Willa Wobble, and Finnegan Flipsworth."
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Willa Wobble called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+Every head in the Warming Hut turned.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"Finnegan?" said Piper, from the corner. "You chose *Finnegan*? On purpose?"
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"Finnegan is very fast," said Gideon.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **God can use small teams**.
+"Finnegan crashed into a signpost twice this week," said Piper. "The same signpost. He came back the second time to see if the signpost had moved."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"Speed," said Gideon, "is speed."
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"And Willa?" said Bjorn. "Willa is half the size of any other racer in this event."
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+**Willa Wobble** looked up from her cocoa calmly. "The smallest step is still a step. The fastest step counts the same as any other."
 
-As stars brightened overhead, Gideon Goose looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+Bjorn blinked. He did not have a follow-up.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+The larger teams — including the defending champions, Team Powder (ten strong, all former competitive skiers) — studied the three-creature entry with varying degrees of pity and amusement. The captain of Team Powder, a broad snow leopard named Sverre, smiled with the confident patience of someone who had no doubt about the outcome.
 
-No one promised that part, but everyone smiled.
+"Good luck," said Sverre.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Thank you," said Gideon. "We will not need it, but I appreciate the thought."
 
+---
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+On the night of the race, Moon Basin was lit with two hundred torches in holders along the circuit, turning the snow gold and orange, the sky above jet black and blazing with stars. Nine teams of ten waited at the start line in bright clusters. And then, at the very end, three creatures: one lanky goose, one very small blue penguin, and one enthusiastic Rockhopper penguin with a baton that he was already spinning like a baton twirler, badly.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"Finnegan, stop spinning the baton," said Gideon.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Gideon Goose slowed beside Willa Wobble and smiled. "The old stories are still alive," Gideon Goose said. "They just wear snow boots now." Willa Wobble laughed softly. "And sometimes a helmet with a pom-pom."
+"It looks cool."
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"It looks dangerous."
+
+"It looks *fun*."
+
+"Stop."
+
+Finnegan stopped.
+
+The start horn sounded.
+
+What happened next, everyone who was there would describe differently. Team Powder went out fast and efficient, their ten racers clicking through the relay handoffs like a well-oiled machine. The other teams spread out along the circuit in overlapping waves.
+
+And Team Tiny went *first*. Gideon had put this in the strategy: start first, run the full circuit, and when you reach the handoff zone, don't stop — use the baton as a second leg marker, meaning each racer would run the full course alone and tag themselves.
+
+It was technically legal. Herschel had confirmed this, looking slightly pained.
+
+Gideon took the first circuit at an efficient, metronomic pace — he was not the fastest thing on the slope, but he was precise and he knew every curve of the circuit. He kept the baton steady. He didn't fall. When he came through the handoff zone, Willa was ready.
+
+Now — here is the thing about Willa Wobble.
+
+She was small. Very small. Her legs were short. Her board was tiny. She carved in tight, efficient arcs that the larger racers couldn't match because they were simply too big to bend the course the same way. In the stretches where the circuit curved sharply left and right through a gate sequence, Willa was through and gone before Team Powder's fourth racer had found the right angle.
+
+"Is the tiny penguin actually—" said someone in the crowd.
+
+"She is," said Bjorn.
+
+"How is she—"
+
+"Very precise ankles," said Bjorn.
+
+Willa handed off to Finnegan with Team Tiny in second place, half a circuit behind Team Powder.
+
+Finnegan grabbed the baton.
+
+He looked at the circuit ahead. He looked at the sky. He looked at Gideon, who gave him one single nod.
+
+"WOOOHOOOOO—" Finnegan launched himself down the slope with a sound that echoed off the basin walls and made the torches flicker.
+
+He was fast. He was chaotic. He fell twice and recovered both times with the specific momentum of someone whose falling style is actually forward progress in disguise. He almost clipped a gate marker, yelled "SORRY, GATE!" at it while skiing past. He came through the narrow section where other racers had to brake and just didn't brake at all, which was technically incorrect form and absolutely worked.
+
+He crossed the finish line thirty seconds after Team Powder's last racer.
+
+Team Tiny finished second.
+
+Out of nine teams.
+
+With three racers.
+
+The crowd was silent for about two seconds. Then it erupted.
+
+Sverre the snow leopard skied over, expression changed entirely, and extended a paw. "That," he said, "was not what I expected."
+
+"No," said Gideon cheerfully. "It usually isn't."
+
+Willa sat in the snow, legs extended, completely exhausted and completely content. "Small and fast," she said, looking at her tiny board. "They're actually a good team."
+
+"The smallest step," said Gideon, sitting beside her, "is still a step."
+
+Willa smiled. "You've been talking to me too much."
+
+"Probably," said Gideon. "It's working."
+
+Finnegan appeared between them, baton raised, crest lopsided, absolutely covered in snow. "WE GOT SECOND. THAT IS VERY GOOD. I HAVE STRONG FEELINGS ABOUT THIS."
+
+"We know," said Gideon.
+
+"I MAY CRY."
+
+"That's allowed," said Willa.
+
+Under the aurora, the Moon Basin blazed with torches and victory and the specific joy of people who were supposed to lose and didn't, which is the sweetest kind of joy there is.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +150,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 36: Gideon's Tiny Team Tumble**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +162,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Gideon's Tiny Team Tumble in Frostpeak Valley, Moon Basin, with Gideon Goose and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Gideon's Tiny Team Tumble at Moon Basin, featuring Gideon Goose in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a sled sprint; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for night relay skiing in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Gideon's Small Army — Judges 7; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Gideon's Small Army — Judges 7; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Moon Basin as friends gather for a sled sprint; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Moon Basin as characters gather for night relay skiing; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Gideon's Small Army — Judges 7, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Gideon's Small Army — Judges 7, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

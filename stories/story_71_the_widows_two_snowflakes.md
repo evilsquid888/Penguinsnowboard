@@ -8,64 +8,93 @@
 
 ## Opening Wink
 
-The moon wore a silver halo, the cocoa kettles hissed cheerfully, and somewhere in the dark a seal clapped for absolutely no reason.
+Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Giving Gazebo** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Wida Wren tightened a scarf, looked up at the gold-and-violet sunset haze, and grinned like tonight might be the best story-night yet.
+The Giving Gazebo stood at the top of the main slope, open on all sides with a good roof, and every winter it hosted the Frostpeak Valley Community Fund collection — three weeks in which creatures could leave whatever they could spare for the valley's winter relief fund, which helped with emergency equipment, heating costs for creatures in need, and Barnaby's free-soup program at the Warming Hut.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Big creatures often made big contributions. Sverre the snow leopard had deposited an impressive stack of coins last season. Bela Bear had donated a season pass. Roderick the Ram had left something theatrical in a sealed envelope that turned out to be both generous and accompanied by a very long letter about his philosophy of giving.
 
-Tonight's valley activity was a playful **cross-country challenge**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Willa Wobble handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+**Willa Wobble** was watching the Giving Gazebo from the path one afternoon when she saw **Wida Wren** approach.
 
-Then, naturally, things got wobbly.
+Wida was a small wren — very small even by wren standards — with brown-and-cream feathers and the careful, considered quality of someone who had learned to live thoughtfully on limited means. She had lost her partner two winters ago and had been managing on her own since, which she did quietly and without complaint. She brought seedcake to the Warming Hut on Thursdays. She checked on the youngest riders when they were struggling. She sent notes when creatures were ill.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+She approached the Giving Gazebo with both wings cupped in front of her. She set something in the collection box. Willa couldn't see what.
 
-Finnegan announced a brilliant plan, forgot the middle of the plan, then improvised a finale involving three cones and a fish cracker.
+Then she nodded to the box — a small, private nod — and flew away.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Wida Wren took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Widow's Offering — Mark 12**.
+Willa went to look.
 
-"Wait," Wida Wren said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+Two tiny silver coins. So small they were nearly lost against the wooden bottom of the collection box.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+---
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Willa Wobble called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+Later, at the Warming Hut, Willa sat with the others and thought about what she'd seen.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"She gave two coins," she said. "Wida Wren."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"How many?" said Bjorn.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Small gifts matter**.
+"Two. Small ones."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Bjorn nodded. Cleo looked up from her sketchbook. Nora was quiet, listening.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"Sverre gave forty," said Willa. "Bela gave a season pass. Roderick's envelope was—"
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"Substantial," said Nora.
 
-As stars brightened overhead, Wida Wren looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"Substantial," Willa agreed. "And two small coins is — I mean, in terms of the fund's total—"
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"Almost nothing," said Bjorn.
 
-No one promised that part, but everyone smiled.
+"Almost nothing," said Willa.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+A pause.
 
+"But," said Willa.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"But," said Cleo, who had been waiting for the but.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"She has almost nothing. I know her situation. Two coins might be — her whole coin reserve. Everything she kept back for emergency gaps."
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Wida Wren slowed beside Willa Wobble and smiled. "The old stories are still alive," Wida Wren said. "They just wear snow boots now." Willa Wobble laughed softly. "And sometimes a helmet with a pom-pom."
+The Warming Hut was quiet.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"She gave her everything," said Nora. "Not her surplus. Her everything."
+
+Willa turned her cocoa mug in her flippers. She thought about the nod Wida had given the collection box — the small, private, sincere gesture of someone who had given something real and was at peace with it.
+
+"The large gifts are large," said Cleo. "But they cost the givers something relatively small. Two coins from Wida costs her — actually, proportionally, it's—"
+
+"More than any of us gave," said Bjorn.
+
+"More than any of us gave," Cleo agreed.
+
+The fire in the hut crackled. Someone added another log.
+
+"I want to do something for her," said Willa. "But not obviously. Not in a way that embarrasses her. She gave quietly. She wouldn't want—"
+
+"Thursday," said Barnaby, appearing with a fresh pot. "She brings seedcake every Thursday."
+
+"Yes."
+
+"The seedcake she brings is very good." He poured without being asked. "Perhaps someone ought to find out what her favorite soup is."
+
+He went back to the kitchen without saying more. He had a way of suggesting things with exceptional efficiency.
+
+On Thursday, when Wida Wren brought her seedcake to the Warming Hut, there was a pot of mushroom-barley soup waiting — the kind with the wild herbs, Wida's favorite, which Barnaby had gotten the recipe for from Sylvester's brother three seasons ago. There was a note on the pot that said nothing except *with thanks, from the valley*, and no names.
+
+Wida sat down, ate her soup, and left her seedcake in exchange, which was a perfectly balanced transaction and also, in some way, proof that the two small coins had come all the way around.
+
+Small gifts matter. Not because of what they add to the total — but because of what they reveal about the one who gives them.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +106,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 71: The Widow's Two Snowflakes**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +118,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Widow's Two Snowflakes in Frostpeak Valley, Giving Gazebo, with Wida Wren and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Widow's Two Snowflakes at Giving Gazebo, featuring Wida Wren in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
-**Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a cross-country challenge; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+**Scene 1 — Winter Challenge Begins:**
+> The Giving Gazebo at the top of the main slope during the Community Fund collection; Willa Wobble watching from the path as tiny Wida Wren approaches with both wings cupped carefully in front of her, cinematic wide shot.
 
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Widow's Offering — Mark 12; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+**Scene 2 — The Wobbly Problem:**
+> Close view inside the collection box showing Wida Wren's two tiny silver coins nearly lost against the wooden bottom, alongside the larger contributions from others; Willa looking thoughtful at the Warming Hut as the full weight of Wida's gift becomes clear, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
-**Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Giving Gazebo as friends gather for a cross-country challenge; soft orchestral music, whimsical family animation.
+**Opening Sequence:**
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to the Giving Gazebo at the top of the main slope during Community Fund collection; Willa Wobble watching from the path as Wida Wren — tiny, careful, wings cupped — approaches and sets something in the collection box; whimsical orchestral music, cozy cinematic animation.
 
-**Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Widow's Offering — Mark 12, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+**Challenge + Heart Turn:**
+> Willa looks into the collection box and sees two tiny silver coins nearly lost against the wooden bottom; at the Warming Hut the group quietly reckons with what that gift truly cost; Barnaby appears with his soup pot and the wordless plan takes shape — on Thursday, Wida's favorite mushroom-barley soup waits with a note that says only "with thanks, from the valley"; small gifts that give everything matter most.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

@@ -8,64 +8,123 @@
 
 ## Opening Wink
 
-If bedtime had a sound, it would be this: ski edges whispering on powder, distant laughter, and one happy narwhal doing dramatic twirls.
+Ever noticed how the best snow days have a few rules? Like "don't eat yellow snow" and "always share your cocoa." Tonight, the valley learned that rules aren't fences -- they're guardrails on the best ride of your life.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Summit Switchbacks** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Granite Ram tightened a scarf, looked up at the gentle aurora glow, and grinned like tonight might be the best story-night yet.
+The trouble started, as trouble often does in Frostpeak Valley, with Finnegan Flipsworth going the wrong direction at top speed.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+It was the first Saturday of Deep Winter, and every creature in the valley had gathered at Summit Switchbacks for the Grand Slope Opening. The morning air tasted like peppermint and pine sap. Fresh powder blanketed the mountain so thickly that the trail markers had vanished overnight, and the whole mountainside looked like one enormous, unmarked birthday cake frosted in white.
 
-Tonight's valley activity was a playful **curling scramble**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Bjorn Bigpaws handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+"Slide into it!" Piper Paddlefoot hollered, launching herself off a mogul before anyone had even buckled their boots.
 
-Then, naturally, things got wobbly.
+Within seconds, the slopes turned into a circus without a ringmaster. Finnegan carved hard left when the trail bent right and shot straight through Barnaby Beaksworth's snack station, sending fish crackers flying like tiny golden fireworks. Two seal pups on toboggans collided with a snowbank and popped out giggling. Teddy and Tilda Powderpuff, the bear cubs, had invented a game they called "sledgehammer bowling" which involved rolling snowballs the size of igloos downhill toward anyone who wasn't paying attention.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+"Somebody is going to lose a mitten!" Nora Snowmane called from the warming lodge, her calm voice somehow carrying over the pandemonium.
 
-Captain Prism the narwhal surfaced through a lake-hole, bowed to nobody in particular, and declared, 'Proceed with heroic snack-energy!'
+"Somebody already lost TWO mittens!" Finnegan yelled back, wiggling his bare flippers.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Granite Ram took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **The Ten Commandments — Exodus 20**.
+Bjorn Bigpaws stood at the top of the switchbacks, watching the chaos unfold with the expression of a grandfather who has just discovered marker drawings on his best quilt. He planted his ski poles and took a very long, very slow breath through his enormous black nose.
 
-"Wait," Granite Ram said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Friends," he announced in his deepest rumble, "we need to talk."
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"About WHAT?" Piper skidded to a stop beside him, spraying snow across his belly fur. "Everything's fine! It's just a little... energetic."
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Bjorn Bigpaws called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+As if to illustrate her point, a snowball the size of a washing machine rolled past them, followed by Teddy Powderpuff shouting, "FORE! Or whatever you say when it's snow!"
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+Bjorn looked at Piper. Piper looked at the snowball. The snowball crashed into Herschel the Walrus's cocoa cart, and for one terrible moment, the entire valley held its breath as seventeen mugs of peppermint cocoa wobbled on the edge of disaster.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+Herschel caught every single one. Because Herschel always catches the cocoa.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Boundaries that protect**.
+"Perhaps," Bjorn said quietly, "we could use a few guidelines."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"RULES?" Finnegan gasped, as though Bjorn had suggested they all eat broccoli for dessert. "Rules are for... for... places that aren't fun!"
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"I dunno," Willa Wobble said, waddling up the hill at her own careful pace. The little blue penguin barely reached Bjorn's knee, but she had a way of saying things that made everyone lean in to listen. "Roads have lines painted on them, and roads are still fun to drive on."
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"She makes a point," Barnaby said through a mouthful of the fish crackers he'd salvaged from the snow. "Without lane markings, everyone would just crash into each other."
 
-As stars brightened overhead, Granite Ram looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"We ARE crashing into each other!" Magnus Meltsworth growled from behind a tree, where he'd retreated after Tilda had accidentally ski-jumped over his head. A clump of snow sat on his ear like a lopsided beret, and he looked deeply offended about it.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+Bjorn raised one massive paw. "Here is what I propose. We each think of one important guideline -- one thing that would make the mountain better for everyone -- and we'll post them as signposts along the switchbacks. Not to spoil the fun. To protect it."
 
-No one promised that part, but everyone smiled.
+A murmur rippled through the crowd. Cleo Coldwater, perched on a rock with her sketchbook, raised her wing. "Can I paint them? I've been wanting to try my new frost-blue pigment."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Wouldn't have it any other way," Bjorn smiled.
 
+And so the Great Signpost Summit began.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+They gathered in a wide circle near the warming lodge, cocoa in paws and flippers, breath puffing out in little clouds. Herschel distributed cinnamon sticks for stirring and thinking.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Bjorn went first. "Signpost one: Look out for each other on the mountain. No rider left behind."
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Granite Ram slowed beside Bjorn Bigpaws and smiled. "The old stories are still alive," Granite Ram said. "They just wear snow boots now." Bjorn Bigpaws laughed softly. "And sometimes a helmet with a pom-pom."
+Everyone nodded. That one was easy.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"Signpost two," Nora said gently. "Tell the truth, even when it's awkward. If you broke somebody's ski pole, say so."
+
+Finnegan suddenly became very interested in the bottom of his cocoa mug.
+
+"Signpost three!" Piper jumped up. "Be brave for the scared ones. If someone's afraid of a jump, ride beside them."
+
+Willa smiled up at Piper. She remembered three weeks ago when Piper had held her flipper at the top of Glacier Drop and said, "I won't let go until you're ready." Willa had been ready sooner than she expected.
+
+"Signpost four," Barnaby said, surprising everyone by putting down his snack bag. "Share what you've got. Even the last fish cracker."
+
+"Even the LAST one?" Finnegan looked horrified.
+
+"Especially the last one," Barnaby said firmly. "The last one matters the most."
+
+Magnus grumbled his way to standing. "Signpost five. Respect the mountain. Don't go carving up trails just because you can. The snow was here before us, and it'll be here after."
+
+The crowd went quiet for a moment, because Magnus rarely spoke, and when he did, it landed like a boulder in a pond -- heavy and impossible to ignore.
+
+Cleo held up her sketchbook. She'd already painted a tiny signpost with a golden border. "Signpost six: Make room for beauty. Don't rush past the sunset just to get one more run in."
+
+"Signpost seven," Willa said softly. "Be patient with the slow ones. Not everyone rides at the same speed, and that's perfectly okay."
+
+Teddy and Tilda looked at each other. Tilda raised a small paw. "Signpost eight! Say sorry when you bonk someone with a snowball. Even if it was really, really funny."
+
+"It WAS really funny," Teddy whispered.
+
+"It was," Magnus admitted, brushing the snow from his ear. "But the sorry part matters too."
+
+Herschel leaned on his cocoa cart, his magnificent whiskers twitching. "Signpost nine, young friends: Rest when you're tired. The mountain doesn't run out of snow overnight. There will always be tomorrow."
+
+Nine signposts. Everyone looked around. Who had the tenth?
+
+Finnegan Flipsworth, of all creatures, stood up. His yellow crest feathers were matted with snow, one goggle lens was fogged, and he had a fish cracker stuck to his belly. He looked ridiculous and completely sincere.
+
+"Signpost ten," he said. "Have fun. Like, actual fun -- the kind where everyone's laughing, not just the one doing the bonking. Fun that you'd want to tell your pillow about before you fall asleep."
+
+For a long moment, nobody spoke.
+
+Then Barnaby started clapping his flippers. Then Piper stomped her feet. Then the seal pups barked, and Herschel banged his cocoa ladle against the cart, and the whole valley erupted in the warmest, loudest, most mitten-muffled applause Summit Switchbacks had ever heard.
+
+Cleo spent the rest of the afternoon painting ten beautiful signposts in frost-blue and gold, each one decorated with tiny snowflakes and the pawprints of whoever had spoken the words. Bjorn and Magnus drove the posts into the snow along the switchbacks, spacing them so that every rider would pass each one on the way down.
+
+And when the slopes reopened, something wonderful happened. The riding wasn't slower. It wasn't less exciting. If anything, the runs felt faster, smoother, and infinitely more joyful -- because nobody was watching their back for runaway snowballs, and everyone knew the creature beside them would help if they fell.
+
+Finnegan still went the wrong direction once, but he apologized to the snowbank, which everyone agreed was progress.
+
+As the aurora painted the sky in ribbons of green and violet, the friends gathered one last time around the warming lodge. The signposts glowed faintly in the twilight, ten little beacons dotting the mountainside like a constellation of good ideas.
+
+"You know what's funny?" Piper said, leaning against Bjorn's enormous arm. "I thought rules would make things smaller. But these made everything bigger."
+
+Bjorn looked out at the valley -- at the fresh tracks in the powder, at the lanterns flickering to life, at the cocoa steam rising into the cold air like tiny prayers.
+
+"The best boundaries," he said, "aren't walls. They're guardrails on the best ride you'll ever take."
+
+Willa yawned. It was the kind of yawn that starts small and takes over your whole face, and within seconds, every penguin, every bear, and even Herschel the Walrus was yawning too.
+
+"Goodnight, signposts," Willa whispered as Nora carried her toward the lodge.
+
+The signposts didn't answer. But the wind chimes on the warming lodge played a soft little tune, and the snow fell gently, gently, gently -- covering the valley in a blanket as warm as ten good promises.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +136,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 32: Ten Snowy Signposts**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +148,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Ten Snowy Signposts in Frostpeak Valley, Summit Switchbacks, with Granite Ram and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Ten Snowy Signposts at Summit Switchbacks, featuring Granite Ram in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a curling scramble; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for guided ski trail in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by The Ten Commandments — Exodus 20; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by The Ten Commandments — Exodus 20; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Summit Switchbacks as friends gather for a curling scramble; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Summit Switchbacks as characters gather for guided ski trail; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from The Ten Commandments — Exodus 20, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from The Ten Commandments — Exodus 20, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

@@ -8,64 +8,111 @@
 
 ## Opening Wink
 
-If bedtime had a sound, it would be this: ski edges whispering on powder, distant laughter, and one happy narwhal doing dramatic twirls.
+Nobody planned the most important picnic in Frostpeak history. It just sort of happened -- the way all the best things do -- on a Tuesday, with leftover sandwiches and a walrus who forgot his reading glasses.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Powder Hill** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Teacher Tern tightened a scarf, looked up at the gentle aurora glow, and grinned like tonight might be the best story-night yet.
+The morning started with a rumor.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+"Somebody," Finnegan Flipsworth announced, bursting through the door of Herschel's Cocoa Lodge with snow in his eyebrows and his scarf on backwards, "is setting up a *picnic* on top of Powder Hill."
 
-Tonight's valley activity was a playful **curling scramble**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Barnaby Beaksworth handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+Barnaby Beaksworth looked up from his bowl of fish crackers. "A picnic? In winter? On a *hill*?"
 
-Then, naturally, things got wobbly.
+"That's what I said!" Finnegan slapped the table for emphasis, accidentally launching a cracker into Willa Wobble's cocoa. It landed with a tiny *plink*.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+Willa fished it out, inspected it, and ate it. "Who's setting it up?"
 
-Captain Prism the narwhal surfaced through a lake-hole, bowed to nobody in particular, and declared, 'Proceed with heroic snack-energy!'
+"Teacher Tern," Finnegan said, eyes wide. "And he's got *blankets*."
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Teacher Tern took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Sermon on the Mount — Matthew 5–7**.
+Now, Teacher Tern was a tall, graceful Arctic tern who had flown to every corner of the world and back again. He rarely raised his voice, but when he spoke, even the wind seemed to lean in and listen. He had arrived in Frostpeak Valley at the start of winter, and already half the valley adored him and the other half was deeply curious.
 
-"Wait," Teacher Tern said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+So when word spread that Teacher Tern was laying out quilted blankets and thermoses on the broad, flat summit of Powder Hill, creatures came from every ridge and hollow. Piper Paddlefoot snowboarded up the south face, carving long swooping turns and shouting "Slide into it!" to anyone she passed. Cleo Coldwater hiked the east trail with her sketchbook tucked under one flipper, pausing twice to draw the way sunlight turned the snow to diamonds. Bjorn Bigpaws trudged up the north slope with Teddy and Tilda Powderpuff riding on his enormous shoulders, the cubs pelting each other with tiny snowballs the whole way.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+By the time the sun sat fat and golden above the peaks, Powder Hill was covered with animals. Penguins nestled in rows on the quilts. Polar bears sat in the back so everyone could see. A family of seals had flopped up the western slope and arranged themselves like glossy, whiskered bowling pins. Even Magnus Meltsworth showed up, grumbling that he was only there because someone mentioned free sandwiches.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Barnaby Beaksworth called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+Teacher Tern stood on a small rocky outcrop at the very top, the wind ruffling his feathers. Below him, the valley spread out in every direction -- frosted pines, frozen streams, the winding ribbon of the toboggan run, and far away, the warm amber glow of the lodge.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"I didn't bring a megaphone," he said, "so you'll have to scoot closer."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+Everyone scooted. Magnus pretended he didn't.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Blessed are the gentle**.
+Teacher Tern smiled. "I want to tell you who the happiest creatures in this valley really are."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"Ooh!" Teddy Powderpuff bounced. "Is it the ones with the most fish crackers?"
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"Hush," Bjorn rumbled gently.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+Teacher Tern tilted his head. "Happy are the ones who know they don't have everything figured out -- because they're still open to learning wonderful things."
 
-As stars brightened overhead, Teacher Tern looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+Willa Wobble, small and steady in the second row, felt her heart glow like a lantern turned up.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"Happy are the ones who feel sad sometimes," Teacher Tern continued, "because they'll find comfort they never expected."
 
-No one promised that part, but everyone smiled.
+Cleo looked down at her sketchbook. She had drawn a picture of her grandmother that morning and cried a little. Now she felt a warm softness settle over that sadness, like a quilt laid gently on her shoulders.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Happy are the gentle ones." Teacher Tern looked right at Bjorn, who blinked his great brown eyes. "They don't need to be the loudest. The whole valley already belongs to them."
 
+"Ha!" Tilda whispered to Teddy. "He means Papa."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Bjorn's ears turned pink.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Teacher Tern went on. "Happy are those who get hungry and thirsty for what's *right* -- not just for lunch, Barnaby, though lunch is also important."
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Teacher Tern slowed beside Barnaby Beaksworth and smiled. "The old stories are still alive," Teacher Tern said. "They just wear snow boots now." Barnaby Beaksworth laughed softly. "And sometimes a helmet with a pom-pom."
+Barnaby, who had been unwrapping a sandwich, froze mid-bite. Everyone laughed -- including Barnaby, who laughed the loudest.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"Happy are the ones who show mercy," Teacher Tern said, his voice soft now, like snow falling on snow. "Because mercy will come back to them like an echo off the mountains."
+
+Nora Snowmane, sitting at the edge of the crowd with her silver-white fur catching the light, nodded slowly. She had spent the morning helping a young fox who had gotten tangled in a ski-lift rope, speaking to him so gently that he stopped crying before she even got the knot undone.
+
+"Happy are the peacemakers," Teacher Tern said. "Oh, the peacemakers. Do you know what they are?"
+
+"Tired?" Magnus muttered.
+
+Teacher Tern laughed -- a bright, clear sound like a bell over water. "They're family. The peacemakers are the ones who make the valley feel like home."
+
+Finnegan, who had been fidgeting the whole time, suddenly went very still. He thought about the argument he'd broken up between two fox kits yesterday, and how they'd both ended up sharing a sled. He hadn't thought it was a big deal. Maybe it was.
+
+The sun dropped lower. The sky turned the color of peach jam and lavender honey. Teacher Tern kept talking, and the animals kept listening, and something extraordinary happened that nobody could quite explain later: the hilltop felt *warm*. Not because of the thermoses or the quilts or even the sandwich Barnaby was generously passing around (he had brought eleven, which was generous even for Barnaby). The warmth came from the *listening*.
+
+"Be like salt," Teacher Tern said. "You know what happens to a hill of snow with no salt? It's slippery and nobody can walk on it. But sprinkle a little salt and suddenly everyone has their footing. Be the salt. Be the thing that helps others stand."
+
+"I want to be pepper," Teddy whispered.
+
+"Shh," said Tilda, who was actually listening now.
+
+"And be like a lantern," Teacher Tern continued. "Nobody lights a lantern and stuffs it under a toboggan. You set it up high so everyone can find their way home. Let your kindness *shine*."
+
+Piper Paddlefoot looked out over the valley. From up here she could see the paths that wound between the trees, the little lodges with smoke curling from their chimneys, the halfpipe where she practiced her tricks. She thought about how every morning she woke up and decided what kind of day to have. She could be a lantern. She could *absolutely* be a lantern.
+
+The stars came out one by one, like someone was poking tiny holes in a dark blue blanket. Herschel the Walrus, who had been quietly setting up a cocoa station behind a snowbank (because of course he had), began pouring steaming mugs and passing them forward, flipper over flipper, until every creature on Powder Hill held something warm.
+
+"One last thing," Teacher Tern said. "Don't worry so much. Look at the snowbirds -- do they fret about tomorrow's weather? They sing anyway. Look at the pine trees -- do they stress about whether their needles match? They grow anyway. You are more loved than you can possibly imagine. So rest. Be kind. And let tomorrow take care of tomorrow."
+
+Nobody spoke for a long moment.
+
+Then Magnus Meltsworth -- grumpy, gruff, sandpaper-voiced Magnus -- cleared his throat and said, very quietly, "That was... not terrible."
+
+From Magnus, that was a standing ovation.
+
+The creatures of Frostpeak Valley sat together on Powder Hill as the aurora began its slow green dance across the sky. Barnaby shared the last sandwich. Cleo sketched the scene by lantern light. Willa leaned against Piper, and Piper leaned against Finnegan, and Finnegan leaned against Bjorn, who was sturdy enough for all of them.
+
+"Teacher Tern?" Willa called softly.
+
+"Yes?"
+
+"Can we do this again next Tuesday?"
+
+Teacher Tern folded his wings and smiled. "I'll bring more blankets."
+
+And from somewhere in the back, Barnaby's voice drifted up: "I'll bring *twelve* sandwiches."
+
+The whole hill laughed, soft and warm, as the stars kept watch and the snow kept falling and every creature in the valley felt, for that one perfect evening, exactly where they belonged.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +124,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 62: The Picnic on Powder Hill**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +136,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Picnic on Powder Hill in Frostpeak Valley, Powder Hill, with Teacher Tern and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Picnic on Powder Hill at Powder Hill, featuring Teacher Tern in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a curling scramble; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for snow picnic games in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Sermon on the Mount — Matthew 5–7; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Sermon on the Mount — Matthew 5–7; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Powder Hill as friends gather for a curling scramble; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Powder Hill as characters gather for snow picnic games; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Sermon on the Mount — Matthew 5–7, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Sermon on the Mount — Matthew 5–7, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

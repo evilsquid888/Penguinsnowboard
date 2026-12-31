@@ -8,64 +8,125 @@
 
 ## Opening Wink
 
-Tonight the snow fell in slow swirls, like the sky was carefully sprinkling powdered sugar over every rooftop in Frostpeak Valley.
+*Revision Pass 3 Spark:* The two brothers hadn't spoken in two seasons. The mountain was going to fix that today whether they liked it or not.
+
+If moonbeams had mittens, this would be the night they came out to clap for the valley. Some reunions taste like warm cocoa. Some taste like a deep breath after holding it too long. This one tasted like both, with an unexpected side of shared scarf.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Twin Run** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Bjorn Bigpaws tightened a scarf, looked up at the sparkling moon frost, and grinned like tonight might be the best story-night yet.
+Twin Run was called Twin Run because it had two sides.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Two parallel trails carved down the same slope, perfect mirror images of each other, separated by a narrow ridge of untouched snow down the center. On the left side: the longer, gentler traverse, good for thinking. On the right side: the steeper, faster fall-line, good for not thinking at all. The valley joke was that the left side was for polar bears and the right side was for penguins, but the real joke was that whatever you were feeling, Twin Run had a run for it.
 
-Tonight's valley activity was a playful **ice-dance parade**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Aurora Frostholm handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+**Bjorn Bigpaws** had taken the left side every morning for two seasons.
 
-Then, naturally, things got wobbly.
+**Aurora Frostholm** had taken the right side every morning for two seasons.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+And the ridge of untouched snow between them had stayed untouched for all of that time, which in Frostpeak Valley was about as loud a silence as a silence could be.
 
-Teddy and Tilda attempted synchronized snow-angels in their boots and accidentally made what looked like two giant pancakes.
+They had been friends once — close friends, the kind who skied together from first light to last and argued about everything and trusted each other completely. Then, two seasons ago, there had been an incident involving a race registration, a misunderstood conversation, and a comment that had come out wrong at the exact worst moment. The details had been told in various forms around the Warming Hut, and the general conclusion was that both of them were partly right and both of them were partly being stubborn.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Bjorn Bigpaws took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Jacob and Esau Reconcile — Genesis 33**.
+**Piper Paddlefoot**, who had heard all versions and formed strong opinions on the subject, announced one morning at breakfast: "Someone needs to get those two on the same side of the ridge."
 
-"Wait," Bjorn Bigpaws said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"The ridge is the whole point," Willa said.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"The ridge is the problem," said Piper.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Aurora Frostholm called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"The ridge is geography," said Bjorn, who happened to be within earshot, in a tone that ended conversations.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+---
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+The ermine twin racers — **Io** and **Io** (they were both named Io, which had seemed fine until they started competing in the same events) — came to Frostpeak Valley for the parallel slalom invitational on a bright cold Thursday.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Making peace after hurt**.
+They were fast. Extremely fast. Identically, bewilderingly fast, in a way that made races involving them genuinely difficult to judge, since they looked the same at the start and the same at the finish and could only be told apart by which one was slightly more out of breath.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+They needed experienced coaches for warm-up runs, and the tournament organizer — Herschel, who ran most things in the valley when he put his mind to it — had signed up **Aurora** for the right-side coaching and **Bjorn** for the left-side coaching, because they were the two best technical skiers in the valley and neither of them had any obvious reason not to accept.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+He had not mentioned the other's involvement to either of them.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"Classic Herschel," said Piper, when this became apparent on the morning of the invitational.
 
-As stars brightened overhead, Bjorn Bigpaws looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"Herschel is wise," said Willa.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"Herschel is *manipulative*," said Piper, with great admiration.
 
-No one promised that part, but everyone smiled.
+Bjorn arrived at Twin Run from the left side at exactly half past eight, to find Aurora already on the right side coaching the Io twins through their warm-up runs. He stopped at the top. She saw him and stopped coaching.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+The twins, mid-run, noticed neither coach was watching and took the opportunity to race each other to the bottom, screaming.
 
+Bjorn and Aurora looked at each other across the untouched ridge.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Two seasons of silence. The mountain holding its breath.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Then one of the Io twins came back up and said, "Are we doing warm-ups or not?" in the matter-of-fact tone of a racing ermine with no patience for polar bear feelings.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Bjorn Bigpaws slowed beside Aurora Frostholm and smiled. "The old stories are still alive," Bjorn Bigpaws said. "They just wear snow boots now." Aurora Frostholm laughed softly. "And sometimes a helmet with a pom-pom."
+They both started coaching.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+They coached from their separate sides. They called across to the twins. The twins took guidance from left and right simultaneously and somehow processed both streams perfectly, which was either impressive or they were used to receiving conflicting instructions from two parents at once.
+
+Around noon, the left-side Io got the entry angle on the third gate wrong and snagged her ski tip and went down in a spray of powder.
+
+Bjorn was there immediately from the left. Aurora was there almost as fast from the right. They both crouched by the fallen ermine — who was fine, laughing, powder-dusted and delighted — and their hands both reached for her at once and bumped together.
+
+They both stopped.
+
+They were six inches apart. For the first time in two seasons.
+
+The ermine twin dusted herself off and skied away, already bored with the moment.
+
+Bjorn and Aurora stayed crouching in the snow, facing each other, too close to look away without it being obvious.
+
+"I'm sorry for what I said," Bjorn said. He said it the way Bjorn said difficult things — directly, no preamble, no escape routes. "I didn't mean it the way it came out."
+
+Aurora was quiet for a moment. "I'm sorry for how I responded," she said. "I should have come back and talked instead of just — not."
+
+"We were both stubborn."
+
+"We were both stubborn," she agreed.
+
+Another moment.
+
+Then Aurora unwound the long blue-and-white scarf from around her neck — the one she'd been wearing for years, the one with the iridescent aurora pattern that matched her skis — and held it out.
+
+Bjorn looked at it. "What's this?"
+
+"A trade," she said. "Your old red one. For my blue one. So we have something of the other one's."
+
+Bjorn looked at her. He reached up slowly and unwound his own scarf — deep red, slightly worn, forest-green edge that matched his skis.
+
+They exchanged scarves. They wound them on, colors swapped, and stood up.
+
+The untouched ridge of snow between the two runs — two seasons of silence — sat there as it always had.
+
+Bjorn looked at it.
+
+"We could take it together," he said. "Down the center. First time anyone has."
+
+"The center run doesn't have a trail."
+
+"We'd make one."
+
+Aurora looked at the unmarked snow. She looked at Bjorn, wearing her blue scarf. She looked at the mountain below.
+
+"Last one down," she said, "buys cocoa."
+
+"Done," said Bjorn.
+
+They pushed off together, side by side down the unmarked center of Twin Run, and the snow sprayed up clean and brilliant on both sides as their edges carved the first tracks anyone had ever made there, and far below at the Warming Hut, Piper Paddlefoot watched them come down and did a small triumphant dance that she would later describe as "a dignified display of satisfaction."
+
+Herschel watched from the cocoa counter, whiskers twitching.
+
+"Wise," said Willa.
+
+"Manipulative," said Piper.
+
+"Both," said Herschel, and poured four mugs for when they arrived.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +138,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 25: The Scarf Trade on Twin Run**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +150,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Scarf Trade on Twin Run in Frostpeak Valley, Twin Run, with Bjorn Bigpaws and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Scarf Trade on Twin Run at Twin Run, featuring Bjorn Bigpaws in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a ice-dance parade; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for parallel slalom in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Jacob and Esau Reconcile — Genesis 33; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Jacob and Esau Reconcile — Genesis 33; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Twin Run as friends gather for a ice-dance parade; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Twin Run as characters gather for parallel slalom; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Jacob and Esau Reconcile — Genesis 33, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Jacob and Esau Reconcile — Genesis 33, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

@@ -8,64 +8,83 @@
 
 ## Opening Wink
 
-It was one of those glittering nights when mittens went missing, friends found them anyway, and everything felt possible.
+Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Checkpoint Curve** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Matty Mink tightened a scarf, looked up at the tiny crystal flurries, and grinned like tonight might be the best story-night yet.
+**Matty Mink** had run the checkpoint booth at Checkpoint Curve for seven years, and he was not, by most accounts, anyone's favorite creature in Frostpeak Valley.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+The checkpoint was where all resort guests checked in and paid the access fee, and Matty ran it with the precise exactitude of someone who had learned long ago that any flexibility in the rules produced complaints and complications. He charged exactly what the fee schedule said. If you were a minute late for your guest pass window, the fee doubled. If your equipment tag wasn't readable, you went to the back of the line. If you tried to bring more guests than your pass allowed, Matty would count them, loudly, in front of everyone.
 
-Tonight's valley activity was a playful **ski slalom**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Nora Snowmane handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+He had been told he was too strict. He had been called other things too, behind his back, by creatures who felt they'd been treated unfairly. He knew they said it. He'd stopped minding, mostly.
 
-Then, naturally, things got wobbly.
+The thing was: nobody ever just talked to him. Not really. They talked at him — to complain, or to argue the fee, or to hurry him along so they could get to the slopes. In seven years at the checkpoint, almost nobody had asked him how he was or whether he'd had a good morning or what he thought about the snow conditions.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+**Nora Snowmane** asked him all three, one Tuesday in February.
 
-Herschel the Walrus claimed he was only there for safety oversight, but everyone noticed the safety oversight looked exactly like a cocoa cart.
+She was in no hurry. She had her pass ready, paid the fee without discussion, and then stood at the window and said: "How are you? You're always here. I pass this booth every week and I never ask."
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Matty Mink took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Calling Matthew — Matthew 9**.
+Matty looked at her.
 
-"Wait," Matty Mink said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"I'm fine," he said. Then, because she was still looking at him with the expression of someone who actually wanted to know: "It's been a long season. The new fee schedule made things complicated. People are angry about the changes and I'm the one they're angry at."
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"That seems hard," said Nora.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Nora Snowmane called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"It's the job."
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"It doesn't have to be just the job," said Nora. "You're allowed to be more than the job."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+Matty blinked.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Everyone can start fresh**.
+Nobody had ever said that to him.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"I used to ski," he said, after a moment. "Before I worked the booth. I was actually — I was pretty good. I just needed the income and the booth paid steadily and then—" he shrugged "—seven years."
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+Nora looked at him thoughtfully. "The booth doesn't need to be staffed on Tuesdays between eleven and two. I checked the schedule. Aldric covers it."
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"I know."
 
-As stars brightened overhead, Matty Mink looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"The east face has excellent conditions right now."
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+A pause.
 
-No one promised that part, but everyone smiled.
+"Are you offering to—"
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"I'm suggesting," said Nora carefully, "that the booth does not require you to give it every Tuesday."
 
+She went through. Matty watched her go.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+---
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+He skied the east face that Tuesday, between eleven and two.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Matty Mink slowed beside Nora Snowmane and smiled. "The old stories are still alive," Matty Mink said. "They just wear snow boots now." Nora Snowmane laughed softly. "And sometimes a helmet with a pom-pom."
+He was rusty. He fell twice on the steeper section in ways he would not have fallen seven years ago. But the form came back in pieces — the weight shift on the turns, the way the board felt when it was right — and by the last run he was carving properly, the valley spread out below him and the cold air in his face and the whole mountain wide and white.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+He was at the checkpoint the next morning. But something had shifted in how he sat behind the window. When a young family arrived flustered and two minutes late, he processed them at the regular rate without comment. When a rider's equipment tag was hard to read, he leaned forward and squinted and made it work rather than sending them to the back of the line.
+
+Small things. But they accumulated.
+
+By the end of the week, the Nestling Flock's Pip Starling had told Matty that his booth was her favorite part of arriving at the resort. "You always know the ice conditions," she said. "And you told me about the shortcut to the east face."
+
+Matty had done that, yes. He had information nobody used — seven years of watching the mountain from the checkpoint — and sharing it took approximately fifteen extra seconds per person.
+
+"Come find me at lunch Tuesday," said Nora, the following week. "I found a good spot for watching the midday light on the north ridge."
+
+"I have the booth—"
+
+"Aldric has the booth."
+
+Matty was quiet for a moment. Then he pulled out his schedule and wrote himself a note.
+
+Everyone can start fresh. Not just in dramatic moments, not just when life gives you a clear before-and-after. Sometimes it's Tuesday, between eleven and two, on the east face with rusty form and a wide mountain and the first run in seven years that felt like yourself.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +96,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 64: Matty's Tax-Booth Turnaround**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +108,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Matty's Tax-Booth Turnaround in Frostpeak Valley, Checkpoint Curve, with Matty Mink and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Matty's Tax-Booth Turnaround at Checkpoint Curve, featuring Matty Mink in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
-**Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a ski slalom; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+**Scene 1 — Winter Challenge Begins:**
+> Matty Mink alone in his checkpoint booth at Checkpoint Curve, seven years of strict exactitude on his face, watching skiers pass without a single friendly word exchanged; Nora Snowmane approaching the window with genuine curiosity, cinematic wide shot.
 
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Calling Matthew — Matthew 9; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+**Scene 2 — The Wobbly Problem:**
+> Matty Mink skiing the east face for the first time in seven years — rusty, falling twice on the steep section, then finding the old weight-shift and carving properly with the whole valley spread below him; wide mountain, cold air, something unlocked, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
-**Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Checkpoint Curve as friends gather for a ski slalom; soft orchestral music, whimsical family animation.
+**Opening Sequence:**
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to the checkpoint booth at Checkpoint Curve where Matty Mink sits alone — seven years of strict exactitude, creatures rushing past without a word — until Nora Snowmane stops and genuinely asks how he is; whimsical orchestral music, cozy cinematic animation.
 
-**Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Calling Matthew — Matthew 9, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+**Challenge + Heart Turn:**
+> Nora's simple question unlocks Matty's buried story: he used to ski, the booth took over, seven years passed; Nora points out Tuesday is free and the east face has excellent conditions; Matty skis it, rusty and falling and then carving properly with the valley spread wide below — something shifts, and he returns to the booth a little warmer, a little more generous with what he knows.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

@@ -8,64 +8,105 @@
 
 ## Opening Wink
 
-If bedtime had a sound, it would be this: ski edges whispering on powder, distant laughter, and one happy narwhal doing dramatic twirls.
+Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Stone Cell Rink** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Silas Stoat tightened a scarf, looked up at the tiny crystal flurries, and grinned like tonight might be the best story-night yet.
+**Silas Stoat** and **Paula Puffin** were stuck in the equipment holding room for four hours, and they chose to sing.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+The equipment holding room was not a jail, technically — it was the small stone storage room at the back of the main lodge where all confiscated or disputed gear was kept while complaints were resolved. It had a thick door and stone walls and one very small window near the ceiling, and it was exactly as un-fun as that sounds. The door was locked from the outside while the committee investigated.
 
-Tonight's valley activity was a playful **curling scramble**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Paula Puffin handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+The situation was genuinely unfair. Silas and Paula had been running coaching clinics at Stone Cell Rink — the old training rink at the valley's east edge, named for its stone-wall windbreaks — when a competitor filed a formal complaint claiming their clinic was operating without the proper endorsement paperwork. The paperwork existed; it was in Paula's files back at her cottage, not with her. The committee needed three hours minimum to verify.
 
-Then, naturally, things got wobbly.
+Silas sat down on a crate of spare bindings.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+Paula sat on a different crate.
 
-Captain Prism the narwhal surfaced through a lake-hole, bowed to nobody in particular, and declared, 'Proceed with heroic snack-energy!'
+They looked at the stone walls.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Silas Stoat took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Paul and Silas in Prison — Acts 16**.
+"Well," said Silas.
 
-"Wait," Silas Stoat said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Well," said Paula.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"This is inconvenient."
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Paula Puffin called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"Extremely," said Paula.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+The window was not large enough for either of them to fit through, which Silas checked mostly out of curiosity. The door was solid. The stone walls were cold. There were no clocks.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"I could complain," said Silas.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Joy in hard places**.
+"You could," said Paula.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"I have things to complain about."
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"Valid things," Paula agreed. "This is genuinely unfair."
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"Yes."
 
-As stars brightened overhead, Silas Stoat looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"And yet."
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+They looked at the walls some more.
 
-No one promised that part, but everyone smiled.
+"Do you know any songs?" said Silas.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+---
 
+Paula knew many songs. She knew them from her grandmother, from the valley's music tradition, from the long winters she'd spent on expeditions where singing made the time move differently. She had opinions about harmony, strong ones, which she expressed while standing on her equipment crate in the stone room.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Silas could carry a tune adequately. He was not a natural performer. But he had good rhythm from his skating, and rhythm is half of any song, and Paula said *that's actually helpful* when he started keeping time with his flipper on the crate.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+They sang for an hour.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Silas Stoat slowed beside Paula Puffin and smiled. "The old stories are still alive," Silas Stoat said. "They just wear snow boots now." Paula Puffin laughed softly. "And sometimes a helmet with a pom-pom."
+Not performance — just the genuine kind, two creatures in a stone room with nothing else to do, discovering what their voices could do together. Paula sang the melody; Silas found a second voice underneath. The stone walls, which had seemed bleak, turned out to be excellent at carrying sound. The echoes made them sound like six creatures instead of two.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+After a while there was a knocking on the door.
+
+"Hello?" said a voice from outside. "Is someone in there?"
+
+"Yes," said Paula.
+
+"Are you — all right? You were singing."
+
+"We're fine," said Silas. "Just stuck."
+
+"You sounded — is that two-part harmony?"
+
+"Three parts," said Paula, with professional dignity, "if you count the echo."
+
+A long pause.
+
+"I'll check on the paperwork," said the voice, which belonged to Aldric the committee chair, who had been passing by and had not expected to hear anything cheerful coming from the equipment holding room.
+
+The paperwork cleared in forty minutes. The door opened. Silas and Paula walked out into the cold air of the evening, blinking slightly, unharmed and oddly warm.
+
+"You were *singing*?" said Nora, who had been waiting with appropriate indignation about the whole situation.
+
+"The walls had good acoustics," said Paula.
+
+"You were locked in for four hours under false pretenses and you sang."
+
+"The alternative," said Silas, "was four hours of being miserable, which the walls did not deserve."
+
+Nora looked at them both.
+
+"The paperwork is cleared," she said. "The clinic is fully endorsed. The complaint is dismissed."
+
+"Good," said Paula. "Then we can get back to it tomorrow."
+
+"You're not angry?"
+
+Silas thought about it. "About the situation, yes. About the four hours — they were actually rather nice, in retrospect."
+
+He meant it. Joy is not something the difficult moments can always reach. Sometimes you find it inside the stone walls, singing into excellent acoustics, and it turns out to be a better afternoon than expected.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +118,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 82: Jailhouse Jingle on Ice**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +130,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Jailhouse Jingle on Ice in Frostpeak Valley, Stone Cell Rink, with Silas Stoat and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Jailhouse Jingle on Ice at Stone Cell Rink, featuring Silas Stoat in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a curling scramble; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for stomp-skate rhythm in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Paul and Silas in Prison — Acts 16; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Paul and Silas in Prison — Acts 16; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Stone Cell Rink as friends gather for a curling scramble; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Stone Cell Rink as characters gather for stomp-skate rhythm; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Paul and Silas in Prison — Acts 16, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Paul and Silas in Prison — Acts 16, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

@@ -8,64 +8,141 @@
 
 ## Opening Wink
 
-Tonight the snow fell in slow swirls, like the sky was carefully sprinkling powdered sugar over every rooftop in Frostpeak Valley.
+Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Crystal River Rink** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Riv Robin tightened a scarf, looked up at the tiny crystal flurries, and grinned like tonight might be the best story-night yet.
+**Cleo Coldwater** had been painting the Crystal River for three winters, and she still hadn't gotten it right.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Not wrong, exactly — the paintings were good, creatures asked about them, Barnaby had one hung in the warming hut. But there was something about the Crystal River Rink that kept exceeding what she put on paper. The ice there formed differently than on the built rinks — slower, in the cold quiet of the natural river, and clearer. You could see four feet down through it on a still morning, the river suspended beneath, dark water and white silt and the occasional astonished fish peering up at the sky.
 
-Tonight's valley activity was a playful **snowboard relay**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Cleo Coldwater handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+On a Tuesday morning in late winter, she was setting up her paints at the river's edge when she heard footsteps in the snow behind her.
 
-Then, naturally, things got wobbly.
+She looked up.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+**Riv Robin** was standing at the bank, looking at the ice.
 
-Teddy and Tilda attempted synchronized snow-angels in their boots and accidentally made what looked like two giant pancakes.
+---
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Riv Robin took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **River of Life — Revelation 22**.
+Riv Robin was a small, round-chested robin who had skated the Crystal River Rink every winter for as long as anyone could remember — until three winters ago, when a bad fall on the competition rink had cracked a wing bone. The bone had healed. But the wing had healed slightly differently, and balance was not what it had been, and the competition rink was loud and fast and required a kind of confidence Riv hadn't quite found her way back to.
 
-"Wait," Riv Robin said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+She had watched from the sidelines for three winters. She watched others skate with something that was not quite envy — more like grief, the way you feel about something you loved and are not sure you can return to.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+She had not come to the Crystal River Rink in all that time.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Cleo Coldwater called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+Cleo said nothing. She watched Riv look at the ice.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+The ice was doing what it did on still mornings — holding everything still, reflecting the pale early light, showing the dark river beneath. A single track crossed it from the night before, some small creature who had gone over in the dark.
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"Is it safe?" Riv asked.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Healing joy**.
+"Bjorn checked it yesterday," said Cleo. "It's good. Twelve centimeters, no soft spots."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Riv was quiet.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+"I haven't skated in three winters," she said.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"I know," said Cleo.
 
-As stars brightened overhead, Riv Robin looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"My balance is different now."
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"Probably," said Cleo. "The ice doesn't know that."
 
-No one promised that part, but everyone smiled.
+---
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+Riv sat on the bank and laced her skates. Her hands remembered the motion even when the rest of her felt uncertain. She had laced these skates hundreds of times.
 
+She stood at the edge of the ice and looked at it for a long moment.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Then she stepped on.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+The first three seconds were very unsteady. Her left side — the side of the old injury — took a moment to find where it was. She put a wing out for balance. She did not fall.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Riv Robin slowed beside Cleo Coldwater and smiled. "The old stories are still alive," Riv Robin said. "They just wear snow boots now." Cleo Coldwater laughed softly. "And sometimes a helmet with a pom-pom."
+The fourth second was better.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+She took a push, cautious. Then another. The ice was smooth and slow in the early-morning cold, not like the competition rink's bright hard surface — softer, somehow, more patient. She went ten meters without urgency and found that her legs remembered what her mind had been worried about.
+
+Not the same as before. But not gone.
+
+She went further. The river stretched ahead of her, wide and quiet, bordered by snow-laden pines. The only sounds were her blades and the occasional creak of the ice contracting in the morning cold and, faintly, Cleo's brush moving somewhere behind her on the bank.
+
+She skated.
+
+---
+
+An hour later, she came back to the bank and sat beside Cleo.
+
+Cleo was painting — not Riv, which Riv appreciated. She was painting the river itself: the dark water visible below the ice, the pine shadows, the single track from the night creature.
+
+"It's different," said Riv. "Skating. It's different than it was."
+
+"Yes," said Cleo.
+
+"But it's still there."
+
+"Yes," said Cleo. "The river's still there. The ice is still there. You're still a skater." She paused, considering the painting. "Just a different one than before."
+
+Riv looked at the river beneath the ice — the dark water, the suspended motion, the fish somewhere below in the cold. There was something about the Crystal River that had always felt like this: like something was moving underneath, even when the surface was still.
+
+"Why did you come here to paint?" Riv asked. "You've been here every Tuesday."
+
+"Because I can't get it right," said Cleo. "Every time I paint it, it's better than I got. So I come back."
+
+"What are you trying to get?"
+
+Cleo looked at the ice for a moment.
+
+"The thing under the surface," she said. "The way the river's still moving even when it's frozen. You can see it if you look." She tapped the paper. "But I haven't found the way to show it yet."
+
+---
+
+They sat together in the quiet while Cleo painted and the morning warmed by degrees.
+
+Other creatures began to arrive — the Crystal River Rink was not a secret, but it was not crowded, the way the built rinks were crowded. Wida Wren came at mid-morning and skated her slow careful loops. An otter family arrived and slid rather than skated, which was their preferred method and looked extremely satisfying. Barnaby appeared at noon with a thermos, which he always did on Tuesdays, because Barnaby had determined that Tuesday mornings at the Crystal River Rink were the kind of thing that benefited from a thermos appearing at noon.
+
+Riv skated again in the afternoon — longer this time, and with less worry in it. Her balance was different but it was *hers*, and the river was patient and the ice was clear and she had been away for three winters and was back now.
+
+At some point she realized she was not grieving the old version of herself. She was just skating.
+
+Cleo, watching from the bank between brushstrokes, made a note in the margin of her sketchbook: *the river doesn't stop for the ice. it just waits.*
+
+---
+
+At the end of the afternoon, when the light was going gold and the aurora was beginning its slow stir at the horizon, Riv sat beside Cleo and looked at the painting.
+
+Cleo had gotten closer today than she had before. The dark water under the ice was there, somehow — not painted as water exactly, but as a quality of depth, something moving beneath the still surface.
+
+"That's it," said Riv.
+
+"Almost," said Cleo.
+
+"What's missing?"
+
+Cleo considered. "I think you have to be here to see it," she said. "That's what I keep trying to put in. You have to be standing at the edge and then come on anyway."
+
+Riv looked at the river. She thought about three winters of watching from the sidelines, and the morning on the ice, and the way the balance was different but the skating was still there.
+
+"Healing joy," she said. Not to Cleo exactly — more to herself, or to the river.
+
+"Is that what it is?" said Cleo.
+
+"I think so. Not fixed. Not like before. Just — joy that's come through something." She paused. "The river kept going under the ice the whole time I wasn't skating."
+
+"It did," said Cleo. "It always does."
+
+The aurora was fully up now — the full spread of rose and green and that particular blue-white that only came at the height of the winter sky, when the light was doing everything it knew how to do. It reflected off the Crystal River ice in long wavering bands, and the dark water beneath the surface caught it too, dimly, as if the river remembered being open and was showing what it could reach of the light.
+
+Sixty creatures, and then eighty, came to the Crystal River Rink that evening — word had traveled that the ice was perfect and the aurora was extraordinary and Barnaby had a second thermos, and this was all anyone needed. They skated until the cold deepened and the stars appeared above the aurora and the river ice glowed with everything it was reflecting.
+
+Healing joy is the kind that doesn't erase what was hard. It holds what was hard inside it, the way the river holds its motion under the ice — still there, still moving, even when you couldn't see it. And one morning you come to the bank and lace your skates and step on anyway, and the river is glad you came, and the ice holds you, and the joy that was waiting is still waiting, patient as frozen water over a living river.
+
+It was always going to be here. It just needed you to come back.
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +154,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 100: River of Life Ice Rink**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +166,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
-**Cover Illustration:**  
-> River of Life Ice Rink in Frostpeak Valley, Crystal River Rink, with Riv Robin and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+**Cover Illustration:**
+> Riv Robin (small round robin) first steps onto Crystal River Rink ice, wings slightly spread for balance; below the ice the dark river is faintly visible; Cleo Coldwater watching from the snowy bank with paintbrush; early-morning pale gold light, cozy storybook warmth.
 
-**Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a snowboard relay; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+**Scene 1 — The River Bank:**
+> Cleo Coldwater painting at the edge of Crystal River Rink on a quiet Tuesday morning; Riv Robin arriving and standing at the ice's edge, looking down at the transparent ice with dark river visible below; wonder and hesitation, soft winter light, intimate medium shot.
 
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by River of Life — Revelation 22; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+**Scene 2 — First Steps Back:**
+> Riv Robin on the ice — cautious first push, left wing out for balance, uncertainty turning to steadiness; the transparent ice reflecting pale sky; pine trees banking the river; quiet joy beginning to arrive, medium close shot.
 
-**Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+**Scene 3 — Aurora Evening on Crystal River:**
+> Eighty creatures skating the Crystal River Rink under full aurora — rose and green light reflected in the clear ice, dark river movement faintly visible below; Wida Wren in slow loops, otter family sliding, Barnaby with thermos, Riv Robin skating freely; aurora-lit warmth and wonder, wide children's book illustration style.
 
 ---
 
 ## Video Prompts
 
-**Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Crystal River Rink as friends gather for a snowboard relay; soft orchestral music, whimsical family animation.
+**Opening Sequence:**
+> Slow aerial descent over Crystal River in early morning — ice surface catching pale light, dark river faintly visible below; push-in on Cleo Coldwater painting at the bank; then footsteps in the snow, and Riv Robin arrives at the edge; quiet orchestral music, cozy cinematic animation.
 
-**Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from River of Life — Revelation 22, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+**Challenge + Heart Turn:**
+> Close-up on Riv Robin's skate blade at the edge of the ice; her face — three winters of watching, the healed wing, the uncertainty; then the step onto the ice; shaky first seconds, wing out, the slow finding of balance; close-up of her face when she realizes the skating is still there; gentle, emotional, snow particles drifting.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

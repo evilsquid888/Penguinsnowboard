@@ -8,64 +8,71 @@
 
 ## Opening Wink
 
-The moon wore a silver halo, the cocoa kettles hissed cheerfully, and somewhere in the dark a seal clapped for absolutely no reason.
+Tonight's forecast: 30% snowfall, 70% giggles, and a 100% chance somebody forgets where they parked their skis.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Lamp Ridge** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Ollie Owl tightened a scarf, looked up at the powder-soft snowfall, and grinned like tonight might be the best story-night yet.
+The Lamp Ridge Night Slalom was the valley's most dramatic event: ten gates descending the ridge, each marked by a hanging lantern, and a strict rule that each racer must carry their own oil lamp and keep it burning throughout the run. An unlit lamp at any gate meant disqualification. It was beautiful and it required preparation.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+**Ollie Owl** had done it successfully for four consecutive winters.
 
-Tonight's valley activity was a playful **sled sprint**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Willa Wobble handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+He was a small barn owl with enormous eyes well-suited to night skiing and an extremely organized approach to preparation. He filled his lamp before every session. He checked the wick. He kept a spare wick in his jacket pocket. He had, over four winters, never disqualified.
 
-Then, naturally, things got wobbly.
+His friend group that year included five other racers who were doing the Night Slalom for the first time. **Willa Wobble** was helping coach the preparation.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+Three of the five were extremely ready. Two were not.
 
-Finnegan announced a brilliant plan, forgot the middle of the plan, then improvised a finale involving three cones and a fish cracker.
+The two who were not ready were not careless creatures — they were just optimistic in the way that first-timers sometimes are. They had their lamps. They planned to fill them before the race. They had not quite gotten around to checking the wicks or acquiring the spare wicks or thinking through what would happen if the wind caught the flame at gate four, which happened to everyone at gate four because of how the ridge funneled the air.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Ollie Owl took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Ten Virgins — Matthew 25**.
+"Can I borrow some oil if I run low?" one of them, a young fox named Telo, asked Ollie on the day of the race.
 
-"Wait," Ollie Owl said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+Ollie thought carefully about this.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"No," he said.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Willa Wobble called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+Telo looked surprised.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"Not because I don't want to help you," said Ollie. "But because I measured my oil for my lamp. Not yours and mine. I don't have extra. And if I gave you some in the middle of the race, I'd run out before the end."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+He paused.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Ready hearts**.
+"Fill your lamp now. Check the wick now. Get a spare wick now. There's still an hour."
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+Telo went to fill his lamp.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+---
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+**Willa** had watched the exchange. When the preparations were done and the six racers were at the starting line, she asked Ollie about it.
 
-As stars brightened overhead, Ollie Owl looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"Was that hard?" she said. "Not sharing?"
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"Honestly, yes," said Ollie. "I don't like saying no to a friend." He looked at his lamp — full, wick trimmed, burning steadily. "But I couldn't give him what I'd prepared without underpreparing myself. And telling him to go fill his own was more useful than giving him my spare so he didn't have to."
 
-No one promised that part, but everyone smiled.
+"Ready hearts," said Willa.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Is that what it's called?"
 
+"The kind of heart that has oil in the lamp," she said. "You can't borrow someone else's ready heart. It doesn't work that way. You have to fill your own."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+The Night Slalom began at sundown. Ollie went down clean — lamp burning at every gate, the ridge's wind gusted at gate four and his flame dipped but held, because he'd trimmed the wick correctly and there was enough oil.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Telo went down clean too. He had filled his lamp, checked the wick, gotten a spare. His preparation had been late, but it had been his own, and his flame held.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Ollie Owl slowed beside Willa Wobble and smiled. "The old stories are still alive," Ollie Owl said. "They just wear snow boots now." Willa Wobble laughed softly. "And sometimes a helmet with a pom-pom."
+At the bottom, they collected their lamps and stood in the cold and looked back up at the ten lanterns still hanging on the ridge in the dark, marking where they'd been.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"I should have prepped earlier," said Telo.
+
+"Yes," said Ollie. "But you prepped. That's the part that mattered."
+
+A ready heart isn't one that never needed reminding. It's one that, when reminded, actually goes and fills the lamp.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +84,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 96: Oil for the Snow Lamps**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +96,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Oil for the Snow Lamps in Frostpeak Valley, Lamp Ridge, with Ollie Owl and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Oil for the Snow Lamps at Lamp Ridge, featuring Ollie Owl in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a sled sprint; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for lantern slalom in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Ten Virgins — Matthew 25; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Ten Virgins — Matthew 25; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Lamp Ridge as friends gather for a sled sprint; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Lamp Ridge as characters gather for lantern slalom; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Ten Virgins — Matthew 25, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Ten Virgins — Matthew 25, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

@@ -8,64 +8,77 @@
 
 ## Opening Wink
 
-It was one of those glittering nights when mittens went missing, friends found them anyway, and everything felt possible.
+Frostpeak had one rule for evenings like this: cocoa first, courage second, and snacks always nearby.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Meadow Run** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Shira Sheep tightened a scarf, looked up at the tiny crystal flurries, and grinned like tonight might be the best story-night yet.
+**Shira Sheep** had gotten lost on the Meadow Run three times before, and each time **Nora Snowmane** had found her.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+This was not a coincidence.
 
-Tonight's valley activity was a playful **ski slalom**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Nora Snowmane handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+Nora was the valley's head trail guide — the one who knew every run, every fork, every place where the path felt obvious but wasn't, and every creature who was likely to take the wrong turn. She had a specific whistle: two short, one long, one short, a sequence that carried beautifully across the snowfields and could be heard from half a kilometer in most conditions. Every creature she guided knew her whistle.
 
-Then, naturally, things got wobbly.
+Shira knew Nora's whistle better than anyone, because she had needed it more than most.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+The first time she got lost was in her first winter — she'd taken the east fork of the Meadow Run by mistake, which looked like the main path but wasn't, and she'd been lost for forty minutes in the gathering dark before she heard the whistle: two short, one long, one short.
 
-Herschel the Walrus claimed he was only there for safety oversight, but everyone noticed the safety oversight looked exactly like a cocoa cart.
+The second time was in a white-out, which could happen to anyone. She'd followed the sound of the whistle home through zero visibility.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Shira Sheep took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **The Good Shepherd — John 10**.
+The third time — which Shira was embarrassed about — was a clear day. She'd been confident she knew the route, had taken the west variant to try something new, had gotten turned around in the gully section, and had sat in the snow for fifteen minutes feeling foolish before the whistle came.
 
-"Wait," Shira Sheep said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"You can't hear it if you're too far," said Nora, when she found her. "That's the only rule. Stay in whistle range."
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"How do I know if I'm in whistle range?"
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Nora Snowmane called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"You'll hear it," said Nora. "If you're not hearing it, you've gone too far."
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+---
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+The fourth time was different.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Being known and guided**.
+It was the longest run of the season — the full Meadow circuit, eighteen kilometers, a route Shira had done enough times to feel confident. She was well into the back half when the weather shifted: not a white-out, but a blowing drift that reduced visibility and shifted the snow surface enough to make familiar landmarks look strange.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+She stopped. She looked at the terrain.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+She listened.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+Two short, one long, one short.
 
-As stars brightened overhead, Shira Sheep looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+Not close — maybe four hundred meters, coming from the northwest. Nora, on the trail somewhere ahead, running the circuit herself, going at her own pace.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+Shira adjusted her direction toward the whistle. Nora's circuit intersected the Meadow Run at the far gate. She just needed to follow the sound.
 
-No one promised that part, but everyone smiled.
+She came out at the far gate where Nora was resting with her thermos.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"I heard your whistle," said Shira.
 
+Nora looked at her. "I wasn't whistling for you," she said. "I was just whistling."
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Shira thought about this. "You always whistle on the circuit."
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+"Yes."
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Shira Sheep slowed beside Nora Snowmane and smiled. "The old stories are still alive," Shira Sheep said. "They just wear snow boots now." Nora Snowmane laughed softly. "And sometimes a helmet with a pom-pom."
+"And I've been listening for it."
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+"Yes," said Nora again. She handed Shira a cup of tea from the thermos. "That's how it works. You learn the sound. Then when you need it, you can find it."
+
+Shira held the tea and thought about four times: the dark first winter, the white-out, the foolish clear day, and now — not lost at all, just uncertain, using the known sound to navigate.
+
+"What if I'm somewhere the whistle can't reach?" she said.
+
+"Then you hold still and wait," said Nora. "Moving when you can't hear the guide makes the distance worse. Holding still, the guide comes to you."
+
+Shira drank her tea. The snow drifted around them. The whistle sound was in her ear now, internalized — two short, one long, one short. She would recognize it anywhere.
+
+Being known and guided doesn't mean never getting uncertain. It means there's a sound you know, and you've learned to listen for it.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +90,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 94: The Good Shepherd Ski Whistle**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +102,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The Good Shepherd Ski Whistle in Frostpeak Valley, Meadow Run, with Shira Sheep and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The Good Shepherd Ski Whistle at Meadow Run, featuring Shira Sheep in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a ski slalom; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for shepherd ski calls in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by The Good Shepherd — John 10; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by The Good Shepherd — John 10; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Meadow Run as friends gather for a ski slalom; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Meadow Run as characters gather for shepherd ski calls; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from The Good Shepherd — John 10, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from The Good Shepherd — John 10, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

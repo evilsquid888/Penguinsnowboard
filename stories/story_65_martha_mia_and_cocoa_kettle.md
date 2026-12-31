@@ -8,64 +8,107 @@
 
 ## Opening Wink
 
-Tonight the snow fell in slow swirls, like the sky was carefully sprinkling powdered sugar over every rooftop in Frostpeak Valley.
+If moonbeams had mittens, this would be the night they came out to clap for the valley.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Cocoa Cottage** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Martha Marmot tightened a scarf, looked up at the gold-and-violet sunset haze, and grinned like tonight might be the best story-night yet.
+**Willa Wobble** had come to Cocoa Cottage on a Tuesday afternoon to visit, and the sisters were very different about it.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+**Mia Mink** took Willa's coat at the door and sat down immediately, cross-legged on the floor cushions, and said: "Tell me everything. How was the north face this morning? And the thing with the Nestling Flock — did it resolve?"
 
-Tonight's valley activity was a playful **ice-dance parade**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Mia Mink handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+Willa sat down too, and they were immediately deep in conversation — the comfortable, unhurried kind, where one story leads to another and before you know it an hour has gone by and you haven't moved.
 
-Then, naturally, things got wobbly.
+**Martha Marmot**, meanwhile, was in the kitchen.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+Martha was making cocoa — good cocoa, the real kind, with the good dark powder and the milk warmed to exactly the right temperature and the tiny pinch of salt that made all the difference. She was also arranging the biscuits on the good plate (the round one with the blue border, which she only brought out for proper guests), warming the second cup in case the first one cooled too quickly, and wondering why she was doing all of this alone.
 
-Teddy and Tilda attempted synchronized snow-angels in their boots and accidentally made what looked like two giant pancakes.
+She came to the kitchen doorway and looked at Mia and Willa on the floor cushions, laughing about something.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Martha Marmot took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Mary and Martha — Luke 10**.
+"Mia," she said.
 
-"Wait," Martha Marmot said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+Mia looked up.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+"The biscuits need arranging."
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Mia Mink called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"They'll be fine," said Mia.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"The second cocoa needs watching."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+"Willa doesn't mind waiting."
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Presence over fussing**.
+"I don't mind at all," said Willa cheerfully.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"Someone," said Martha, in the tone of someone who has been extremely patient and is ending that phase, "should be helping."
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+A small silence.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+"Martha," said Willa, gently, "come sit down."
 
-As stars brightened overhead, Martha Marmot looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"The kettle—"
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+"Has a whistle," said Willa. "We'll hear it."
 
-No one promised that part, but everyone smiled.
+"The biscuit arrangement—"
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"Is already lovely," said Willa. "I can see it from here. The round plate with the blue border. It's perfect."
 
+Martha looked at the plate she had been about to improve. It did look nice, actually.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"Sit," said Willa. "I came to see *you*, not the biscuits."
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Martha stood in the doorway for another moment. She was aware, dimly, that she was arguing for the right to remain stressed in her own kitchen, which was not the triumph it felt like from the inside.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Martha Marmot slowed beside Mia Mink and smiled. "The old stories are still alive," Martha Marmot said. "They just wear snow boots now." Mia Mink laughed softly. "And sometimes a helmet with a pom-pom."
+She sat down.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+The kettle whistled. Mia got up, poured the cocoa with approximately sixty percent of Martha's precision (she only added the tiny pinch of salt because Martha said it from the floor, pointedly), and handed around the good cups.
+
+The biscuits were on the round plate, un-rearranged.
+
+The cocoa was warm.
+
+And Willa was talking about the north face, about the way the light had been in the trees this morning, and the thing with the Nestling Flock had resolved beautifully actually, and the afternoon passed the way afternoons should when there is someone worth talking to and the cocoa is warm and nobody is arranging biscuits when they could be listening instead.
+
+---
+
+Later, when Willa had gone home and the good cups were being washed, Martha was quiet.
+
+"She didn't care about the biscuit arrangement," she said.
+
+"No," said Mia.
+
+"She came to talk."
+
+"Yes."
+
+"And I spent the first forty minutes not talking."
+
+Mia dried a cup carefully. "You made very good cocoa, though."
+
+Martha took the cup from her. "The biscuits were fine without rearranging."
+
+"They really were," Mia agreed. "The blue-border plate does all the work."
+
+"I know that," said Martha. "I just — when there's a guest, I feel like everything has to be — exactly—"
+
+"Ready," said Mia. "But Martha. *You're* what she comes for. Not the readiness."
+
+Martha looked at the stack of good cups on the drying rack. She thought about the forty minutes of conversation she'd missed while standing in the kitchen doorway worrying about biscuits.
+
+"Next time," she said, "I'll sit first."
+
+"And the kettle?"
+
+"Has a whistle," said Martha. "Apparently."
+
+They both laughed, and the cottage was warm, and it was a good Tuesday.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +120,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 65: Martha, Mia, and the Cocoa Kettle**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +132,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Martha, Mia, and the Cocoa Kettle in Frostpeak Valley, Cocoa Cottage, with Martha Marmot and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Martha, Mia, and the Cocoa Kettle at Cocoa Cottage, featuring Martha Marmot in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
-**Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a ice-dance parade; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+**Scene 1 — Winter Challenge Begins:**
+> Martha Marmot fussing alone in the Cocoa Cottage kitchen over the good biscuit plate and perfectly warmed cocoa, while Mia Mink and guest Willa Wobble sit laughing on floor cushions in the next room, cinematic wide shot.
 
-**Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Mary and Martha — Luke 10; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+**Scene 2 — The Wobbly Problem:**
+> Martha standing in the kitchen doorway with the almost-rearranged biscuit plate, realizing she is arguing for the right to stay stressed while Willa gently says "I came to see you, not the biscuits" — cozy cottage interior, warm lantern light, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
-**Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Cocoa Cottage as friends gather for a ice-dance parade; soft orchestral music, whimsical family animation.
+**Opening Sequence:**
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Cocoa Cottage where Martha Marmot fusses alone in the kitchen with the good biscuit plate while Mia and Willa's laughter drifts in from the floor cushions; whimsical orchestral music, cozy cinematic animation.
 
-**Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Mary and Martha — Luke 10, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+**Challenge + Heart Turn:**
+> Martha stands in the kitchen doorway with the almost-rearranged biscuit plate, arguing (to herself) for the right to stay stressed, until Willa says gently "I came to see you, not the biscuits" and "the kettle has a whistle"; Martha sits down, Mia pours the cocoa with approximately sixty percent of Martha's precision, and the afternoon becomes what it was supposed to be: warm, unhurried, present.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

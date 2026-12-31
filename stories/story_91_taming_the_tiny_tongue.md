@@ -8,64 +8,73 @@
 
 ## Opening Wink
 
-The moon wore a silver halo, the cocoa kettles hissed cheerfully, and somewhere in the dark a seal clapped for absolutely no reason.
+Some nights the wind whistles; tonight it hummed like it knew a secret worth sharing.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Commentator Booth** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Jem Jay tightened a scarf, looked up at the sparkling moon frost, and grinned like tonight might be the best story-night yet.
+**Jem Jay** was the valley's new race commentator, and he was learning, the hard way, about the weight of words.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+He had a gift for it — the commentary voice, the quick read, the ability to describe what was happening on the course in real time in a way that made even creatures who could see perfectly well feel like they were seeing it better. He was funny and specific and warm, and the valley had chosen him enthusiastically for the Commentator Booth at the end of last season.
 
-Tonight's valley activity was a playful **cross-country challenge**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Willa Wobble handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+What he had not fully accounted for was this: the Commentator Booth's microphone broadcast to the whole valley. Every word he said went everywhere.
 
-Then, naturally, things got wobbly.
+This was fine when he was good. He was often very good.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+It was a problem on the Tuesday when he said — without thinking, just filling a pause, just making the commentary lively — that a particular rider's form in the upper gate sequence was "hilariously wrong" and had speculated comically about whether the rider had been "taught by someone who'd never seen a gate before."
 
-Finnegan announced a brilliant plan, forgot the middle of the plan, then improvised a finale involving three cones and a fish cracker.
+The rider was Pip Starling.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Jem Jay took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **James 3**.
+Pip was nineteen. She had been training for two years. Her gate form had, in fact, improved significantly from the previous season, and she had been working on it carefully and consistently. She heard the commentary from the course. She did not laugh. She skied to the finish with her head down and did not speak to anyone for the rest of the event.
 
-"Wait," Jem Jay said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+**Willa Wobble** found Jem afterward.
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+She did not shout at him. Willa never shouted. She simply explained, clearly and without drama, what Pip had heard and what it had cost her — not just the event, but the confidence she'd been building carefully for months.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Willa Wobble called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"I was trying to be funny," said Jem.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"I know," said Willa. "That's the part to think about."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+---
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Kind words**.
+Jem thought about it for a long time.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+He thought about the microphone. He thought about how commentary that seemed casual to him was permanent to whoever it was about — it existed in the air and then in memory and you couldn't unsay it once it was out. He thought about a tiny spark hitting a forest of dry pine, which was what James 3 talked about: a small thing that starts big fires.
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+He went to find Pip.
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+She was at the rink, practicing alone. She saw him coming and her expression did the complicated thing that expressions do when you're not sure if you're ready to talk to someone yet.
 
-As stars brightened overhead, Jem Jay looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+"I said something unkind," Jem said. "Not because I was trying to hurt you. But it did, and I should have been paying more attention."
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+Pip was quiet.
 
-No one promised that part, but everyone smiled.
+"Your gate form," he said, "has improved significantly this season. I know because I've been watching the events all year, and the upper sequence improvement is visible on replay. I should have said that instead."
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+Another quiet.
 
+"You didn't have to come find me," said Pip.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+"Yes I did," said Jem. "The microphone goes everywhere. Which means my carelessness went everywhere. The apology should too."
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Pip looked at him for a long moment.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Jem Jay slowed beside Willa Wobble and smiled. "The old stories are still alive," Jem Jay said. "They just wear snow boots now." Willa Wobble laughed softly. "And sometimes a helmet with a pom-pom."
+"Thank you," she said.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+She went back to her practice. Jem walked back to the Commentator Booth.
+
+He taped a note to the microphone: *This goes everywhere. Choose accordingly.*
+
+He looked at it every event after that. It helped. The commentary got better — not less funny, because Jem was genuinely funny and that was part of what made it good. But funnier at the mountain and the conditions and the general chaos of competitive skiing, not at the riders. A small rudder, steered consistently, changes the whole direction of the ship.
+
+Kind words cost nothing. Careless ones cost more than you expect.
+
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +86,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 91: Taming the Tiny Tongue**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +98,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> Taming the Tiny Tongue in Frostpeak Valley, Commentator Booth, with Jem Jay and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> Taming the Tiny Tongue at Commentator Booth, featuring Jem Jay in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a cross-country challenge; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for announcer practice in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by James 3; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by James 3; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Commentator Booth as friends gather for a cross-country challenge; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Commentator Booth as characters gather for announcer practice; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from James 3, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from James 3, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 

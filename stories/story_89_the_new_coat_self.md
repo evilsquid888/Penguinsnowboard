@@ -8,64 +8,65 @@
 
 ## Opening Wink
 
-It was one of those glittering nights when mittens went missing, friends found them anyway, and everything felt possible.
+If moonbeams had mittens, this would be the night they came out to clap for the valley.
 
 ## The Story
 
-By the time evening bells chimed in Frostpeak Valley, every path to **Costume Cabin** glimmered with lantern light. Snowflakes drifted in that dreamy, unhurried way that makes everybody walk softer and talk gentler. Cole Cat tightened a scarf, looked up at the gold-and-violet sunset haze, and grinned like tonight might be the best story-night yet.
+**Cole Cat** had a habit of thinking his old self was still the current one, and **Cleo Coldwater** was the one who helped him figure out that it wasn't.
 
-"Slide into it!" came a voice from up the trail, followed by laughter and the sound of boots crunching over fresh powder. Soon friends gathered in a cheerful crowd—some with boards over their shoulders, some balancing skis, some carrying baskets of warm rolls wrapped in cloth so they stayed toasty.
+Cole was a grey-and-white cat who had been at Frostpeak Valley for four winters. In his first two winters, he'd had a reputation for being short-tempered — quick to frustration, quick to blame, the kind of creature who made a bad remark before thinking and then felt bad about it afterward. He'd worked on it. He'd actually genuinely worked on it. By his third winter he was meaningfully better, and his fourth winter was going well.
 
-Tonight's valley activity was a playful **figure-skating showcase**, not for trophies, but for teamwork. A banner flapped overhead. Bells twinkled from a nearby pine. Even the little ones stood extra tall, trying to look very official. Cleo Coldwater handed out glow-sticks and whispered, "No matter what happens, we keep it kind and cozy." Everybody nodded.
+The problem was that he still carried the old self around like a coat he'd forgotten to take off. When he made a mistake — which everyone does — he heard the old self's voice saying *see, you haven't changed at all*. When someone teased him lightly about something he'd said two winters ago, he felt it as if it were yesterday.
 
-Then, naturally, things got wobbly.
+He mentioned this to Cleo one afternoon at the Costume Cabin — the small lodge annex where riders stored seasonal gear and the valley kept its collection of competition costumes for the annual Fancy Dress Ski.
 
-The route markers were slightly mixed up, one team forgot where the turn was, and Finnegan gave three dramatic instructions at once. "Left-ish! No, right-ish! Actually... confidence-ish!" he cried, pointing in three directions and somehow nearly tripping over a bucket of fish crackers.
+Cleo was sorting through costume pieces with great concentration. She held up a magnificent old wolf costume — enormous fluffy grey suit, clearly from many seasons ago.
 
-Herschel the Walrus claimed he was only there for safety oversight, but everyone noticed the safety oversight looked exactly like a cocoa cart.
+"Who does this remind you of?" she said.
 
-For a minute, the valley felt noisy and tangled. Friends talked over each other. A few little riders looked worried. Someone muttered, "Maybe we should quit and try tomorrow." But Cole Cat took a deep breath, listened to the wind, and remembered the old story this adventure was built from: **Colossians 3**.
+"No one currently?" said Cole.
 
-"Wait," Cole Cat said, raising one mittened flipper. "Let's do this the heart-way first." That made everybody pause.
+"Exactly. Someone wore this. It was their thing. But they outgrew it, or they changed, or they moved on. And the costume stayed here." She put it back. "The costume is not the creature."
 
-So they reset the moment with small, brave choices. One group relit lanterns and lined them along the safe trail. Another checked in with younger riders. Barnaby organized a snack station labeled **COURAGE CRACKERS** in glitter pen. Willa re-tied loose straps and quietly reminded everyone, "The smallest step is still a step."
+Cole looked at the rack of old costumes.
 
-As the crowd settled, something changed in the air. The panic melted. Conversation softened. The challenge that looked huge became a puzzle friends could solve together. Cleo Coldwater called out steady directions. Bjorn paced the edge like a gentle guardian. Cleo sketched quick map arrows in the snow with the tip of her board.
+"You're saying I'm wearing an old costume," he said.
 
-When the next round began, it looked almost magical. Skis carved silver lines. Boards kicked up sparkling spray. Tiny helmets bobbed through turns like bright winter berries. Seals clapped in perfect rhythm. A narwhal cheer erupted from the frozen lake, completely off-tempo and absolutely appreciated.
+"I'm saying you *think* you are," said Cleo. "But look at what you actually put on every day." She found a piece of paper in her jacket — a habit of hers, always paper — and started listing. "Last Tuesday: you waited for the whole group to arrive before starting the session. Two weeks ago: you apologized to Bjorn before he had to ask. Last month: you stopped and helped the young narwhal Beryl's nephew figure out his boot binding even though you were in a hurry."
 
-Halfway through, one rider slipped near a bend. Before fear could grow, two teammates linked paws, steadied them, and kept moving together. The whole crowd cheered—not because it was flashy, but because it was kind. That, everyone agreed, was the real gold medal move.
+Cole stared at the list.
 
-By the final bell, cheeks were rosy, mittens were frosty, and hearts felt bigger than when the night began. They had finished the challenge, yes—but more importantly, they had lived the lesson: **Put on kindness daily**.
+"I didn't think anyone noticed those," he said.
 
-Afterward, everyone circled up near the cocoa fires. Steam curled from mugs. Someone passed cinnamon fish-cookies. Teddy and Tilda performed a short interpretive dance called *The Avalanche of Hugs* that ended with both of them giggling on a snowbank.
+"I notice everything," said Cleo. "It's my thing." She folded the paper. "Cole. You've been wearing the new coat for two years. The old one's in the costume rack."
 
-"You know what I love?" said Nora softly. "How this valley always remembers people matter more than perfect plans."
+---
 
-"I do enjoy perfect plans," Bjorn replied, adjusting his scarf with dignity. "But I enjoy people more." That earned a happy round of applause and one dramatic horn-blast from Captain Prism.
+He thought about this for the next week.
 
-As stars brightened overhead, Cole Cat looked around at friends bundled in quilts and moonlight. The old story from long ago had become a new story tonight—full of laughter, courage, and warm-hearted choices on a cold mountain evening.
+The idea that character was something you chose to put on — something you decided each morning — was both more demanding and more hopeful than he'd expected. More demanding because it meant you had to choose, every day; you couldn't rely on having done it yesterday. More hopeful because it meant yesterday's coat was genuinely gone. You could put on something new.
 
-"Tomorrow," Barnaby declared, lifting his cocoa mug, "we do it again. Maybe with fewer accidental cartwheels."
+He started doing it consciously.
 
-No one promised that part, but everyone smiled.
+Every morning, before the day started, he thought for a moment about what he wanted to put on: patience, kindness, the willingness to wait. Not because he felt these things automatically — sometimes he didn't — but because he chose them. The way you choose a coat off the rack and put it on and go out into the cold.
 
-And when they finally headed home, the valley grew quiet in the sweetest way: tracks in fresh snow, lanterns dimming one by one, and sleepy little voices retelling favorite moments all the way to bed.
+"You seem different," said Bjorn, after two weeks.
 
+"I'm wearing the new coat," said Cole.
 
-Before the group packed up, Cleo suggested one last "kindness lap" with no timer at all. Riders paired up—fast with slow, confident with wobbly, chatty with shy. They practiced cheering for every small win: a clean turn, a brave retry, a shared mitten, a steady breath after a stumble. It turned out the quietest lap of the night was somehow the most exciting.
+Bjorn looked at him for a moment. "Right," he said, in the tone of someone who didn't quite follow but was willing to believe it was meaningful.
 
-Then Herschel rolled in his cocoa cart with a little bell and announced, "Post-adventure reflections and marshmallow logistics now open!" One by one, friends shared what they learned. Some said they learned patience. Some said they learned to ask for help earlier. One tiny otter said, "I learned that falling down is less scary when somebody already has a hand out." Everybody agreed that was excellent wisdom.
+Cleo, skating past, gave Cole a small nod. She had noticed.
 
-On the walk back, the sky stretched wide and deep like velvet, and the stars looked close enough to count. Cole Cat slowed beside Cleo Coldwater and smiled. "The old stories are still alive," Cole Cat said. "They just wear snow boots now." Cleo Coldwater laughed softly. "And sometimes a helmet with a pom-pom."
+The costume rack at Costume Cabin held a lot of old things. None of them had to be worn today. Every morning is a new chance to choose the coat that fits who you actually want to be.
 
-At the edge of the village, porch lights blinked on in warm gold rows. Scarves were shaken out, boards were stacked, and sleepy yawns spread faster than rumors at breakfast. Frostpeak settled into its midnight hush, holding tonight's lesson like a glowing ember: strong enough to keep, gentle enough to share.
+---
 
 ---
 
 ## Cozy Landing
 
-When life feels slippery, you can slow down, breathe deep, and choose the kind next step. Kindness turns confusion into courage, and courage turns cold nights warm.
+When life feels slippery, you can always slow down, choose love, and take the next brave step together.
 
 ## Allegory Fun Alignment (Revision Pass 2)
 
@@ -77,7 +78,7 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 - What made you giggle most in **Story 89: The New Coat Self**?
 - Which character would you bring on your snowy adventure tonight?
-- If you made a sequel, what funny winter challenge would happen next?
+- What winter sport would you add to this story next time?
 
 ## Fun Theme Checklist (Revision Pass 1)
 
@@ -89,39 +90,39 @@ When life feels slippery, you can slow down, breathe deep, and choose the kind n
 
 ## Goodnight Blessing
 
-*May your heart be steady when plans get wobbly.*  
-*May your kindness shine brighter than any lantern.*  
-*May your dreams be soft as fresh snow and warm as cocoa by the fire.*  
-*Goodnight, little rider. Sleep safely, sleep deeply, sleep full of wonder.*
+*May your heart stay brave and gentle.*  
+*May your words be warm like cocoa.*  
+*May your dreams be full of bright snow and brighter kindness.*  
+*Goodnight, little rider. Sleep soft.*
 
 ---
 
 ## Image Prompts
 
 **Cover Illustration:**  
-> The New Coat Self in Frostpeak Valley, Costume Cabin, with Cole Cat and friends under glowing lanterns, cozy snowfall, playful motion, and warm storybook lighting; whimsical children's illustration style.
+> The New Coat Self at Costume Cabin, featuring Cole Cat in a cozy storybook winter scene with glowing lanterns, playful motion, soft snowfall, and warm bedtime color grading.
 
 **Scene 1 — Winter Challenge Begins:**  
-> Frostpeak crowd preparing for a figure-skating showcase; colorful skis and snowboards, scarf flutter, smiling faces, mountain twilight, cinematic wide shot.
+> Friends preparing for costume skiing in Frostpeak Valley, colorful boards/skis, scarf flutter, happy crowd, cinematic wide shot.
 
 **Scene 2 — The Wobbly Problem:**  
-> Mid-story mix-up inspired by Colossians 3; characters helping each other, snow spray, expressive reactions, gentle humor, medium character shot.
+> Mid-story challenge moment inspired by Colossians 3; characters reacting with humor and teamwork, snow spray and expressive faces, medium shot.
 
 **Scene 3 — Cozy Victory Circle:**  
-> Aurora-lit ending with cocoa mugs, group laughter, glowing lodge lights, snowy textures, comforting bedtime mood.
+> Sunset/aurora ending with the group sharing cocoa and laughter, safe and peaceful lodge glow, detailed children's book style.
 
 ---
 
 ## Video Prompts
 
 **Opening Sequence:**  
-> Aerial glide over Frostpeak Valley at dusk, descending toward Frostpeak Valley, Costume Cabin as friends gather for a figure-skating showcase; soft orchestral music, whimsical family animation.
+> Establishing aerial of Frostpeak Valley at twilight, then push-in to Costume Cabin as characters gather for costume skiing; whimsical orchestral music, cozy cinematic animation.
 
 **Challenge + Heart Turn:**  
-> A playful setback creates confusion, then the group remembers the lesson from Colossians 3, coordinates kindly, and turns chaos into teamwork; include close-ups and drifting snow particles.
+> The group faces a playful setback, remembers the lesson from Colossians 3, and shifts from panic to teamwork; include close-ups, snow particles, and gentle humor.
 
 **Triumphant Bedtime Close:**  
-> The challenge completed, friends share cocoa by lantern light, aurora sweeping overhead, slow pullback to a peaceful mountain night for a sleepy ending.
+> Golden-blue sunset, completed challenge, cocoa mugs clink, aurora overhead, slow calming camera pullback for bedtime landing.
 
 ## Cinematic Prompt Enhancers (Phase 3)
 
