@@ -167,8 +167,8 @@ After edits, verify:
 
 ## EXPANDED COLLECTION NOTE
 
-The project now includes an expanded **100-story** collection.
+The project now includes an expanded **105-story** collection.
 - Core Story Guide table above highlights the foundational first 20 stories.
-- For the full linked list of stories 1–100, see [FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md](FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md).
+- For the full linked list of stories 1–105, see [FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md](FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md).
 - Each story exists as an individual file in [`stories/`](stories) and includes a Goodnight Blessing plus image/video prompts.
 

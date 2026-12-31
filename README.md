@@ -1,9 +1,9 @@
 # Penguins on Snowboards & Polar Bears on Skis
-## 100 Bedtime Stories from Frostpeak Valley
+## 105 Bedtime Stories from Frostpeak Valley
 
 ---
 
-A collection of 100 original bedtime stories set in the snowy, magical world of **Frostpeak Valley** — where penguins ride snowboards, polar bears carve the slopes on skis, and winter creatures bring giggles to every trail. Each story is a playful winter allegory inspired by a beloved Bible story, reimagined with wonder, warmth, and just the right amount of silliness for little dreamers.
+A collection of 105 original bedtime stories set in the snowy, magical world of **Frostpeak Valley** — where penguins ride snowboards, polar bears carve the slopes on skis, and winter creatures bring giggles to every trail. Each story is a playful winter allegory inspired by a beloved Bible story, reimagined with wonder, warmth, and just the right amount of silliness for little dreamers.
 
 Each story includes **image prompts** and **video prompts** for bringing the tales to life visually, plus a soothing **Goodnight Blessing** to close each night.
 
@@ -11,7 +11,7 @@ Each story includes **image prompts** and **video prompts** for bringing the tal
 
 ---
 
-## All 100 Stories
+## All 105 Stories
 
 | # | Title | Bible Inspiration | Theme |
 |---|---|---|---|
@@ -115,6 +115,11 @@ Each story includes **image prompts** and **video prompts** for bringing the tal
 | 98 | [Friend at Midnight Cocoa](stories/story_98_friend_at_midnight_cocoa.md) | Friend at Midnight | Keep asking |
 | 99 | [The New Sky Snow Carnival](stories/story_99_new_sky_snow_carnival.md) | A New Heaven & New Earth | Everything made new |
 | 100 | [River of Life Ice Rink](stories/story_100_river_of_life_ice_rink.md) | River of Life | Forever joy |
+| 101 | [Nehemiah's Great Snow Wall](stories/story_101_nehemiahs_great_snow_wall.md) | Nehemiah Rebuilds the Wall | Rebuilding together |
+| 102 | [Little Samuel's Midnight Call](stories/story_102_little_samuels_midnight_call.md) | The Boy Samuel | Listening carefully |
+| 103 | [Barnaby's Three Snow Talents](stories/story_103_barnabys_three_snow_talents.md) | Parable of the Talents | Using your gifts |
+| 104 | [The Donkey Who Spoke Up](stories/story_104_the_donkey_who_spoke_up.md) | Balaam's Donkey | Heeding small voices |
+| 105 | [Lazarus and the Longest Nap](stories/story_105_lazarus_and_the_longest_nap.md) | The Raising of Lazarus | Hope when all seems lost |
 
 ---
 
@@ -144,10 +149,10 @@ See the full [Character & Story Guide](CHARACTER_AND_STORY_GUIDE.md) for:
 
 ---
 
-## Full 100-Story Collection
+## Full 105-Story Collection
 
-Explore the complete linked catalog (stories 1–100):
+Explore the complete linked catalog (stories 1–105):
 
-- [Frostpeak Valley: 100 Silly Winter Bible Bedtime Stories](FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md)
+- [Frostpeak Valley: 105 Silly Winter Bible Bedtime Stories](FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md)
 
 All stories live in the [`stories/`](stories) folder as individual files and follow the same bedtime format (story, cozy landing, blessing, image prompts, and video prompts).

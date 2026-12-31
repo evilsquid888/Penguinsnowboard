@@ -2,21 +2,21 @@
 
 ## Project Overview
 
-This is a **content-only creative writing repository** — no code, no build system, no tests. It contains **100 original bedtime stories** set in **Frostpeak Valley**, a snowy fictional world where penguins snowboard, polar bears ski, and winter creatures have gentle adventures. Each story is a playful winter allegory inspired by a Bible story, written for young children (~10 min reading time each).
+This is a **content-only creative writing repository** — no code, no build system, no tests. It contains **105 original bedtime stories** set in **Frostpeak Valley**, a snowy fictional world where penguins snowboard, polar bears ski, and winter creatures have gentle adventures. Each story is a playful winter allegory inspired by a Bible story, written for young children (~10 min reading time each).
 
 The project also includes image prompts, video prompts, and a Goodnight Blessing for each story.
 
 ## Repository Structure
 
 ```
-├── README.md                              # Full story index table (100 stories)
-├── FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md # Linked catalog of all 100 stories
+├── README.md                              # Full story index table (105 stories)
+├── FROSTPEAK_100_BIBLE_BEDTIME_STORIES.md # Linked catalog of all 105 stories
 ├── CHARACTER_AND_STORY_GUIDE.md           # Character bios, world rules, tone guide
 ├── BEDTIME_FUN_RESEARCH_STYLE_GUIDE.md    # Style research and quality checklist
 ├── REPO_COMPARISON_NOTES.md               # Notes from cross-repo style comparison
 ├── INTERIM_CHECK_REPORT.md                # QA validation report
 └── stories/
-    ├── story_NN_slug.md                   # Individual story files (100 total)
+    ├── story_NN_slug.md                   # Individual story files (105 total)
     ├── story_03_*.html                    # HTML-rendered versions (stories 3 & 4)
     ├── story_04_*.html
     ├── images/story_NN/                   # Generated illustrations (stories 3 & 4)

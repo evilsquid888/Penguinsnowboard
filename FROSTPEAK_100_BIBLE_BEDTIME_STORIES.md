@@ -1,6 +1,6 @@
-# Frostpeak Valley: 100 Silly Winter Bible Bedtime Stories
+# Frostpeak Valley: 105 Silly Winter Bible Bedtime Stories
 
-This catalog now links to **100 individual story files** in `stories/`, each with full story text plus Goodnight Blessing, Image Prompts, and Video Prompts.
+This catalog now links to **105 individual story files** in `stories/`, each with full story text plus Goodnight Blessing, Image Prompts, and Video Prompts.
 
 ## Complete Linked Story List
 
@@ -104,3 +104,8 @@ This catalog now links to **100 individual story files** in `stories/`, each wit
 98. [Friend at Midnight Cocoa](stories/story_98_friend_at_midnight_cocoa.md) — *Inspired by Friend at Midnight — Luke 11*
 99. [The New Sky Snow Carnival](stories/story_99_new_sky_snow_carnival.md) — *Inspired by A New Heaven and New Earth — Revelation 21*
 100. [River of Life Ice Rink](stories/story_100_river_of_life_ice_rink.md) — *Inspired by River of Life — Revelation 22*
+101. [Nehemiah's Great Snow Wall](stories/story_101_nehemiahs_great_snow_wall.md) — *Inspired by Nehemiah Rebuilds the Wall — Nehemiah 2–6*
+102. [Little Samuel's Midnight Call](stories/story_102_little_samuels_midnight_call.md) — *Inspired by The Boy Samuel — 1 Samuel 3*
+103. [Barnaby's Three Snow Talents](stories/story_103_barnabys_three_snow_talents.md) — *Inspired by The Parable of the Talents — Matthew 25:14–30*
+104. [The Donkey Who Spoke Up](stories/story_104_the_donkey_who_spoke_up.md) — *Inspired by Balaam's Donkey — Numbers 22:21–39*
+105. [Lazarus and the Longest Nap](stories/story_105_lazarus_and_the_longest_nap.md) — *Inspired by The Raising of Lazarus — John 11:1–44*
